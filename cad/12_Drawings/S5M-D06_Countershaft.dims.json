@@ -1,0 +1,30 @@
+{
+ "drawing": "S5M-D06_Countershaft",
+ "views": [
+  {
+   "doc": "main",
+   "orient": "right",
+   "scale": 0.25,
+   "width_cm": 13.08,
+   "height_cm": 4.38
+  },
+  {
+   "doc": "main",
+   "orient": "front",
+   "scale": 0.25,
+   "width_cm": 4.37,
+   "height_cm": 4.37
+  },
+  {
+   "doc": "main",
+   "orient": "iso",
+   "scale": 0.25,
+   "width_cm": 10.41,
+   "height_cm": 7.82
+  }
+ ],
+ "dims": [],
+ "idw": "<WORKSPACE>\\5Speed_Manual_Transmission\\12_Drawings\\S5M-D06_Countershaft.idw",
+ "pdf": "<WORKSPACE>\\5Speed_Manual_Transmission\\12_Drawings\\S5M-D06_Countershaft.pdf",
+ "dims_ok": null
+}

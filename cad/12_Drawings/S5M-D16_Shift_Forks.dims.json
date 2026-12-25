@@ -1,0 +1,66 @@
+{
+ "drawing": "S5M-D16_Shift_Forks",
+ "views": [
+  {
+   "doc": "main",
+   "orient": "top",
+   "scale": 0.48,
+   "width_cm": 1.34,
+   "height_cm": 7.86
+  },
+  {
+   "doc": "main",
+   "orient": "front",
+   "scale": 0.48,
+   "width_cm": 1.34,
+   "height_cm": 5.23
+  },
+  {
+   "doc": "main",
+   "orient": "right",
+   "scale": 0.48,
+   "width_cm": 7.86,
+   "height_cm": 5.23
+  },
+  {
+   "doc": "main",
+   "orient": "iso",
+   "scale": 0.5,
+   "width_cm": 6.42,
+   "height_cm": 7.15
+  }
+ ],
+ "dims": [
+  {
+   "tag": "FRONT_XZ_L",
+   "kind": "horizontal",
+   "model_mm": 28.0,
+   "expected_mm": 28.0,
+   "ok": true
+  },
+  {
+   "tag": "FRONT_XZ_H",
+   "kind": "vertical",
+   "model_mm": 163.776,
+   "expected_mm": 163.78,
+   "ok": true
+  },
+  {
+   "tag": "TOP_XY_L",
+   "kind": "horizontal",
+   "model_mm": 28.0,
+   "expected_mm": 28.0,
+   "ok": true
+  },
+  {
+   "tag": "TOP_XY_H",
+   "kind": "vertical",
+   "model_mm": 108.899,
+   "expected_mm": 108.9,
+   "ok": true
+  }
+ ],
+ "idw": "<WORKSPACE>\\5Speed_Manual_Transmission\\12_Drawings\\S5M-D16_Shift_Forks.idw",
+ "pdf": "<WORKSPACE>\\5Speed_Manual_Transmission\\12_Drawings\\S5M-D16_Shift_Forks.pdf",
+ "dims_ok": true
+}

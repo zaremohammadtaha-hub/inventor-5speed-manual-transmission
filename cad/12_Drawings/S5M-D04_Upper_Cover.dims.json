@@ -1,0 +1,66 @@
+{
+ "drawing": "S5M-D04_Upper_Cover",
+ "views": [
+  {
+   "doc": "main",
+   "orient": "top",
+   "scale": 0.24,
+   "width_cm": 13.97,
+   "height_cm": 3.26
+  },
+  {
+   "doc": "main",
+   "orient": "front",
+   "scale": 0.24,
+   "width_cm": 13.97,
+   "height_cm": 8.98
+  },
+  {
+   "doc": "main",
+   "orient": "right",
+   "scale": 0.24,
+   "width_cm": 3.26,
+   "height_cm": 8.98
+  },
+  {
+   "doc": "main",
+   "orient": "iso",
+   "scale": 0.264,
+   "width_cm": 12.97,
+   "height_cm": 15.23
+  }
+ ],
+ "dims": [
+  {
+   "tag": "FRONT_XZ_L",
+   "kind": "horizontal",
+   "model_mm": 582.0,
+   "expected_mm": 582.0,
+   "ok": true
+  },
+  {
+   "tag": "FRONT_XZ_H",
+   "kind": "vertical",
+   "model_mm": 136.0,
+   "expected_mm": 136.0,
+   "ok": true
+  },
+  {
+   "tag": "TOP_XY_L",
+   "kind": "horizontal",
+   "model_mm": 582.0,
+   "expected_mm": 582.0,
+   "ok": true
+  },
+  {
+   "tag": "TOP_XY_H",
+   "kind": "vertical",
+   "model_mm": 374.0,
+   "expected_mm": 374.0,
+   "ok": true
+  }
+ ],
+ "idw": "<WORKSPACE>\\5Speed_Manual_Transmission\\12_Drawings\\S5M-D04_Upper_Cover.idw",
+ "pdf": "<WORKSPACE>\\5Speed_Manual_Transmission\\12_Drawings\\S5M-D04_Upper_Cover.pdf",
+ "dims_ok": true
+}

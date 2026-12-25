@@ -1,0 +1,66 @@
+{
+ "drawing": "S5M-D03_Lower_Casing",
+ "views": [
+  {
+   "doc": "main",
+   "orient": "top",
+   "scale": 0.24,
+   "width_cm": 13.99,
+   "height_cm": 2.78
+  },
+  {
+   "doc": "main",
+   "orient": "front",
+   "scale": 0.24,
+   "width_cm": 13.99,
+   "height_cm": 9.06
+  },
+  {
+   "doc": "main",
+   "orient": "right",
+   "scale": 0.24,
+   "width_cm": 2.78,
+   "height_cm": 9.06
+  },
+  {
+   "doc": "main",
+   "orient": "iso",
+   "scale": 0.264,
+   "width_cm": 12.64,
+   "height_cm": 15.03
+  }
+ ],
+ "dims": [
+  {
+   "tag": "FRONT_XZ_L",
+   "kind": "horizontal",
+   "model_mm": 583.0,
+   "expected_mm": 583.0,
+   "ok": true
+  },
+  {
+   "tag": "FRONT_XZ_H",
+   "kind": "vertical",
+   "model_mm": 116.0,
+   "expected_mm": 116.0,
+   "ok": true
+  },
+  {
+   "tag": "TOP_XY_L",
+   "kind": "horizontal",
+   "model_mm": 582.0,
+   "expected_mm": 583.0,
+   "ok": true
+  },
+  {
+   "tag": "TOP_XY_H",
+   "kind": "vertical",
+   "model_mm": 377.0,
+   "expected_mm": 377.5,
+   "ok": true
+  }
+ ],
+ "idw": "<WORKSPACE>\\5Speed_Manual_Transmission\\12_Drawings\\S5M-D03_Lower_Casing.idw",
+ "pdf": "<WORKSPACE>\\5Speed_Manual_Transmission\\12_Drawings\\S5M-D03_Lower_Casing.pdf",
+ "dims_ok": true
+}

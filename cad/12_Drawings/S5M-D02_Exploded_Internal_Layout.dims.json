@@ -1,0 +1,23 @@
+{
+ "drawing": "S5M-D02_Exploded_Internal_Layout",
+ "views": [
+  {
+   "doc": "main",
+   "orient": "iso",
+   "scale": 0.28,
+   "width_cm": 15.64,
+   "height_cm": 16.89
+  },
+  {
+   "doc": "main",
+   "orient": "iso2",
+   "scale": 0.28,
+   "width_cm": 15.86,
+   "height_cm": 16.89
+  }
+ ],
+ "dims": [],
+ "idw": "<WORKSPACE>\\5Speed_Manual_Transmission\\12_Drawings\\S5M-D02_Exploded_Internal_Layout.idw",
+ "pdf": "<WORKSPACE>\\5Speed_Manual_Transmission\\12_Drawings\\S5M-D02_Exploded_Internal_Layout.pdf",
+ "dims_ok": null
+}

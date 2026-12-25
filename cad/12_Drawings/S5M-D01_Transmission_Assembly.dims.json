@@ -1,0 +1,66 @@
+{
+ "drawing": "S5M-D01_Transmission_Assembly",
+ "views": [
+  {
+   "doc": "main",
+   "orient": "top",
+   "scale": 0.2,
+   "width_cm": 13.7,
+   "height_cm": 9.36
+  },
+  {
+   "doc": "main",
+   "orient": "front",
+   "scale": 0.2,
+   "width_cm": 13.7,
+   "height_cm": 7.55
+  },
+  {
+   "doc": "main",
+   "orient": "right",
+   "scale": 0.2,
+   "width_cm": 9.36,
+   "height_cm": 7.55
+  },
+  {
+   "doc": "main",
+   "orient": "iso",
+   "scale": 0.2,
+   "width_cm": 11.17,
+   "height_cm": 12.07
+  }
+ ],
+ "dims": [
+  {
+   "tag": "GA_FRONT_L",
+   "kind": "horizontal",
+   "model_mm": 685.0,
+   "expected_mm": 685.0,
+   "ok": true
+  },
+  {
+   "tag": "GA_FRONT_H",
+   "kind": "vertical",
+   "model_mm": 468.0,
+   "expected_mm": 468.0,
+   "ok": true
+  },
+  {
+   "tag": "GA_TOP_L",
+   "kind": "horizontal",
+   "model_mm": 685.0,
+   "expected_mm": 685.0,
+   "ok": true
+  },
+  {
+   "tag": "GA_TOP_H",
+   "kind": "vertical",
+   "model_mm": 377.0,
+   "expected_mm": 377.5,
+   "ok": true
+  }
+ ],
+ "idw": "<WORKSPACE>\\5Speed_Manual_Transmission\\12_Drawings\\S5M-D01_Transmission_Assembly.idw",
+ "pdf": "<WORKSPACE>\\5Speed_Manual_Transmission\\12_Drawings\\S5M-D01_Transmission_Assembly.pdf",
+ "dims_ok": true
+}

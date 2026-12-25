@@ -1,0 +1,66 @@
+{
+ "drawing": "S5M-D17_Selector_Rails",
+ "views": [
+  {
+   "doc": "main",
+   "orient": "top",
+   "scale": 0.28,
+   "width_cm": 14.0,
+   "height_cm": 0.53
+  },
+  {
+   "doc": "main",
+   "orient": "front",
+   "scale": 0.28,
+   "width_cm": 14.0,
+   "height_cm": 0.45
+  },
+  {
+   "doc": "main",
+   "orient": "right",
+   "scale": 0.28,
+   "width_cm": 0.53,
+   "height_cm": 0.45
+  },
+  {
+   "doc": "main",
+   "orient": "iso",
+   "scale": 0.30800000000000005,
+   "width_cm": 11.15,
+   "height_cm": 6.62
+  }
+ ],
+ "dims": [
+  {
+   "tag": "FRONT_XZ_L",
+   "kind": "horizontal",
+   "model_mm": 500.0,
+   "expected_mm": 500.0,
+   "ok": true
+  },
+  {
+   "tag": "FRONT_XZ_H",
+   "kind": "vertical",
+   "model_mm": 19.0,
+   "expected_mm": 19.0,
+   "ok": true
+  },
+  {
+   "tag": "TOP_XY_L",
+   "kind": "horizontal",
+   "model_mm": 500.0,
+   "expected_mm": 500.0,
+   "ok": true
+  },
+  {
+   "tag": "TOP_XY_H",
+   "kind": "vertical",
+   "model_mm": 16.0,
+   "expected_mm": 16.0,
+   "ok": true
+  }
+ ],
+ "idw": "<WORKSPACE>\\5Speed_Manual_Transmission\\12_Drawings\\S5M-D17_Selector_Rails.idw",
+ "pdf": "<WORKSPACE>\\5Speed_Manual_Transmission\\12_Drawings\\S5M-D17_Selector_Rails.pdf",
+ "dims_ok": true
+}

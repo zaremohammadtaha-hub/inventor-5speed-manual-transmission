@@ -1,0 +1,30 @@
+{
+ "drawing": "S5M-D12_Reverse_Gear_Train",
+ "views": [
+  {
+   "doc": "main",
+   "orient": "right",
+   "scale": 0.45,
+   "width_cm": 1.8,
+   "height_cm": 7.4
+  },
+  {
+   "doc": "main",
+   "orient": "front",
+   "scale": 0.45,
+   "width_cm": 7.4,
+   "height_cm": 7.4
+  },
+  {
+   "doc": "main",
+   "orient": "iso",
+   "scale": 0.45,
+   "width_cm": 6.5,
+   "height_cm": 7.49
+  }
+ ],
+ "dims": [],
+ "idw": "<WORKSPACE>\\5Speed_Manual_Transmission\\12_Drawings\\S5M-D12_Reverse_Gear_Train.idw",
+ "pdf": "<WORKSPACE>\\5Speed_Manual_Transmission\\12_Drawings\\S5M-D12_Reverse_Gear_Train.pdf",
+ "dims_ok": null
+}

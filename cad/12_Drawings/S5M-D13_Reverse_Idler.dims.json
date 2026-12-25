@@ -1,0 +1,30 @@
+{
+ "drawing": "S5M-D13_Reverse_Idler",
+ "views": [
+  {
+   "doc": "main",
+   "orient": "right",
+   "scale": 1.0,
+   "width_cm": 5.8,
+   "height_cm": 6.92
+  },
+  {
+   "doc": "main",
+   "orient": "front",
+   "scale": 1.0,
+   "width_cm": 7.0,
+   "height_cm": 6.92
+  },
+  {
+   "doc": "main",
+   "orient": "iso",
+   "scale": 0.5,
+   "width_cm": 4.28,
+   "height_cm": 4.06
+  }
+ ],
+ "dims": [],
+ "idw": "<WORKSPACE>\\5Speed_Manual_Transmission\\12_Drawings\\S5M-D13_Reverse_Idler.idw",
+ "pdf": "<WORKSPACE>\\5Speed_Manual_Transmission\\12_Drawings\\S5M-D13_Reverse_Idler.pdf",
+ "dims_ok": null
+}

@@ -1,0 +1,45 @@
+{
+ "drawing": "S5M-D07_Output_Shaft",
+ "views": [
+  {
+   "doc": "main",
+   "orient": "right",
+   "scale": 0.25,
+   "width_cm": 12.98,
+   "height_cm": 1.15
+  },
+  {
+   "doc": "main",
+   "orient": "front",
+   "scale": 0.25,
+   "width_cm": 1.15,
+   "height_cm": 1.15
+  },
+  {
+   "doc": "main",
+   "orient": "iso",
+   "scale": 0.25,
+   "width_cm": 9.66,
+   "height_cm": 5.92
+  }
+ ],
+ "dims": [
+  {
+   "tag": "SIDE_L",
+   "kind": "horizontal",
+   "model_mm": 519.0,
+   "expected_mm": 519.0,
+   "ok": true
+  },
+  {
+   "tag": "SIDE_H",
+   "kind": "vertical",
+   "model_mm": 46.0,
+   "expected_mm": 46.0,
+   "ok": true
+  }
+ ],
+ "idw": "<WORKSPACE>\\5Speed_Manual_Transmission\\12_Drawings\\S5M-D07_Output_Shaft.idw",
+ "pdf": "<WORKSPACE>\\5Speed_Manual_Transmission\\12_Drawings\\S5M-D07_Output_Shaft.pdf",
+ "dims_ok": true
+}

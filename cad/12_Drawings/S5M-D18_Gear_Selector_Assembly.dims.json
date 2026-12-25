@@ -1,0 +1,66 @@
+{
+ "drawing": "S5M-D18_Gear_Selector_Assembly",
+ "views": [
+  {
+   "doc": "main",
+   "orient": "top",
+   "scale": 0.2,
+   "width_cm": 10.8,
+   "height_cm": 7.96
+  },
+  {
+   "doc": "main",
+   "orient": "front",
+   "scale": 0.2,
+   "width_cm": 10.8,
+   "height_cm": 3.93
+  },
+  {
+   "doc": "main",
+   "orient": "right",
+   "scale": 0.2,
+   "width_cm": 7.96,
+   "height_cm": 3.93
+  },
+  {
+   "doc": "main",
+   "orient": "iso",
+   "scale": 0.22000000000000003,
+   "width_cm": 8.79,
+   "height_cm": 7.13
+  }
+ ],
+ "dims": [
+  {
+   "tag": "FRONT_XZ_L",
+   "kind": "horizontal",
+   "model_mm": 540.0,
+   "expected_mm": 540.0,
+   "ok": true
+  },
+  {
+   "tag": "FRONT_XZ_H",
+   "kind": "vertical",
+   "model_mm": 397.961,
+   "expected_mm": 397.96,
+   "ok": true
+  },
+  {
+   "tag": "TOP_XY_L",
+   "kind": "horizontal",
+   "model_mm": 540.0,
+   "expected_mm": 540.0,
+   "ok": true
+  },
+  {
+   "tag": "TOP_XY_H",
+   "kind": "vertical",
+   "model_mm": 196.633,
+   "expected_mm": 196.63,
+   "ok": true
+  }
+ ],
+ "idw": "<WORKSPACE>\\5Speed_Manual_Transmission\\12_Drawings\\S5M-D18_Gear_Selector_Assembly.idw",
+ "pdf": "<WORKSPACE>\\5Speed_Manual_Transmission\\12_Drawings\\S5M-D18_Gear_Selector_Assembly.pdf",
+ "dims_ok": true
+}

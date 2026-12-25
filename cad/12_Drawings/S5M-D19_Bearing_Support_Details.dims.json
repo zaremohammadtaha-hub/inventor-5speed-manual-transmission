@@ -1,0 +1,66 @@
+{
+ "drawing": "S5M-D19_Bearing_Support_Details",
+ "views": [
+  {
+   "doc": "main",
+   "orient": "top",
+   "scale": 0.24,
+   "width_cm": 13.82,
+   "height_cm": 3.6
+  },
+  {
+   "doc": "main",
+   "orient": "front",
+   "scale": 0.24,
+   "width_cm": 13.82,
+   "height_cm": 5.58
+  },
+  {
+   "doc": "main",
+   "orient": "right",
+   "scale": 0.24,
+   "width_cm": 3.6,
+   "height_cm": 5.58
+  },
+  {
+   "doc": "main",
+   "orient": "iso",
+   "scale": 0.264,
+   "width_cm": 13.37,
+   "height_cm": 11.79
+  }
+ ],
+ "dims": [
+  {
+   "tag": "FRONT_XZ_L",
+   "kind": "horizontal",
+   "model_mm": 576.0,
+   "expected_mm": 576.0,
+   "ok": true
+  },
+  {
+   "tag": "FRONT_XZ_H",
+   "kind": "vertical",
+   "model_mm": 150.0,
+   "expected_mm": 150.0,
+   "ok": true
+  },
+  {
+   "tag": "TOP_XY_L",
+   "kind": "horizontal",
+   "model_mm": 576.0,
+   "expected_mm": 576.0,
+   "ok": true
+  },
+  {
+   "tag": "TOP_XY_H",
+   "kind": "vertical",
+   "model_mm": 232.637,
+   "expected_mm": 232.64,
+   "ok": true
+  }
+ ],
+ "idw": "<WORKSPACE>\\5Speed_Manual_Transmission\\12_Drawings\\S5M-D19_Bearing_Support_Details.idw",
+ "pdf": "<WORKSPACE>\\5Speed_Manual_Transmission\\12_Drawings\\S5M-D19_Bearing_Support_Details.pdf",
+ "dims_ok": true
+}

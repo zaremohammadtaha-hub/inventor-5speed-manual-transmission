@@ -1,0 +1,30 @@
+{
+ "drawing": "S5M-D09_Gear_Pair_2nd",
+ "views": [
+  {
+   "doc": "main",
+   "orient": "right",
+   "scale": 0.55,
+   "width_cm": 2.99,
+   "height_cm": 8.2
+  },
+  {
+   "doc": "main",
+   "orient": "front",
+   "scale": 0.55,
+   "width_cm": 8.19,
+   "height_cm": 8.18
+  },
+  {
+   "doc": "main",
+   "orient": "iso",
+   "scale": 0.5,
+   "width_cm": 6.7,
+   "height_cm": 7.62
+  }
+ ],
+ "dims": [],
+ "idw": "<WORKSPACE>\\5Speed_Manual_Transmission\\12_Drawings\\S5M-D09_Gear_Pair_2nd.idw",
+ "pdf": "<WORKSPACE>\\5Speed_Manual_Transmission\\12_Drawings\\S5M-D09_Gear_Pair_2nd.pdf",
+ "dims_ok": null
+}

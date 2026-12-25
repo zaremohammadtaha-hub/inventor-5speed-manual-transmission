@@ -1,0 +1,45 @@
+{
+ "drawing": "S5M-D15_Sync_Sleeve",
+ "views": [
+  {
+   "doc": "main",
+   "orient": "right",
+   "scale": 0.85,
+   "width_cm": 2.72,
+   "height_cm": 7.82
+  },
+  {
+   "doc": "main",
+   "orient": "front",
+   "scale": 0.85,
+   "width_cm": 7.82,
+   "height_cm": 7.82
+  },
+  {
+   "doc": "main",
+   "orient": "iso",
+   "scale": 0.55,
+   "width_cm": 4.73,
+   "height_cm": 5.28
+  }
+ ],
+ "dims": [
+  {
+   "tag": "SIDE_L",
+   "kind": "horizontal",
+   "model_mm": 32.0,
+   "expected_mm": 32.0,
+   "ok": true
+  },
+  {
+   "tag": "SIDE_H",
+   "kind": "vertical",
+   "model_mm": 92.0,
+   "expected_mm": 92.0,
+   "ok": true
+  }
+ ],
+ "idw": "<WORKSPACE>\\5Speed_Manual_Transmission\\12_Drawings\\S5M-D15_Sync_Sleeve.idw",
+ "pdf": "<WORKSPACE>\\5Speed_Manual_Transmission\\12_Drawings\\S5M-D15_Sync_Sleeve.pdf",
+ "dims_ok": true
+}

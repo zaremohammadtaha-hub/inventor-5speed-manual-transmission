@@ -1,0 +1,45 @@
+{
+ "drawing": "S5M-D14_Sync_Hub",
+ "views": [
+  {
+   "doc": "main",
+   "orient": "right",
+   "scale": 1.0,
+   "width_cm": 2.2,
+   "height_cm": 8.0
+  },
+  {
+   "doc": "main",
+   "orient": "front",
+   "scale": 1.0,
+   "width_cm": 8.0,
+   "height_cm": 8.0
+  },
+  {
+   "doc": "main",
+   "orient": "iso",
+   "scale": 0.55,
+   "width_cm": 3.97,
+   "height_cm": 4.51
+  }
+ ],
+ "dims": [
+  {
+   "tag": "SIDE_L",
+   "kind": "horizontal",
+   "model_mm": 22.0,
+   "expected_mm": 22.0,
+   "ok": true
+  },
+  {
+   "tag": "SIDE_H",
+   "kind": "vertical",
+   "model_mm": 80.0,
+   "expected_mm": 80.0,
+   "ok": true
+  }
+ ],
+ "idw": "<WORKSPACE>\\5Speed_Manual_Transmission\\12_Drawings\\S5M-D14_Sync_Hub.idw",
+ "pdf": "<WORKSPACE>\\5Speed_Manual_Transmission\\12_Drawings\\S5M-D14_Sync_Hub.pdf",
+ "dims_ok": true
+}

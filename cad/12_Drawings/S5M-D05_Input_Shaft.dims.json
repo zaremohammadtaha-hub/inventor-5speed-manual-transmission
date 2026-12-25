@@ -1,0 +1,45 @@
+{
+ "drawing": "S5M-D05_Input_Shaft",
+ "views": [
+  {
+   "doc": "main",
+   "orient": "right",
+   "scale": 0.7,
+   "width_cm": 13.58,
+   "height_cm": 7.33
+  },
+  {
+   "doc": "main",
+   "orient": "front",
+   "scale": 0.7,
+   "width_cm": 7.37,
+   "height_cm": 7.32
+  },
+  {
+   "doc": "main",
+   "orient": "iso",
+   "scale": 0.55,
+   "width_cm": 9.72,
+   "height_cm": 7.17
+  }
+ ],
+ "dims": [
+  {
+   "tag": "SIDE_L",
+   "kind": "horizontal",
+   "model_mm": 194.0,
+   "expected_mm": 194.0,
+   "ok": true
+  },
+  {
+   "tag": "SIDE_H",
+   "kind": "vertical",
+   "model_mm": 103.836,
+   "expected_mm": 104.57,
+   "ok": true
+  }
+ ],
+ "idw": "<WORKSPACE>\\5Speed_Manual_Transmission\\12_Drawings\\S5M-D05_Input_Shaft.idw",
+ "pdf": "<WORKSPACE>\\5Speed_Manual_Transmission\\12_Drawings\\S5M-D05_Input_Shaft.pdf",
+ "dims_ok": true
+}
