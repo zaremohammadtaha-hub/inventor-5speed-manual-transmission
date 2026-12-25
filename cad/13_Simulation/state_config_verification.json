@@ -1,0 +1,296 @@
+{
+ "timestamp": "2026-12-23 23:42:31",
+ "states": {
+  "Neutral": {
+   "file": "<WORKSPACE>\\5Speed_Manual_Transmission\\13_Simulation\\Configurations\\State_Neutral.iam",
+   "exists": true,
+   "occ_count": 60,
+   "constraint_count": 167,
+   "unhealthy": [],
+   "grounded": [
+    "LOWER_CASING"
+   ],
+   "active_locks": [],
+   "rev_active": [],
+   "expected_lock": null,
+   "lock_state_ok": true,
+   "positions_x": {
+    "SLEEVE_12": 260.0,
+    "SLEEVE_34": 110.0,
+    "SLEEVE_5": 353.0,
+    "REV_IDLER": 0.0,
+    "RAIL_1_2": 0.0,
+    "RAIL_3_4": 0.0,
+    "RAIL_5": 0.0,
+    "RAIL_R": 0.0
+   },
+   "positions_ok": true,
+   "angles_deg": {
+    "INPUT_SHAFT": 90.0,
+    "COUNTERSHAFT": -85.714,
+    "OUTPUT_SHAFT": -0.0,
+    "GEAR_1": 91.915,
+    "GEAR_2": 91.353,
+    "GEAR_3": 90.691,
+    "GEAR_5": 105.093,
+    "REV_IDLER": 162.875
+   },
+   "dog_phase_ok": null,
+   "needle_idler_x": 491.0,
+   "needle_idler_ok": true,
+   "verdict": "PASS"
+  },
+  "1st": {
+   "file": "<WORKSPACE>\\5Speed_Manual_Transmission\\13_Simulation\\Configurations\\State_1st.iam",
+   "exists": true,
+   "occ_count": 60,
+   "constraint_count": 167,
+   "unhealthy": [],
+   "grounded": [
+    "LOWER_CASING"
+   ],
+   "active_locks": [
+    "LOCK_1"
+   ],
+   "rev_active": [],
+   "expected_lock": "LOCK_1",
+   "lock_state_ok": true,
+   "positions_x": {
+    "SLEEVE_12": 268.8,
+    "SLEEVE_34": 110.0,
+    "SLEEVE_5": 353.0,
+    "REV_IDLER": 0.0,
+    "RAIL_1_2": 8.8,
+    "RAIL_3_4": 0.0,
+    "RAIL_5": 0.0,
+    "RAIL_R": 0.0
+   },
+   "positions_ok": true,
+   "angles_deg": {
+    "INPUT_SHAFT": 83.077,
+    "COUNTERSHAFT": -81.429,
+    "OUTPUT_SHAFT": -0.0,
+    "GEAR_1": 90.0,
+    "GEAR_2": 87.97,
+    "GEAR_3": 85.576,
+    "GEAR_5": 96.708,
+    "REV_IDLER": 162.875
+   },
+   "dog_phase_error_deg_mod15": 0.0,
+   "dog_phase_ok": true,
+   "needle_idler_x": 491.0,
+   "needle_idler_ok": true,
+   "verdict": "PASS"
+  },
+  "2nd": {
+   "file": "<WORKSPACE>\\5Speed_Manual_Transmission\\13_Simulation\\Configurations\\State_2nd.iam",
+   "exists": true,
+   "occ_count": 60,
+   "constraint_count": 167,
+   "unhealthy": [],
+   "grounded": [
+    "LOWER_CASING"
+   ],
+   "active_locks": [
+    "LOCK_2"
+   ],
+   "rev_active": [],
+   "expected_lock": "LOCK_2",
+   "lock_state_ok": true,
+   "positions_x": {
+    "SLEEVE_12": 251.2,
+    "SLEEVE_34": 110.0,
+    "SLEEVE_5": 353.0,
+    "REV_IDLER": 0.0,
+    "RAIL_1_2": -8.8,
+    "RAIL_3_4": 0.0,
+    "RAIL_5": 0.0,
+    "RAIL_R": 0.0
+   },
+   "positions_ok": true,
+   "angles_deg": {
+    "INPUT_SHAFT": 87.231,
+    "COUNTERSHAFT": -84.0,
+    "OUTPUT_SHAFT": -0.0,
+    "GEAR_1": 91.149,
+    "GEAR_2": 90.0,
+    "GEAR_3": 88.645,
+    "GEAR_5": 101.739,
+    "REV_IDLER": 162.875
+   },
+   "dog_phase_error_deg_mod15": 0.0,
+   "dog_phase_ok": true,
+   "needle_idler_x": 491.0,
+   "needle_idler_ok": true,
+   "verdict": "PASS"
+  },
+  "3rd": {
+   "file": "<WORKSPACE>\\5Speed_Manual_Transmission\\13_Simulation\\Configurations\\State_3rd.iam",
+   "exists": true,
+   "occ_count": 60,
+   "constraint_count": 167,
+   "unhealthy": [],
+   "grounded": [
+    "LOWER_CASING"
+   ],
+   "active_locks": [
+    "LOCK_3"
+   ],
+   "rev_active": [],
+   "expected_lock": "LOCK_3",
+   "lock_state_ok": true,
+   "positions_x": {
+    "SLEEVE_12": 260.0,
+    "SLEEVE_34": 118.8,
+    "SLEEVE_5": 353.0,
+    "REV_IDLER": 0.0,
+    "RAIL_1_2": 0.0,
+    "RAIL_3_4": 8.8,
+    "RAIL_5": 0.0,
+    "RAIL_R": 0.0
+   },
+   "positions_ok": true,
+   "angles_deg": {
+    "INPUT_SHAFT": 89.064,
+    "COUNTERSHAFT": -85.135,
+    "OUTPUT_SHAFT": -0.0,
+    "GEAR_1": 91.656,
+    "GEAR_2": 90.896,
+    "GEAR_3": 90.0,
+    "GEAR_5": 103.96,
+    "REV_IDLER": 162.875
+   },
+   "dog_phase_error_deg_mod15": 0.0,
+   "dog_phase_ok": true,
+   "needle_idler_x": 491.0,
+   "needle_idler_ok": true,
+   "verdict": "PASS"
+  },
+  "4th": {
+   "file": "<WORKSPACE>\\5Speed_Manual_Transmission\\13_Simulation\\Configurations\\State_4th.iam",
+   "exists": true,
+   "occ_count": 60,
+   "constraint_count": 167,
+   "unhealthy": [],
+   "grounded": [
+    "LOWER_CASING"
+   ],
+   "active_locks": [
+    "LOCK_4"
+   ],
+   "rev_active": [],
+   "expected_lock": "LOCK_4",
+   "lock_state_ok": true,
+   "positions_x": {
+    "SLEEVE_12": 260.0,
+    "SLEEVE_34": 101.2,
+    "SLEEVE_5": 353.0,
+    "REV_IDLER": 0.0,
+    "RAIL_1_2": 0.0,
+    "RAIL_3_4": -8.8,
+    "RAIL_5": 0.0,
+    "RAIL_R": 0.0
+   },
+   "positions_ok": true,
+   "angles_deg": {
+    "INPUT_SHAFT": 90.0,
+    "COUNTERSHAFT": -85.714,
+    "OUTPUT_SHAFT": -0.0,
+    "GEAR_1": 91.915,
+    "GEAR_2": 91.353,
+    "GEAR_3": 90.691,
+    "GEAR_5": 105.093,
+    "REV_IDLER": 162.875
+   },
+   "dog_phase_error_deg_mod15": 0.0,
+   "dog_phase_ok": true,
+   "needle_idler_x": 491.0,
+   "needle_idler_ok": true,
+   "verdict": "PASS"
+  },
+  "5th": {
+   "file": "<WORKSPACE>\\5Speed_Manual_Transmission\\13_Simulation\\Configurations\\State_5th.iam",
+   "exists": true,
+   "occ_count": 60,
+   "constraint_count": 167,
+   "unhealthy": [],
+   "grounded": [
+    "LOWER_CASING"
+   ],
+   "active_locks": [
+    "LOCK_5"
+   ],
+   "rev_active": [],
+   "expected_lock": "LOCK_5",
+   "lock_state_ok": true,
+   "positions_x": {
+    "SLEEVE_12": 260.0,
+    "SLEEVE_34": 110.0,
+    "SLEEVE_5": 361.8,
+    "REV_IDLER": 0.0,
+    "RAIL_1_2": 0.0,
+    "RAIL_3_4": 0.0,
+    "RAIL_5": 8.8,
+    "RAIL_R": 0.0
+   },
+   "positions_ok": true,
+   "angles_deg": {
+    "INPUT_SHAFT": 89.923,
+    "COUNTERSHAFT": -85.667,
+    "OUTPUT_SHAFT": -0.0,
+    "GEAR_1": 91.894,
+    "GEAR_2": 91.316,
+    "GEAR_3": 90.634,
+    "GEAR_5": 105.0,
+    "REV_IDLER": 162.875
+   },
+   "dog_phase_error_deg_mod15": 0.0,
+   "dog_phase_ok": true,
+   "needle_idler_x": 491.0,
+   "needle_idler_ok": true,
+   "verdict": "PASS"
+  },
+  "Reverse": {
+   "file": "<WORKSPACE>\\5Speed_Manual_Transmission\\13_Simulation\\Configurations\\State_Reverse.iam",
+   "exists": true,
+   "occ_count": 60,
+   "constraint_count": 167,
+   "unhealthy": [],
+   "grounded": [
+    "LOWER_CASING"
+   ],
+   "active_locks": [],
+   "rev_active": [
+    "GEAR_REV_CS_IDLER",
+    "GEAR_REV_IDLER_OUT"
+   ],
+   "expected_lock": null,
+   "lock_state_ok": true,
+   "positions_x": {
+    "SLEEVE_12": 260.0,
+    "SLEEVE_34": 110.0,
+    "SLEEVE_5": 353.0,
+    "REV_IDLER": -49.0,
+    "RAIL_1_2": 0.0,
+    "RAIL_3_4": 0.0,
+    "RAIL_5": 0.0,
+    "RAIL_R": -49.0
+   },
+   "positions_ok": true,
+   "angles_deg": {
+    "INPUT_SHAFT": 90.0,
+    "COUNTERSHAFT": -85.714,
+    "OUTPUT_SHAFT": -0.0,
+    "GEAR_1": 91.915,
+    "GEAR_2": 91.353,
+    "GEAR_3": 90.691,
+    "GEAR_5": 105.093,
+    "REV_IDLER": 162.875
+   },
+   "dog_phase_ok": null,
+   "needle_idler_x": 442.0,
+   "needle_idler_ok": true,
+   "verdict": "PASS"
+  }
+ }
+}

@@ -1,0 +1,1316 @@
+{
+  "meta": {
+    "instance": "qa_interf",
+    "pid": 12000,
+    "inventor": "Autodesk Inventor Professional 2027",
+    "method": "Inventor COM API ComponentDefinition.AnalyzeInterference(ObjectCollection of the two named occurrences, None), one occurrence pair per call; app.SilentOperation=True; docs opened read-only.",
+    "volume_units": "Inventor API returns cm^3; all volume_mm3 = Volume*1000.",
+    "started_utc_local": "2026-12-23 16:44:33",
+    "completed": "2026-12-23 17:16:03",
+    "thresholds_mm3": {
+      "zero": 0,
+      "numerical_contact_below": 0.1,
+      "interference_from": 0.1,
+      "major_interference_from": 1.0
+    },
+    "note": "Targeted pairwise tests only. Single-pair calls were used deliberately after reports that full-assembly AnalyzeInterference(all 60 occurrences) crashed an Inventor session. No required pair crashed or hung.",
+    "summary": {
+      "required_tests_excluding_housing": {
+        "total": 46,
+        "pass_zero": 30,
+        "accepted_numerical_lt_0p1": 4,
+        "flag_review_0p1_to_1": 1,
+        "fail_interference_ge_1": 11
+      },
+      "housing_clearance_tests": {
+        "total": 5,
+        "pass_zero": 2,
+        "accepted_numerical_lt_0p1": 0,
+        "flag_review_0p1_to_1": 0,
+        "fail_interference_ge_1": 3
+      },
+      "confirmation_neutral_config_copy": {
+        "total": 8,
+        "pass_zero": 3,
+        "accepted_numerical_lt_0p1": 4,
+        "flag_review_0p1_to_1": 1,
+        "fail_interference_ge_1": 0
+      },
+      "diagnostic_neutral_only": {
+        "total": 8,
+        "pass_zero": 2,
+        "accepted_numerical_lt_0p1": 0,
+        "flag_review_0p1_to_1": 0,
+        "fail_interference_ge_1": 6
+      },
+      "all": {
+        "total": 67,
+        "pass_zero": 37,
+        "accepted_numerical_lt_0p1": 8,
+        "flag_review_0p1_to_1": 2,
+        "fail_interference_ge_1": 20
+      }
+    },
+    "not_checked": [
+      {
+        "test": "Whole-assembly AnalyzeInterference on all 60 occurrences (optional item 9)",
+        "status": "NOT CHECKED",
+        "reason": "Optional test deliberately skipped: known documented crash hazard from prior full-assembly run, and only ~1.45 GB physical RAM free while 4 Inventor instances were running. No risk taken after all required tests completed."
+      }
+    ]
+  },
+  "tests": [
+    {
+      "assembly_key": "Main_Neutral",
+      "assembly": "5Speed_Manual_Transmission.iam",
+      "pair": [
+        "INPUT_SHAFT",
+        "COUNTERSHAFT"
+      ],
+      "category": "required_neutral",
+      "status": "OK",
+      "raw_count": 1,
+      "volume_mm3": 0.063799,
+      "verdict_code": "ACCEPTED_NUMERICAL",
+      "verdict": "Small numerical contact < 0.1 mm3 (below interference threshold)",
+      "items": [
+        {
+          "volume_mm3": 0.063799,
+          "occ1": "INPUT_SHAFT",
+          "occ2": "COUNTERSHAFT"
+        }
+      ],
+      "elapsed_s": 12.76
+    },
+    {
+      "assembly_key": "Main_Neutral",
+      "assembly": "5Speed_Manual_Transmission.iam",
+      "pair": [
+        "COUNTERSHAFT",
+        "GEAR_1"
+      ],
+      "category": "required_neutral",
+      "status": "OK",
+      "raw_count": 1,
+      "volume_mm3": 0.026011,
+      "verdict_code": "ACCEPTED_NUMERICAL",
+      "verdict": "Small numerical contact < 0.1 mm3 (below interference threshold)",
+      "items": [
+        {
+          "volume_mm3": 0.026011,
+          "occ1": "COUNTERSHAFT",
+          "occ2": "GEAR_1"
+        }
+      ],
+      "elapsed_s": 12.25
+    },
+    {
+      "assembly_key": "Main_Neutral",
+      "assembly": "5Speed_Manual_Transmission.iam",
+      "pair": [
+        "COUNTERSHAFT",
+        "GEAR_2"
+      ],
+      "category": "required_neutral",
+      "status": "OK",
+      "raw_count": 1,
+      "volume_mm3": 0.028167,
+      "verdict_code": "ACCEPTED_NUMERICAL",
+      "verdict": "Small numerical contact < 0.1 mm3 (below interference threshold)",
+      "items": [
+        {
+          "volume_mm3": 0.028167,
+          "occ1": "COUNTERSHAFT",
+          "occ2": "GEAR_2"
+        }
+      ],
+      "elapsed_s": 12.22
+    },
+    {
+      "assembly_key": "Main_Neutral",
+      "assembly": "5Speed_Manual_Transmission.iam",
+      "pair": [
+        "COUNTERSHAFT",
+        "GEAR_3"
+      ],
+      "category": "required_neutral",
+      "status": "OK",
+      "raw_count": 1,
+      "volume_mm3": 0.027361,
+      "verdict_code": "ACCEPTED_NUMERICAL",
+      "verdict": "Small numerical contact < 0.1 mm3 (below interference threshold)",
+      "items": [
+        {
+          "volume_mm3": 0.027361,
+          "occ1": "COUNTERSHAFT",
+          "occ2": "GEAR_3"
+        }
+      ],
+      "elapsed_s": 16.81
+    },
+    {
+      "assembly_key": "Main_Neutral",
+      "assembly": "5Speed_Manual_Transmission.iam",
+      "pair": [
+        "COUNTERSHAFT",
+        "GEAR_5"
+      ],
+      "category": "required_neutral",
+      "status": "OK",
+      "raw_count": 1,
+      "volume_mm3": 0.148148,
+      "verdict_code": "FLAG_REVIEW",
+      "verdict": "Small overlap 0.1-1 mm3 (above 0.1 mm3 threshold; review)",
+      "items": [
+        {
+          "volume_mm3": 0.148148,
+          "occ1": "COUNTERSHAFT",
+          "occ2": "GEAR_5"
+        }
+      ],
+      "elapsed_s": 11.02
+    },
+    {
+      "assembly_key": "Main_Neutral",
+      "assembly": "5Speed_Manual_Transmission.iam",
+      "pair": [
+        "COUNTERSHAFT",
+        "REV_OUT_GEAR"
+      ],
+      "category": "required_neutral",
+      "status": "OK",
+      "raw_count": 0,
+      "volume_mm3": 0.0,
+      "verdict_code": "PASS",
+      "verdict": "No interference (0 mm3)",
+      "items": [],
+      "elapsed_s": 5.82
+    },
+    {
+      "assembly_key": "Main_Neutral",
+      "assembly": "5Speed_Manual_Transmission.iam",
+      "pair": [
+        "REV_IDLER",
+        "REV_OUT_GEAR"
+      ],
+      "category": "required_neutral",
+      "status": "OK",
+      "raw_count": 0,
+      "volume_mm3": 0.0,
+      "verdict_code": "PASS",
+      "verdict": "No interference (0 mm3)",
+      "items": [],
+      "elapsed_s": 1.66
+    },
+    {
+      "assembly_key": "Main_Neutral",
+      "assembly": "5Speed_Manual_Transmission.iam",
+      "pair": [
+        "REV_IDLER",
+        "COUNTERSHAFT"
+      ],
+      "category": "required_neutral",
+      "status": "OK",
+      "raw_count": 0,
+      "volume_mm3": 0.0,
+      "verdict_code": "PASS",
+      "verdict": "No interference (0 mm3)",
+      "items": [],
+      "elapsed_s": 4.32
+    },
+    {
+      "assembly_key": "State_1st",
+      "assembly": "State_1st.iam",
+      "pair": [
+        "GEAR_1",
+        "SLEEVE_12"
+      ],
+      "category": "required_state",
+      "status": "OK",
+      "raw_count": 1,
+      "volume_mm3": 976.664589,
+      "verdict_code": "FAIL_INTERFERENCE",
+      "verdict": "INTERFERENCE >= 1 mm3 (gross volumetric overlap)",
+      "items": [
+        {
+          "volume_mm3": 976.664589,
+          "occ1": "SLEEVE_12",
+          "occ2": "GEAR_1"
+        }
+      ],
+      "elapsed_s": 5.67
+    },
+    {
+      "assembly_key": "State_1st",
+      "assembly": "State_1st.iam",
+      "pair": [
+        "SLEEVE_12",
+        "HUB_12"
+      ],
+      "category": "required_state",
+      "status": "OK",
+      "raw_count": 0,
+      "volume_mm3": 0.0,
+      "verdict_code": "PASS",
+      "verdict": "No interference (0 mm3)",
+      "items": [],
+      "elapsed_s": 0.65
+    },
+    {
+      "assembly_key": "State_1st",
+      "assembly": "State_1st.iam",
+      "pair": [
+        "GEAR_1",
+        "HUB_12"
+      ],
+      "category": "required_state",
+      "status": "OK",
+      "raw_count": 0,
+      "volume_mm3": 0.0,
+      "verdict_code": "PASS",
+      "verdict": "No interference (0 mm3)",
+      "items": [],
+      "elapsed_s": 0.6
+    },
+    {
+      "assembly_key": "State_1st",
+      "assembly": "State_1st.iam",
+      "pair": [
+        "RING_12R",
+        "GEAR_1"
+      ],
+      "category": "required_state",
+      "status": "OK",
+      "raw_count": 0,
+      "volume_mm3": 0.0,
+      "verdict_code": "PASS",
+      "verdict": "No interference (0 mm3)",
+      "items": [],
+      "elapsed_s": 1.76
+    },
+    {
+      "assembly_key": "State_1st",
+      "assembly": "State_1st.iam",
+      "pair": [
+        "RING_12R",
+        "SLEEVE_12"
+      ],
+      "category": "required_state",
+      "status": "OK",
+      "raw_count": 0,
+      "volume_mm3": 0.0,
+      "verdict_code": "PASS",
+      "verdict": "No interference (0 mm3)",
+      "items": [],
+      "elapsed_s": 0.65
+    },
+    {
+      "assembly_key": "State_1st",
+      "assembly": "State_1st.iam",
+      "pair": [
+        "RING_12R",
+        "HUB_12"
+      ],
+      "category": "required_state",
+      "status": "OK",
+      "raw_count": 0,
+      "volume_mm3": 0.0,
+      "verdict_code": "PASS",
+      "verdict": "No interference (0 mm3)",
+      "items": [],
+      "elapsed_s": 0.38
+    },
+    {
+      "assembly_key": "State_1st",
+      "assembly": "State_1st.iam",
+      "pair": [
+        "FORK_1_2",
+        "SLEEVE_12"
+      ],
+      "category": "required_state",
+      "status": "OK",
+      "raw_count": 1,
+      "volume_mm3": 85.528467,
+      "verdict_code": "FAIL_INTERFERENCE",
+      "verdict": "INTERFERENCE >= 1 mm3 (gross volumetric overlap)",
+      "items": [
+        {
+          "volume_mm3": 85.528467,
+          "occ1": "FORK_1_2",
+          "occ2": "SLEEVE_12"
+        }
+      ],
+      "elapsed_s": 2.12
+    },
+    {
+      "assembly_key": "State_1st",
+      "assembly": "State_1st.iam",
+      "pair": [
+        "FORK_1_2",
+        "GEAR_1"
+      ],
+      "category": "required_state",
+      "status": "OK",
+      "raw_count": 0,
+      "volume_mm3": 0.0,
+      "verdict_code": "PASS",
+      "verdict": "No interference (0 mm3)",
+      "items": [],
+      "elapsed_s": 1.45
+    },
+    {
+      "assembly_key": "State_1st",
+      "assembly": "State_1st.iam",
+      "pair": [
+        "FORK_1_2",
+        "HUB_12"
+      ],
+      "category": "required_state",
+      "status": "OK",
+      "raw_count": 0,
+      "volume_mm3": 0.0,
+      "verdict_code": "PASS",
+      "verdict": "No interference (0 mm3)",
+      "items": [],
+      "elapsed_s": 1.2
+    },
+    {
+      "assembly_key": "State_1st",
+      "assembly": "State_1st.iam",
+      "pair": [
+        "GEAR_2",
+        "OUTPUT_SHAFT"
+      ],
+      "category": "required_state",
+      "status": "OK",
+      "raw_count": 0,
+      "volume_mm3": 0.0,
+      "verdict_code": "PASS",
+      "verdict": "No interference (0 mm3)",
+      "items": [],
+      "elapsed_s": 3.48
+    },
+    {
+      "assembly_key": "State_1st",
+      "assembly": "State_1st.iam",
+      "pair": [
+        "GEAR_1",
+        "OUTPUT_SHAFT"
+      ],
+      "category": "required_state",
+      "status": "OK",
+      "raw_count": 0,
+      "volume_mm3": 0.0,
+      "verdict_code": "PASS",
+      "verdict": "No interference (0 mm3)",
+      "items": [],
+      "elapsed_s": 1.67
+    },
+    {
+      "assembly_key": "State_2nd",
+      "assembly": "State_2nd.iam",
+      "pair": [
+        "GEAR_2",
+        "SLEEVE_12"
+      ],
+      "category": "required_state",
+      "status": "OK",
+      "raw_count": 1,
+      "volume_mm3": 976.664587,
+      "verdict_code": "FAIL_INTERFERENCE",
+      "verdict": "INTERFERENCE >= 1 mm3 (gross volumetric overlap)",
+      "items": [
+        {
+          "volume_mm3": 976.664587,
+          "occ1": "SLEEVE_12",
+          "occ2": "GEAR_2"
+        }
+      ],
+      "elapsed_s": 4.99
+    },
+    {
+      "assembly_key": "State_2nd",
+      "assembly": "State_2nd.iam",
+      "pair": [
+        "SLEEVE_12",
+        "HUB_12"
+      ],
+      "category": "required_state",
+      "status": "OK",
+      "raw_count": 0,
+      "volume_mm3": 0.0,
+      "verdict_code": "PASS",
+      "verdict": "No interference (0 mm3)",
+      "items": [],
+      "elapsed_s": 0.59
+    },
+    {
+      "assembly_key": "State_2nd",
+      "assembly": "State_2nd.iam",
+      "pair": [
+        "GEAR_2",
+        "HUB_12"
+      ],
+      "category": "required_state",
+      "status": "OK",
+      "raw_count": 0,
+      "volume_mm3": 0.0,
+      "verdict_code": "PASS",
+      "verdict": "No interference (0 mm3)",
+      "items": [],
+      "elapsed_s": 0.81
+    },
+    {
+      "assembly_key": "State_2nd",
+      "assembly": "State_2nd.iam",
+      "pair": [
+        "FORK_1_2",
+        "SLEEVE_12"
+      ],
+      "category": "required_state",
+      "status": "OK",
+      "raw_count": 1,
+      "volume_mm3": 85.528467,
+      "verdict_code": "FAIL_INTERFERENCE",
+      "verdict": "INTERFERENCE >= 1 mm3 (gross volumetric overlap)",
+      "items": [
+        {
+          "volume_mm3": 85.528467,
+          "occ1": "FORK_1_2",
+          "occ2": "SLEEVE_12"
+        }
+      ],
+      "elapsed_s": 1.15
+    },
+    {
+      "assembly_key": "State_3rd",
+      "assembly": "State_3rd.iam",
+      "pair": [
+        "GEAR_3",
+        "SLEEVE_34"
+      ],
+      "category": "required_state",
+      "status": "OK",
+      "raw_count": 1,
+      "volume_mm3": 976.664587,
+      "verdict_code": "FAIL_INTERFERENCE",
+      "verdict": "INTERFERENCE >= 1 mm3 (gross volumetric overlap)",
+      "items": [
+        {
+          "volume_mm3": 976.664587,
+          "occ1": "SLEEVE_34",
+          "occ2": "GEAR_3"
+        }
+      ],
+      "elapsed_s": 2.87
+    },
+    {
+      "assembly_key": "State_3rd",
+      "assembly": "State_3rd.iam",
+      "pair": [
+        "SLEEVE_34",
+        "HUB_34"
+      ],
+      "category": "required_state",
+      "status": "OK",
+      "raw_count": 0,
+      "volume_mm3": 0.0,
+      "verdict_code": "PASS",
+      "verdict": "No interference (0 mm3)",
+      "items": [],
+      "elapsed_s": 0.71
+    },
+    {
+      "assembly_key": "State_3rd",
+      "assembly": "State_3rd.iam",
+      "pair": [
+        "RING_34R",
+        "GEAR_3"
+      ],
+      "category": "required_state",
+      "status": "OK",
+      "raw_count": 0,
+      "volume_mm3": 0.0,
+      "verdict_code": "PASS",
+      "verdict": "No interference (0 mm3)",
+      "items": [],
+      "elapsed_s": 0.82
+    },
+    {
+      "assembly_key": "State_3rd",
+      "assembly": "State_3rd.iam",
+      "pair": [
+        "FORK_3_4",
+        "SLEEVE_34"
+      ],
+      "category": "required_state",
+      "status": "OK",
+      "raw_count": 1,
+      "volume_mm3": 85.528467,
+      "verdict_code": "FAIL_INTERFERENCE",
+      "verdict": "INTERFERENCE >= 1 mm3 (gross volumetric overlap)",
+      "items": [
+        {
+          "volume_mm3": 85.528467,
+          "occ1": "FORK_3_4",
+          "occ2": "SLEEVE_34"
+        }
+      ],
+      "elapsed_s": 1.03
+    },
+    {
+      "assembly_key": "State_4th",
+      "assembly": "State_4th.iam",
+      "pair": [
+        "SLEEVE_34",
+        "INPUT_SHAFT"
+      ],
+      "category": "required_state",
+      "status": "OK",
+      "raw_count": 0,
+      "volume_mm3": 0.0,
+      "verdict_code": "PASS",
+      "verdict": "No interference (0 mm3)",
+      "items": [],
+      "elapsed_s": 1.91
+    },
+    {
+      "assembly_key": "State_4th",
+      "assembly": "State_4th.iam",
+      "pair": [
+        "SLEEVE_34",
+        "HUB_34"
+      ],
+      "category": "required_state",
+      "status": "OK",
+      "raw_count": 0,
+      "volume_mm3": 0.0,
+      "verdict_code": "PASS",
+      "verdict": "No interference (0 mm3)",
+      "items": [],
+      "elapsed_s": 0.47
+    },
+    {
+      "assembly_key": "State_4th",
+      "assembly": "State_4th.iam",
+      "pair": [
+        "INPUT_SHAFT",
+        "HUB_34"
+      ],
+      "category": "required_state",
+      "status": "OK",
+      "raw_count": 0,
+      "volume_mm3": 0.0,
+      "verdict_code": "PASS",
+      "verdict": "No interference (0 mm3)",
+      "items": [],
+      "elapsed_s": 0.27
+    },
+    {
+      "assembly_key": "State_4th",
+      "assembly": "State_4th.iam",
+      "pair": [
+        "INPUT_SHAFT",
+        "RING_34F"
+      ],
+      "category": "required_state",
+      "status": "OK",
+      "raw_count": 0,
+      "volume_mm3": 0.0,
+      "verdict_code": "PASS",
+      "verdict": "No interference (0 mm3)",
+      "items": [],
+      "elapsed_s": 0.18
+    },
+    {
+      "assembly_key": "State_4th",
+      "assembly": "State_4th.iam",
+      "pair": [
+        "INPUT_SHAFT",
+        "OUTPUT_SHAFT"
+      ],
+      "category": "required_state",
+      "status": "OK",
+      "raw_count": 0,
+      "volume_mm3": 0.0,
+      "verdict_code": "PASS",
+      "verdict": "No interference (0 mm3)",
+      "items": [],
+      "elapsed_s": 0.94
+    },
+    {
+      "assembly_key": "State_4th",
+      "assembly": "State_4th.iam",
+      "pair": [
+        "FORK_3_4",
+        "SLEEVE_34"
+      ],
+      "category": "required_state",
+      "status": "OK",
+      "raw_count": 1,
+      "volume_mm3": 85.528467,
+      "verdict_code": "FAIL_INTERFERENCE",
+      "verdict": "INTERFERENCE >= 1 mm3 (gross volumetric overlap)",
+      "items": [
+        {
+          "volume_mm3": 85.528467,
+          "occ1": "FORK_3_4",
+          "occ2": "SLEEVE_34"
+        }
+      ],
+      "elapsed_s": 0.88
+    },
+    {
+      "assembly_key": "State_5th",
+      "assembly": "State_5th.iam",
+      "pair": [
+        "GEAR_5",
+        "SLEEVE_5"
+      ],
+      "category": "required_state",
+      "status": "OK",
+      "raw_count": 1,
+      "volume_mm3": 635.225859,
+      "verdict_code": "FAIL_INTERFERENCE",
+      "verdict": "INTERFERENCE >= 1 mm3 (gross volumetric overlap)",
+      "items": [
+        {
+          "volume_mm3": 635.225859,
+          "occ1": "SLEEVE_5",
+          "occ2": "GEAR_5"
+        }
+      ],
+      "elapsed_s": 6.65
+    },
+    {
+      "assembly_key": "State_5th",
+      "assembly": "State_5th.iam",
+      "pair": [
+        "SLEEVE_5",
+        "HUB_5"
+      ],
+      "category": "required_state",
+      "status": "OK",
+      "raw_count": 0,
+      "volume_mm3": 0.0,
+      "verdict_code": "PASS",
+      "verdict": "No interference (0 mm3)",
+      "items": [],
+      "elapsed_s": 0.43
+    },
+    {
+      "assembly_key": "State_5th",
+      "assembly": "State_5th.iam",
+      "pair": [
+        "RING_5R",
+        "GEAR_5"
+      ],
+      "category": "required_state",
+      "status": "OK",
+      "raw_count": 0,
+      "volume_mm3": 0.0,
+      "verdict_code": "PASS",
+      "verdict": "No interference (0 mm3)",
+      "items": [],
+      "elapsed_s": 0.59
+    },
+    {
+      "assembly_key": "State_5th",
+      "assembly": "State_5th.iam",
+      "pair": [
+        "FORK_5",
+        "SLEEVE_5"
+      ],
+      "category": "required_state",
+      "status": "OK",
+      "raw_count": 1,
+      "volume_mm3": 85.528467,
+      "verdict_code": "FAIL_INTERFERENCE",
+      "verdict": "INTERFERENCE >= 1 mm3 (gross volumetric overlap)",
+      "items": [
+        {
+          "volume_mm3": 85.528467,
+          "occ1": "FORK_5",
+          "occ2": "SLEEVE_5"
+        }
+      ],
+      "elapsed_s": 0.93
+    },
+    {
+      "assembly_key": "State_Reverse",
+      "assembly": "State_Reverse.iam",
+      "pair": [
+        "REV_IDLER",
+        "COUNTERSHAFT"
+      ],
+      "category": "required_state",
+      "status": "OK",
+      "raw_count": 0,
+      "volume_mm3": 0.0,
+      "verdict_code": "PASS",
+      "verdict": "No interference (0 mm3)",
+      "items": [],
+      "elapsed_s": 10.39
+    },
+    {
+      "assembly_key": "State_Reverse",
+      "assembly": "State_Reverse.iam",
+      "pair": [
+        "REV_IDLER",
+        "REV_OUT_GEAR"
+      ],
+      "category": "required_state",
+      "status": "OK",
+      "raw_count": 0,
+      "volume_mm3": 0.0,
+      "verdict_code": "PASS",
+      "verdict": "No interference (0 mm3)",
+      "items": [],
+      "elapsed_s": 1.32
+    },
+    {
+      "assembly_key": "State_Reverse",
+      "assembly": "State_Reverse.iam",
+      "pair": [
+        "COUNTERSHAFT",
+        "REV_OUT_GEAR"
+      ],
+      "category": "required_state",
+      "status": "OK",
+      "raw_count": 0,
+      "volume_mm3": 0.0,
+      "verdict_code": "PASS",
+      "verdict": "No interference (0 mm3)",
+      "items": [],
+      "elapsed_s": 3.45
+    },
+    {
+      "assembly_key": "State_Reverse",
+      "assembly": "State_Reverse.iam",
+      "pair": [
+        "REV_IDLER",
+        "FORK_R"
+      ],
+      "category": "required_state",
+      "status": "OK",
+      "raw_count": 1,
+      "volume_mm3": 690.354184,
+      "verdict_code": "FAIL_INTERFERENCE",
+      "verdict": "INTERFERENCE >= 1 mm3 (gross volumetric overlap)",
+      "items": [
+        {
+          "volume_mm3": 690.354184,
+          "occ1": "REV_IDLER",
+          "occ2": "FORK_R"
+        }
+      ],
+      "elapsed_s": 1.51
+    },
+    {
+      "assembly_key": "State_Reverse",
+      "assembly": "State_Reverse.iam",
+      "pair": [
+        "REV_IDLER",
+        "REV_PIN"
+      ],
+      "category": "required_state",
+      "status": "OK",
+      "raw_count": 0,
+      "volume_mm3": 0.0,
+      "verdict_code": "PASS",
+      "verdict": "No interference (0 mm3)",
+      "items": [],
+      "elapsed_s": 0.49
+    },
+    {
+      "assembly_key": "State_Reverse",
+      "assembly": "State_Reverse.iam",
+      "pair": [
+        "REV_IDLER",
+        "REV_WASHER_F"
+      ],
+      "category": "required_state",
+      "status": "OK",
+      "raw_count": 1,
+      "volume_mm3": 1102.699021,
+      "verdict_code": "FAIL_INTERFERENCE",
+      "verdict": "INTERFERENCE >= 1 mm3 (gross volumetric overlap)",
+      "items": [
+        {
+          "volume_mm3": 1102.699021,
+          "occ1": "REV_WASHER_F",
+          "occ2": "REV_IDLER"
+        }
+      ],
+      "elapsed_s": 1.64
+    },
+    {
+      "assembly_key": "State_Reverse",
+      "assembly": "State_Reverse.iam",
+      "pair": [
+        "REV_IDLER",
+        "REV_WASHER_R"
+      ],
+      "category": "required_state",
+      "status": "OK",
+      "raw_count": 0,
+      "volume_mm3": 0.0,
+      "verdict_code": "PASS",
+      "verdict": "No interference (0 mm3)",
+      "items": [],
+      "elapsed_s": 0.22
+    },
+    {
+      "assembly_key": "State_Reverse",
+      "assembly": "State_Reverse.iam",
+      "pair": [
+        "FORK_R",
+        "REV_OUT_GEAR"
+      ],
+      "category": "required_state",
+      "status": "OK",
+      "raw_count": 0,
+      "volume_mm3": 0.0,
+      "verdict_code": "PASS",
+      "verdict": "No interference (0 mm3)",
+      "items": [],
+      "elapsed_s": 0.64
+    },
+    {
+      "assembly_key": "State_Reverse",
+      "assembly": "State_Reverse.iam",
+      "pair": [
+        "GEAR_5",
+        "REV_IDLER"
+      ],
+      "category": "required_state",
+      "status": "OK",
+      "raw_count": 0,
+      "volume_mm3": 0.0,
+      "verdict_code": "PASS",
+      "verdict": "No interference (0 mm3)",
+      "items": [],
+      "elapsed_s": 1.01
+    },
+    {
+      "assembly_key": "State_Reverse",
+      "assembly": "State_Reverse.iam",
+      "pair": [
+        "REV_IDLER",
+        "LOWER_CASING"
+      ],
+      "category": "housing_clearance",
+      "status": "OK",
+      "raw_count": 1,
+      "volume_mm3": 11351.546056,
+      "verdict_code": "FAIL_INTERFERENCE",
+      "verdict": "INTERFERENCE >= 1 mm3 (gross volumetric overlap)",
+      "items": [
+        {
+          "volume_mm3": 11351.546056,
+          "occ1": "LOWER_CASING",
+          "occ2": "REV_IDLER"
+        }
+      ],
+      "elapsed_s": 0.88
+    },
+    {
+      "assembly_key": "State_Reverse",
+      "assembly": "State_Reverse.iam",
+      "pair": [
+        "COUNTERSHAFT",
+        "LOWER_CASING"
+      ],
+      "category": "housing_clearance",
+      "status": "OK",
+      "raw_count": 1,
+      "volume_mm3": 7642.666169,
+      "verdict_code": "FAIL_INTERFERENCE",
+      "verdict": "INTERFERENCE >= 1 mm3 (gross volumetric overlap)",
+      "items": [
+        {
+          "volume_mm3": 7642.666169,
+          "occ1": "LOWER_CASING",
+          "occ2": "COUNTERSHAFT"
+        }
+      ],
+      "elapsed_s": 10.79
+    },
+    {
+      "assembly_key": "State_Reverse",
+      "assembly": "State_Reverse.iam",
+      "pair": [
+        "COUNTERSHAFT",
+        "UPPER_COVER"
+      ],
+      "category": "housing_clearance",
+      "status": "OK",
+      "raw_count": 1,
+      "volume_mm3": 6283.185307,
+      "verdict_code": "FAIL_INTERFERENCE",
+      "verdict": "INTERFERENCE >= 1 mm3 (gross volumetric overlap)",
+      "items": [
+        {
+          "volume_mm3": 6283.185307,
+          "occ1": "COUNTERSHAFT",
+          "occ2": "UPPER_COVER"
+        }
+      ],
+      "elapsed_s": 7.33
+    },
+    {
+      "assembly_key": "State_Neutral",
+      "assembly": "State_Neutral.iam",
+      "pair": [
+        "INPUT_SHAFT",
+        "COUNTERSHAFT"
+      ],
+      "category": "confirmation_neutral_config",
+      "status": "OK",
+      "raw_count": 1,
+      "volume_mm3": 0.063799,
+      "verdict_code": "ACCEPTED_NUMERICAL",
+      "verdict": "Small numerical contact < 0.1 mm3 (below interference threshold)",
+      "items": [
+        {
+          "volume_mm3": 0.063799,
+          "occ1": "INPUT_SHAFT",
+          "occ2": "COUNTERSHAFT"
+        }
+      ],
+      "elapsed_s": 21.1
+    },
+    {
+      "assembly_key": "State_Neutral",
+      "assembly": "State_Neutral.iam",
+      "pair": [
+        "COUNTERSHAFT",
+        "GEAR_1"
+      ],
+      "category": "confirmation_neutral_config",
+      "status": "OK",
+      "raw_count": 1,
+      "volume_mm3": 0.026011,
+      "verdict_code": "ACCEPTED_NUMERICAL",
+      "verdict": "Small numerical contact < 0.1 mm3 (below interference threshold)",
+      "items": [
+        {
+          "volume_mm3": 0.026011,
+          "occ1": "COUNTERSHAFT",
+          "occ2": "GEAR_1"
+        }
+      ],
+      "elapsed_s": 17.16
+    },
+    {
+      "assembly_key": "State_Neutral",
+      "assembly": "State_Neutral.iam",
+      "pair": [
+        "COUNTERSHAFT",
+        "GEAR_2"
+      ],
+      "category": "confirmation_neutral_config",
+      "status": "OK",
+      "raw_count": 1,
+      "volume_mm3": 0.028167,
+      "verdict_code": "ACCEPTED_NUMERICAL",
+      "verdict": "Small numerical contact < 0.1 mm3 (below interference threshold)",
+      "items": [
+        {
+          "volume_mm3": 0.028167,
+          "occ1": "COUNTERSHAFT",
+          "occ2": "GEAR_2"
+        }
+      ],
+      "elapsed_s": 11.68
+    },
+    {
+      "assembly_key": "State_Neutral",
+      "assembly": "State_Neutral.iam",
+      "pair": [
+        "COUNTERSHAFT",
+        "GEAR_3"
+      ],
+      "category": "confirmation_neutral_config",
+      "status": "OK",
+      "raw_count": 1,
+      "volume_mm3": 0.027361,
+      "verdict_code": "ACCEPTED_NUMERICAL",
+      "verdict": "Small numerical contact < 0.1 mm3 (below interference threshold)",
+      "items": [
+        {
+          "volume_mm3": 0.027361,
+          "occ1": "COUNTERSHAFT",
+          "occ2": "GEAR_3"
+        }
+      ],
+      "elapsed_s": 9.97
+    },
+    {
+      "assembly_key": "State_Neutral",
+      "assembly": "State_Neutral.iam",
+      "pair": [
+        "COUNTERSHAFT",
+        "GEAR_5"
+      ],
+      "category": "confirmation_neutral_config",
+      "status": "OK",
+      "raw_count": 1,
+      "volume_mm3": 0.148148,
+      "verdict_code": "FLAG_REVIEW",
+      "verdict": "Small overlap 0.1-1 mm3 (above 0.1 mm3 threshold; review)",
+      "items": [
+        {
+          "volume_mm3": 0.148148,
+          "occ1": "COUNTERSHAFT",
+          "occ2": "GEAR_5"
+        }
+      ],
+      "elapsed_s": 9.02
+    },
+    {
+      "assembly_key": "State_Neutral",
+      "assembly": "State_Neutral.iam",
+      "pair": [
+        "COUNTERSHAFT",
+        "REV_OUT_GEAR"
+      ],
+      "category": "confirmation_neutral_config",
+      "status": "OK",
+      "raw_count": 0,
+      "volume_mm3": 0.0,
+      "verdict_code": "PASS",
+      "verdict": "No interference (0 mm3)",
+      "items": [],
+      "elapsed_s": 3.83
+    },
+    {
+      "assembly_key": "State_Neutral",
+      "assembly": "State_Neutral.iam",
+      "pair": [
+        "REV_IDLER",
+        "REV_OUT_GEAR"
+      ],
+      "category": "confirmation_neutral_config",
+      "status": "OK",
+      "raw_count": 0,
+      "volume_mm3": 0.0,
+      "verdict_code": "PASS",
+      "verdict": "No interference (0 mm3)",
+      "items": [],
+      "elapsed_s": 1.02
+    },
+    {
+      "assembly_key": "State_Neutral",
+      "assembly": "State_Neutral.iam",
+      "pair": [
+        "REV_IDLER",
+        "COUNTERSHAFT"
+      ],
+      "category": "confirmation_neutral_config",
+      "status": "OK",
+      "raw_count": 0,
+      "volume_mm3": 0.0,
+      "verdict_code": "PASS",
+      "verdict": "No interference (0 mm3)",
+      "items": [],
+      "elapsed_s": 3.29
+    },
+    {
+      "assembly_key": "State_Neutral",
+      "assembly": "State_Neutral.iam",
+      "pair": [
+        "GEAR_1",
+        "LOWER_CASING"
+      ],
+      "category": "housing_clearance",
+      "status": "OK",
+      "raw_count": 0,
+      "volume_mm3": 0.0,
+      "verdict_code": "PASS",
+      "verdict": "No interference (0 mm3)",
+      "items": [],
+      "elapsed_s": 1.26
+    },
+    {
+      "assembly_key": "State_Neutral",
+      "assembly": "State_Neutral.iam",
+      "pair": [
+        "OUTPUT_SHAFT",
+        "REAR_COVER"
+      ],
+      "category": "housing_clearance",
+      "status": "OK",
+      "raw_count": 0,
+      "volume_mm3": 0.0,
+      "verdict_code": "PASS",
+      "verdict": "No interference (0 mm3)",
+      "items": [],
+      "elapsed_s": 0.27
+    },
+    {
+      "assembly_key": "State_Neutral",
+      "assembly": "State_Neutral.iam",
+      "pair": [
+        "FORK_1_2",
+        "SLEEVE_12"
+      ],
+      "category": "diagnostic_neutral",
+      "status": "OK",
+      "raw_count": 1,
+      "volume_mm3": 85.528467,
+      "verdict_code": "FAIL_INTERFERENCE",
+      "verdict": "INTERFERENCE >= 1 mm3 (gross volumetric overlap)",
+      "items": [
+        {
+          "volume_mm3": 85.528467,
+          "occ1": "FORK_1_2",
+          "occ2": "SLEEVE_12"
+        }
+      ],
+      "elapsed_s": 0.27
+    },
+    {
+      "assembly_key": "State_Neutral",
+      "assembly": "State_Neutral.iam",
+      "pair": [
+        "FORK_3_4",
+        "SLEEVE_34"
+      ],
+      "category": "diagnostic_neutral",
+      "status": "OK",
+      "raw_count": 1,
+      "volume_mm3": 85.528467,
+      "verdict_code": "FAIL_INTERFERENCE",
+      "verdict": "INTERFERENCE >= 1 mm3 (gross volumetric overlap)",
+      "items": [
+        {
+          "volume_mm3": 85.528467,
+          "occ1": "FORK_3_4",
+          "occ2": "SLEEVE_34"
+        }
+      ],
+      "elapsed_s": 0.18
+    },
+    {
+      "assembly_key": "State_Neutral",
+      "assembly": "State_Neutral.iam",
+      "pair": [
+        "FORK_5",
+        "SLEEVE_5"
+      ],
+      "category": "diagnostic_neutral",
+      "status": "OK",
+      "raw_count": 1,
+      "volume_mm3": 85.528467,
+      "verdict_code": "FAIL_INTERFERENCE",
+      "verdict": "INTERFERENCE >= 1 mm3 (gross volumetric overlap)",
+      "items": [
+        {
+          "volume_mm3": 85.528467,
+          "occ1": "FORK_5",
+          "occ2": "SLEEVE_5"
+        }
+      ],
+      "elapsed_s": 0.2
+    },
+    {
+      "assembly_key": "State_Neutral",
+      "assembly": "State_Neutral.iam",
+      "pair": [
+        "REV_IDLER",
+        "REV_WASHER_F"
+      ],
+      "category": "diagnostic_neutral",
+      "status": "OK",
+      "raw_count": 0,
+      "volume_mm3": 0.0,
+      "verdict_code": "PASS",
+      "verdict": "No interference (0 mm3)",
+      "items": [],
+      "elapsed_s": 0.05
+    },
+    {
+      "assembly_key": "State_Neutral",
+      "assembly": "State_Neutral.iam",
+      "pair": [
+        "REV_IDLER",
+        "FORK_R"
+      ],
+      "category": "diagnostic_neutral",
+      "status": "OK",
+      "raw_count": 1,
+      "volume_mm3": 690.354184,
+      "verdict_code": "FAIL_INTERFERENCE",
+      "verdict": "INTERFERENCE >= 1 mm3 (gross volumetric overlap)",
+      "items": [
+        {
+          "volume_mm3": 690.354184,
+          "occ1": "REV_IDLER",
+          "occ2": "FORK_R"
+        }
+      ],
+      "elapsed_s": 0.22
+    },
+    {
+      "assembly_key": "State_Neutral",
+      "assembly": "State_Neutral.iam",
+      "pair": [
+        "REV_IDLER",
+        "LOWER_CASING"
+      ],
+      "category": "diagnostic_neutral",
+      "status": "OK",
+      "raw_count": 0,
+      "volume_mm3": 0.0,
+      "verdict_code": "PASS",
+      "verdict": "No interference (0 mm3)",
+      "items": [],
+      "elapsed_s": 0.11
+    },
+    {
+      "assembly_key": "State_Neutral",
+      "assembly": "State_Neutral.iam",
+      "pair": [
+        "COUNTERSHAFT",
+        "LOWER_CASING"
+      ],
+      "category": "diagnostic_neutral",
+      "status": "OK",
+      "raw_count": 1,
+      "volume_mm3": 7642.666169,
+      "verdict_code": "FAIL_INTERFERENCE",
+      "verdict": "INTERFERENCE >= 1 mm3 (gross volumetric overlap)",
+      "items": [
+        {
+          "volume_mm3": 7642.666169,
+          "occ1": "LOWER_CASING",
+          "occ2": "COUNTERSHAFT"
+        }
+      ],
+      "elapsed_s": 4.83
+    },
+    {
+      "assembly_key": "State_Neutral",
+      "assembly": "State_Neutral.iam",
+      "pair": [
+        "COUNTERSHAFT",
+        "UPPER_COVER"
+      ],
+      "category": "diagnostic_neutral",
+      "status": "OK",
+      "raw_count": 1,
+      "volume_mm3": 6283.185307,
+      "verdict_code": "FAIL_INTERFERENCE",
+      "verdict": "INTERFERENCE >= 1 mm3 (gross volumetric overlap)",
+      "items": [
+        {
+          "volume_mm3": 6283.185307,
+          "occ1": "COUNTERSHAFT",
+          "occ2": "UPPER_COVER"
+        }
+      ],
+      "elapsed_s": 5.04
+    }
+  ]
+}

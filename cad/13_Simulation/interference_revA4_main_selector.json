@@ -1,0 +1,156 @@
+{
+ "timestamp": "2026-12-23 23:40:36",
+ "note": "Rev A.4 main-assembly selector-region interference at State_Neutral (new gate plate, lever, finger, tower chamber, selector window, lockout plunger)",
+ "tests": [
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "SHIFT_LEVER",
+    "LEVER_HOUSING"
+   ],
+   "volume_mm3": 0.0,
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "SHIFT_LEVER",
+    "GATE_PLATE"
+   ],
+   "volume_mm3": 0.0,
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "SELECTOR_FINGER",
+    "LEVER_HOUSING"
+   ],
+   "volume_mm3": 0.0,
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "SELECTOR_FINGER",
+    "UPPER_COVER"
+   ],
+   "volume_mm3": 0.0,
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "SELECTOR_FINGER",
+    "FORK_1_2"
+   ],
+   "volume_mm3": 0.0,
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "SELECTOR_FINGER",
+    "RAIL_3_4"
+   ],
+   "volume_mm3": 0.0,
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "SELECTOR_FINGER",
+    "RAIL_5"
+   ],
+   "volume_mm3": 0.0,
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "SELECTOR_FINGER",
+    "RAIL_R"
+   ],
+   "volume_mm3": 0.0,
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "LOCKOUT_PLUNGER",
+    "GATE_PLATE"
+   ],
+   "volume_mm3": 0,
+   "verdict": "PASS",
+   "note": "re-tested after state-config lockout constraint update"
+  },
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "LOCKOUT_PLUNGER",
+    "SHIFT_LEVER"
+   ],
+   "volume_mm3": 0.0,
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "GATE_PLATE",
+    "LEVER_HOUSING"
+   ],
+   "volume_mm3": 0.0,
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "RAIL_3_4",
+    "UPPER_COVER"
+   ],
+   "volume_mm3": 0.0,
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "RAIL_5",
+    "UPPER_COVER"
+   ],
+   "volume_mm3": 0.0,
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "FORK_3_4",
+    "UPPER_COVER"
+   ],
+   "volume_mm3": 0.0,
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "FORK_5",
+    "UPPER_COVER"
+   ],
+   "volume_mm3": 0.0,
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "RAIL_1_2",
+    "FORK_1_2"
+   ],
+   "volume_mm3": 0.0,
+   "verdict": "PASS"
+  }
+ ],
+ "summary": {
+  "checks": 16,
+  "pass": 16,
+  "fail": 0
+ }
+}

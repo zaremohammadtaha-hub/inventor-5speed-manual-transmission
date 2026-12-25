@@ -1,0 +1,641 @@
+{
+ "note": "Rev A.2 post-fix targeted 3D interference verification: 70 tested rows = 68 unique (assembly, unordered pair) combinations. (FORK_R, REV_IDLER) is listed twice with reversed pair order in State_Neutral and State_Reverse (interference is symmetric). Latest result per (assembly, unordered pair); all 68 PASS 0.0 mm3. Corrected after QA_Closure_Report C-07.",
+ "unique_pairs": 68,
+ "verdict_counts": {
+  "PASS": 70
+ },
+ "tests": [
+  {
+   "assembly": "State_1st.iam",
+   "pair": [
+    "FORK_1_2",
+    "GEAR_1"
+   ],
+   "volume_mm3": 0.0,
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_1st.iam",
+   "pair": [
+    "FORK_1_2",
+    "SLEEVE_12"
+   ],
+   "volume_mm3": 0.0,
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_1st.iam",
+   "pair": [
+    "GEAR_1",
+    "SLEEVE_12"
+   ],
+   "volume_mm3": 0.0,
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_2nd.iam",
+   "pair": [
+    "FORK_1_2",
+    "SLEEVE_12"
+   ],
+   "volume_mm3": 0.0,
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_2nd.iam",
+   "pair": [
+    "GEAR_2",
+    "SLEEVE_12"
+   ],
+   "volume_mm3": 0.0,
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_3rd.iam",
+   "pair": [
+    "FORK_3_4",
+    "SLEEVE_34"
+   ],
+   "volume_mm3": 0.0,
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_3rd.iam",
+   "pair": [
+    "GEAR_3",
+    "SLEEVE_34"
+   ],
+   "volume_mm3": 0.0,
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_4th.iam",
+   "pair": [
+    "FORK_3_4",
+    "SLEEVE_34"
+   ],
+   "volume_mm3": 0.0,
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_4th.iam",
+   "pair": [
+    "SLEEVE_34",
+    "INPUT_SHAFT"
+   ],
+   "volume_mm3": 0.0,
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_5th.iam",
+   "pair": [
+    "FORK_5",
+    "SLEEVE_5"
+   ],
+   "volume_mm3": 0.0,
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_5th.iam",
+   "pair": [
+    "GEAR_5",
+    "SLEEVE_5"
+   ],
+   "volume_mm3": 0.0,
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "COUNTERSHAFT",
+    "LOWER_CASING"
+   ],
+   "volume_mm3": 0.0,
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "COUNTERSHAFT",
+    "UPPER_COVER"
+   ],
+   "volume_mm3": 0.0,
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "FORK_1_2",
+    "SLEEVE_12"
+   ],
+   "volume_mm3": 0.0,
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "FORK_3_4",
+    "SLEEVE_34"
+   ],
+   "volume_mm3": 0.0,
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "FORK_5",
+    "SLEEVE_5"
+   ],
+   "volume_mm3": 0.0,
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "FORK_R",
+    "COUNTERSHAFT"
+   ],
+   "volume_mm3": 0.0,
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "FORK_R",
+    "GEAR_5"
+   ],
+   "volume_mm3": 0.0,
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "FORK_R",
+    "LOWER_CASING"
+   ],
+   "volume_mm3": 0.0,
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "FORK_R",
+    "REAR_COVER"
+   ],
+   "volume_mm3": 0.0,
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "FORK_R",
+    "REV_IDLER"
+   ],
+   "volume_mm3": 0.0,
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "FORK_R",
+    "REV_OUT_GEAR"
+   ],
+   "volume_mm3": 0.0,
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "FORK_R",
+    "UPPER_COVER"
+   ],
+   "volume_mm3": 0.0,
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "FRONT_RETAINER",
+    "LOWER_CASING"
+   ],
+   "volume_mm3": 0.0,
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "FRONT_RETAINER",
+    "UPPER_COVER"
+   ],
+   "volume_mm3": 0.0,
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "GEAR_1",
+    "LOWER_CASING"
+   ],
+   "volume_mm3": 0.0,
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "GEAR_1",
+    "UPPER_COVER"
+   ],
+   "volume_mm3": 0.0,
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "INPUT_SHAFT",
+    "FRONT_RETAINER"
+   ],
+   "volume_mm3": 0.0,
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "INPUT_SHAFT",
+    "LOWER_CASING"
+   ],
+   "volume_mm3": 0.0,
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "INPUT_SHAFT",
+    "UPPER_COVER"
+   ],
+   "volume_mm3": 0.0,
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "OUTPUT_SHAFT",
+    "LOWER_CASING"
+   ],
+   "volume_mm3": 0.0,
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "OUTPUT_SHAFT",
+    "REAR_COVER"
+   ],
+   "volume_mm3": 0.0,
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "OUTPUT_SHAFT",
+    "UPPER_COVER"
+   ],
+   "volume_mm3": 0.0,
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "REAR_COVER",
+    "LOWER_CASING"
+   ],
+   "volume_mm3": 0.0,
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "REAR_COVER",
+    "UPPER_COVER"
+   ],
+   "volume_mm3": 0.0,
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "REV_IDLER",
+    "FORK_R"
+   ],
+   "volume_mm3": 0.0,
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "REV_IDLER",
+    "LOWER_CASING"
+   ],
+   "volume_mm3": 0.0,
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "REV_IDLER",
+    "REAR_COVER"
+   ],
+   "volume_mm3": 0.0,
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "REV_IDLER",
+    "REV_PIN"
+   ],
+   "volume_mm3": 0.0,
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "REV_IDLER",
+    "REV_WASHER_F"
+   ],
+   "volume_mm3": 0.0,
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "REV_IDLER",
+    "REV_WASHER_R"
+   ],
+   "volume_mm3": 0.0,
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "REV_IDLER",
+    "UPPER_COVER"
+   ],
+   "volume_mm3": 0.0,
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "REV_WASHER_F",
+    "REV_PIN"
+   ],
+   "volume_mm3": 0.0,
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "REV_WASHER_F",
+    "REV_WASHER_R"
+   ],
+   "volume_mm3": 0.0,
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "REV_WASHER_R",
+    "REV_PIN"
+   ],
+   "volume_mm3": 0.0,
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_Reverse.iam",
+   "pair": [
+    "COUNTERSHAFT",
+    "LOWER_CASING"
+   ],
+   "volume_mm3": 0.0,
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_Reverse.iam",
+   "pair": [
+    "COUNTERSHAFT",
+    "UPPER_COVER"
+   ],
+   "volume_mm3": 0.0,
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_Reverse.iam",
+   "pair": [
+    "FORK_R",
+    "LOWER_CASING"
+   ],
+   "volume_mm3": 0.0,
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_Reverse.iam",
+   "pair": [
+    "FORK_R",
+    "RAIL_R"
+   ],
+   "volume_mm3": 0.0,
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_Reverse.iam",
+   "pair": [
+    "FORK_R",
+    "REAR_COVER"
+   ],
+   "volume_mm3": 0.0,
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_Reverse.iam",
+   "pair": [
+    "FORK_R",
+    "REV_IDLER"
+   ],
+   "volume_mm3": 0.0,
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_Reverse.iam",
+   "pair": [
+    "FORK_R",
+    "REV_OUT_GEAR"
+   ],
+   "volume_mm3": 0.0,
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_Reverse.iam",
+   "pair": [
+    "FORK_R",
+    "UPPER_COVER"
+   ],
+   "volume_mm3": 0.0,
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_Reverse.iam",
+   "pair": [
+    "INPUT_SHAFT",
+    "LOWER_CASING"
+   ],
+   "volume_mm3": 0.0,
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_Reverse.iam",
+   "pair": [
+    "OUTPUT_SHAFT",
+    "LOWER_CASING"
+   ],
+   "volume_mm3": 0.0,
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_Reverse.iam",
+   "pair": [
+    "OUTPUT_SHAFT",
+    "REAR_COVER"
+   ],
+   "volume_mm3": 0.0,
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_Reverse.iam",
+   "pair": [
+    "OUTPUT_SHAFT",
+    "UPPER_COVER"
+   ],
+   "volume_mm3": 0.0,
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_Reverse.iam",
+   "pair": [
+    "REAR_COVER",
+    "LOWER_CASING"
+   ],
+   "volume_mm3": 0.0,
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_Reverse.iam",
+   "pair": [
+    "REAR_COVER",
+    "UPPER_COVER"
+   ],
+   "volume_mm3": 0.0,
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_Reverse.iam",
+   "pair": [
+    "REV_IDLER",
+    "COUNTERSHAFT"
+   ],
+   "volume_mm3": 0.0,
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_Reverse.iam",
+   "pair": [
+    "REV_IDLER",
+    "FORK_R"
+   ],
+   "volume_mm3": 0.0,
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_Reverse.iam",
+   "pair": [
+    "REV_IDLER",
+    "LOWER_CASING"
+   ],
+   "volume_mm3": 0.0,
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_Reverse.iam",
+   "pair": [
+    "REV_IDLER",
+    "REAR_COVER"
+   ],
+   "volume_mm3": 0.0,
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_Reverse.iam",
+   "pair": [
+    "REV_IDLER",
+    "REV_OUT_GEAR"
+   ],
+   "volume_mm3": 0.0,
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_Reverse.iam",
+   "pair": [
+    "REV_IDLER",
+    "REV_PIN"
+   ],
+   "volume_mm3": 0.0,
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_Reverse.iam",
+   "pair": [
+    "REV_IDLER",
+    "REV_WASHER_F"
+   ],
+   "volume_mm3": 0.0,
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_Reverse.iam",
+   "pair": [
+    "REV_IDLER",
+    "REV_WASHER_R"
+   ],
+   "volume_mm3": 0.0,
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_Reverse.iam",
+   "pair": [
+    "REV_IDLER",
+    "UPPER_COVER"
+   ],
+   "volume_mm3": 0.0,
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_Reverse.iam",
+   "pair": [
+    "REV_WASHER_F",
+    "LOWER_CASING"
+   ],
+   "volume_mm3": 0.0,
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_Reverse.iam",
+   "pair": [
+    "REV_WASHER_F",
+    "UPPER_COVER"
+   ],
+   "volume_mm3": 0.0,
+   "verdict": "PASS"
+  }
+ ],
+ "rows_tested": 70,
+ "unique_pairs_unordered": 68
+}

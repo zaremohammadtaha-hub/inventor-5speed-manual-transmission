@@ -1,0 +1,157 @@
+{
+ "Neutral": {
+  "state": "Neutral",
+  "file": "<WORKSPACE>\\5Speed_Manual_Transmission\\13_Simulation\\Configurations\\State_Neutral.iam",
+  "unhealthy": [],
+  "angles_deg": {
+   "INPUT_SHAFT": 90.0,
+   "COUNTERSHAFT": -85.714,
+   "GEAR_1": 91.915,
+   "GEAR_2": 91.353,
+   "GEAR_3": 90.691,
+   "GEAR_5": 105.093,
+   "OUTPUT_SHAFT": -0.0,
+   "REV_IDLER": 162.875,
+   "REV_OUT_GEAR": 60.537
+  },
+  "elapsed_s": 24.2
+ },
+ "1st": {
+  "state": "1st",
+  "file": "<WORKSPACE>\\5Speed_Manual_Transmission\\13_Simulation\\Configurations\\State_1st.iam",
+  "drive_constraint_deg": 276.9231,
+  "engage": {
+   "S12_Travel": "8.8 mm",
+   "Rail_12_Pos": "8.8 mm"
+  },
+  "coupling": "LOCK_1",
+  "unhealthy": [],
+  "angles_deg": {
+   "INPUT_SHAFT": 83.077,
+   "COUNTERSHAFT": -81.429,
+   "GEAR_1": 90.0,
+   "GEAR_2": 87.97,
+   "GEAR_3": 85.576,
+   "GEAR_5": 96.708,
+   "OUTPUT_SHAFT": -0.0,
+   "REV_IDLER": 162.875,
+   "REV_OUT_GEAR": 60.537
+  },
+  "elapsed_s": 65.3
+ },
+ "2nd": {
+  "state": "2nd",
+  "file": "<WORKSPACE>\\5Speed_Manual_Transmission\\13_Simulation\\Configurations\\State_2nd.iam",
+  "drive_constraint_deg": 272.7692,
+  "engage": {
+   "S12_Travel": "-8.8 mm",
+   "Rail_12_Pos": "-8.8 mm"
+  },
+  "coupling": "LOCK_2",
+  "unhealthy": [],
+  "angles_deg": {
+   "INPUT_SHAFT": 87.231,
+   "COUNTERSHAFT": -84.0,
+   "GEAR_1": 91.149,
+   "GEAR_2": 90.0,
+   "GEAR_3": 88.645,
+   "GEAR_5": 101.739,
+   "OUTPUT_SHAFT": -0.0,
+   "REV_IDLER": 162.875,
+   "REV_OUT_GEAR": 60.537
+  },
+  "elapsed_s": 78.5
+ },
+ "3rd": {
+  "state": "3rd",
+  "file": "<WORKSPACE>\\5Speed_Manual_Transmission\\13_Simulation\\Configurations\\State_3rd.iam",
+  "drive_constraint_deg": 270.9356,
+  "engage": {
+   "S34_Travel": "8.8 mm",
+   "Rail_34_Pos": "8.8 mm"
+  },
+  "coupling": "LOCK_3",
+  "unhealthy": [],
+  "angles_deg": {
+   "INPUT_SHAFT": 89.064,
+   "COUNTERSHAFT": -85.135,
+   "GEAR_1": 91.656,
+   "GEAR_2": 90.896,
+   "GEAR_3": 90.0,
+   "GEAR_5": 103.96,
+   "OUTPUT_SHAFT": -0.0,
+   "REV_IDLER": 162.875,
+   "REV_OUT_GEAR": 60.537
+  },
+  "elapsed_s": 140.4
+ },
+ "4th": {
+  "state": "4th",
+  "file": "<WORKSPACE>\\5Speed_Manual_Transmission\\13_Simulation\\Configurations\\State_4th.iam",
+  "drive_constraint_deg": 270.0,
+  "engage": {
+   "S34_Travel": "-8.8 mm",
+   "Rail_34_Pos": "-8.8 mm"
+  },
+  "coupling": "LOCK_4",
+  "unhealthy": [],
+  "angles_deg": {
+   "INPUT_SHAFT": 90.0,
+   "COUNTERSHAFT": -85.714,
+   "GEAR_1": 91.915,
+   "GEAR_2": 91.353,
+   "GEAR_3": 90.691,
+   "GEAR_5": 105.093,
+   "OUTPUT_SHAFT": -0.0,
+   "REV_IDLER": 162.875,
+   "REV_OUT_GEAR": 60.537
+  },
+  "elapsed_s": 83.3
+ },
+ "5th": {
+  "state": "5th",
+  "file": "<WORKSPACE>\\5Speed_Manual_Transmission\\13_Simulation\\Configurations\\State_5th.iam",
+  "drive_constraint_deg": 270.0769,
+  "engage": {
+   "S5_Travel": "8.8 mm",
+   "Rail_5_Pos": "8.8 mm"
+  },
+  "coupling": "LOCK_5",
+  "unhealthy": [],
+  "angles_deg": {
+   "INPUT_SHAFT": 89.923,
+   "COUNTERSHAFT": -85.667,
+   "GEAR_1": 91.894,
+   "GEAR_2": 91.316,
+   "GEAR_3": 90.634,
+   "GEAR_5": 105.0,
+   "OUTPUT_SHAFT": -0.0,
+   "REV_IDLER": 162.875,
+   "REV_OUT_GEAR": 60.537
+  },
+  "elapsed_s": 56.5
+ },
+ "Reverse": {
+  "state": "Reverse",
+  "file": "<WORKSPACE>\\5Speed_Manual_Transmission\\13_Simulation\\Configurations\\State_Reverse.iam",
+  "drive_constraint_deg": 270.0,
+  "engage": {
+   "X_Idler": "-49 mm",
+   "Rail_R_Pos": "-49 mm"
+  },
+  "coupling": "GEAR_REV_CS_IDLER + GEAR_REV_IDLER_OUT",
+  "unhealthy": [],
+  "angles_deg": {
+   "INPUT_SHAFT": 90.0,
+   "COUNTERSHAFT": -85.714,
+   "GEAR_1": 91.915,
+   "GEAR_2": 91.353,
+   "GEAR_3": 90.691,
+   "GEAR_5": 105.093,
+   "OUTPUT_SHAFT": -0.0,
+   "REV_IDLER": 162.875,
+   "REV_OUT_GEAR": 60.537
+  },
+  "elapsed_s": 55.7
+ }
+}

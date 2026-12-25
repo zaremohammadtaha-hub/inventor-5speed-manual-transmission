@@ -1,0 +1,4105 @@
+{
+ "meta": {
+  "note": "Rev A.3 targeted interference verification (rebuilt S5M-310 housing/fasteners and S5M-308 selector)",
+  "timestamp": "2026-12-23 20:47:57",
+  "last_run_310": "2026-12-23 23:39:18",
+  "last_run_308": "2026-12-23 23:39:02"
+ },
+ "tests": [
+  {
+   "batch": "308",
+   "assembly": "S5M-308_Shift_Selector_Assembly.iam",
+   "pair": [
+    "Detent_Ball_1_1",
+    "Rail_1_2"
+   ],
+   "timestamp": "23:38:58",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "308",
+   "assembly": "S5M-308_Shift_Selector_Assembly.iam",
+   "pair": [
+    "Detent_Ball_1_1",
+    "Fork_1_2"
+   ],
+   "timestamp": "23:38:58",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "308",
+   "assembly": "S5M-308_Shift_Selector_Assembly.iam",
+   "pair": [
+    "Detent_Ball_1_1",
+    "Fork_3_4"
+   ],
+   "timestamp": "23:38:58",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.1
+  },
+  {
+   "batch": "308",
+   "assembly": "S5M-308_Shift_Selector_Assembly.iam",
+   "pair": [
+    "Detent_Ball_1_1",
+    "Fork_5"
+   ],
+   "timestamp": "23:38:58",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.1
+  },
+  {
+   "batch": "308",
+   "assembly": "S5M-308_Shift_Selector_Assembly.iam",
+   "pair": [
+    "Detent_Ball_1_1",
+    "Fork_Reverse"
+   ],
+   "timestamp": "23:38:58",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.1
+  },
+  {
+   "batch": "308",
+   "assembly": "S5M-308_Shift_Selector_Assembly.iam",
+   "pair": [
+    "Detent_Spring_1_1",
+    "Rail_1_2"
+   ],
+   "timestamp": "23:38:58",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "308",
+   "assembly": "S5M-308_Shift_Selector_Assembly.iam",
+   "pair": [
+    "Detent_Ball_1_1",
+    "Detent_Spring_1_1"
+   ],
+   "timestamp": "23:38:58",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "308",
+   "assembly": "S5M-308_Shift_Selector_Assembly.iam",
+   "pair": [
+    "Detent_Ball_1_2",
+    "Rail_1_2"
+   ],
+   "timestamp": "23:38:58",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "308",
+   "assembly": "S5M-308_Shift_Selector_Assembly.iam",
+   "pair": [
+    "Detent_Ball_1_2",
+    "Fork_1_2"
+   ],
+   "timestamp": "23:38:58",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "308",
+   "assembly": "S5M-308_Shift_Selector_Assembly.iam",
+   "pair": [
+    "Detent_Ball_1_2",
+    "Fork_3_4"
+   ],
+   "timestamp": "23:38:58",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "308",
+   "assembly": "S5M-308_Shift_Selector_Assembly.iam",
+   "pair": [
+    "Detent_Ball_1_2",
+    "Fork_5"
+   ],
+   "timestamp": "23:38:58",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "308",
+   "assembly": "S5M-308_Shift_Selector_Assembly.iam",
+   "pair": [
+    "Detent_Ball_1_2",
+    "Fork_Reverse"
+   ],
+   "timestamp": "23:38:58",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "308",
+   "assembly": "S5M-308_Shift_Selector_Assembly.iam",
+   "pair": [
+    "Detent_Spring_1_2",
+    "Rail_1_2"
+   ],
+   "timestamp": "23:38:58",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "308",
+   "assembly": "S5M-308_Shift_Selector_Assembly.iam",
+   "pair": [
+    "Detent_Ball_1_2",
+    "Detent_Spring_1_2"
+   ],
+   "timestamp": "23:38:58",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "308",
+   "assembly": "S5M-308_Shift_Selector_Assembly.iam",
+   "pair": [
+    "Detent_Ball_2_1",
+    "Rail_3_4"
+   ],
+   "timestamp": "23:38:58",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.1
+  },
+  {
+   "batch": "308",
+   "assembly": "S5M-308_Shift_Selector_Assembly.iam",
+   "pair": [
+    "Detent_Ball_2_1",
+    "Fork_1_2"
+   ],
+   "timestamp": "23:38:59",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "308",
+   "assembly": "S5M-308_Shift_Selector_Assembly.iam",
+   "pair": [
+    "Detent_Ball_2_1",
+    "Fork_3_4"
+   ],
+   "timestamp": "23:38:59",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "308",
+   "assembly": "S5M-308_Shift_Selector_Assembly.iam",
+   "pair": [
+    "Detent_Ball_2_1",
+    "Fork_5"
+   ],
+   "timestamp": "23:38:59",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "308",
+   "assembly": "S5M-308_Shift_Selector_Assembly.iam",
+   "pair": [
+    "Detent_Ball_2_1",
+    "Fork_Reverse"
+   ],
+   "timestamp": "23:38:59",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "308",
+   "assembly": "S5M-308_Shift_Selector_Assembly.iam",
+   "pair": [
+    "Detent_Spring_2_1",
+    "Rail_3_4"
+   ],
+   "timestamp": "23:38:59",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "308",
+   "assembly": "S5M-308_Shift_Selector_Assembly.iam",
+   "pair": [
+    "Detent_Ball_2_1",
+    "Detent_Spring_2_1"
+   ],
+   "timestamp": "23:38:59",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "308",
+   "assembly": "S5M-308_Shift_Selector_Assembly.iam",
+   "pair": [
+    "Detent_Ball_2_2",
+    "Rail_3_4"
+   ],
+   "timestamp": "23:38:59",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "308",
+   "assembly": "S5M-308_Shift_Selector_Assembly.iam",
+   "pair": [
+    "Detent_Ball_2_2",
+    "Fork_1_2"
+   ],
+   "timestamp": "23:38:59",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "308",
+   "assembly": "S5M-308_Shift_Selector_Assembly.iam",
+   "pair": [
+    "Detent_Ball_2_2",
+    "Fork_3_4"
+   ],
+   "timestamp": "23:38:59",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "308",
+   "assembly": "S5M-308_Shift_Selector_Assembly.iam",
+   "pair": [
+    "Detent_Ball_2_2",
+    "Fork_5"
+   ],
+   "timestamp": "23:38:59",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "308",
+   "assembly": "S5M-308_Shift_Selector_Assembly.iam",
+   "pair": [
+    "Detent_Ball_2_2",
+    "Fork_Reverse"
+   ],
+   "timestamp": "23:38:59",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "308",
+   "assembly": "S5M-308_Shift_Selector_Assembly.iam",
+   "pair": [
+    "Detent_Spring_2_2",
+    "Rail_3_4"
+   ],
+   "timestamp": "23:38:59",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "308",
+   "assembly": "S5M-308_Shift_Selector_Assembly.iam",
+   "pair": [
+    "Detent_Ball_2_2",
+    "Detent_Spring_2_2"
+   ],
+   "timestamp": "23:38:59",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "308",
+   "assembly": "S5M-308_Shift_Selector_Assembly.iam",
+   "pair": [
+    "Detent_Ball_3_1",
+    "Rail_5"
+   ],
+   "timestamp": "23:38:59",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "308",
+   "assembly": "S5M-308_Shift_Selector_Assembly.iam",
+   "pair": [
+    "Detent_Ball_3_1",
+    "Fork_1_2"
+   ],
+   "timestamp": "23:38:59",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "308",
+   "assembly": "S5M-308_Shift_Selector_Assembly.iam",
+   "pair": [
+    "Detent_Ball_3_1",
+    "Fork_3_4"
+   ],
+   "timestamp": "23:38:59",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "308",
+   "assembly": "S5M-308_Shift_Selector_Assembly.iam",
+   "pair": [
+    "Detent_Ball_3_1",
+    "Fork_5"
+   ],
+   "timestamp": "23:38:59",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "308",
+   "assembly": "S5M-308_Shift_Selector_Assembly.iam",
+   "pair": [
+    "Detent_Ball_3_1",
+    "Fork_Reverse"
+   ],
+   "timestamp": "23:38:59",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.1
+  },
+  {
+   "batch": "308",
+   "assembly": "S5M-308_Shift_Selector_Assembly.iam",
+   "pair": [
+    "Detent_Spring_3_1",
+    "Rail_5"
+   ],
+   "timestamp": "23:39:00",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "308",
+   "assembly": "S5M-308_Shift_Selector_Assembly.iam",
+   "pair": [
+    "Detent_Ball_3_1",
+    "Detent_Spring_3_1"
+   ],
+   "timestamp": "23:39:00",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "308",
+   "assembly": "S5M-308_Shift_Selector_Assembly.iam",
+   "pair": [
+    "Detent_Ball_3_2",
+    "Rail_5"
+   ],
+   "timestamp": "23:39:00",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "308",
+   "assembly": "S5M-308_Shift_Selector_Assembly.iam",
+   "pair": [
+    "Detent_Ball_3_2",
+    "Fork_1_2"
+   ],
+   "timestamp": "23:39:00",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "308",
+   "assembly": "S5M-308_Shift_Selector_Assembly.iam",
+   "pair": [
+    "Detent_Ball_3_2",
+    "Fork_3_4"
+   ],
+   "timestamp": "23:39:00",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.1
+  },
+  {
+   "batch": "308",
+   "assembly": "S5M-308_Shift_Selector_Assembly.iam",
+   "pair": [
+    "Detent_Ball_3_2",
+    "Fork_5"
+   ],
+   "timestamp": "23:39:00",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "308",
+   "assembly": "S5M-308_Shift_Selector_Assembly.iam",
+   "pair": [
+    "Detent_Ball_3_2",
+    "Fork_Reverse"
+   ],
+   "timestamp": "23:39:00",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "308",
+   "assembly": "S5M-308_Shift_Selector_Assembly.iam",
+   "pair": [
+    "Detent_Spring_3_2",
+    "Rail_5"
+   ],
+   "timestamp": "23:39:00",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "308",
+   "assembly": "S5M-308_Shift_Selector_Assembly.iam",
+   "pair": [
+    "Detent_Ball_3_2",
+    "Detent_Spring_3_2"
+   ],
+   "timestamp": "23:39:00",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "308",
+   "assembly": "S5M-308_Shift_Selector_Assembly.iam",
+   "pair": [
+    "Detent_Ball_4_1",
+    "Rail_Reverse"
+   ],
+   "timestamp": "23:39:00",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.1
+  },
+  {
+   "batch": "308",
+   "assembly": "S5M-308_Shift_Selector_Assembly.iam",
+   "pair": [
+    "Detent_Ball_4_1",
+    "Fork_1_2"
+   ],
+   "timestamp": "23:39:00",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "308",
+   "assembly": "S5M-308_Shift_Selector_Assembly.iam",
+   "pair": [
+    "Detent_Ball_4_1",
+    "Fork_3_4"
+   ],
+   "timestamp": "23:39:00",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "308",
+   "assembly": "S5M-308_Shift_Selector_Assembly.iam",
+   "pair": [
+    "Detent_Ball_4_1",
+    "Fork_5"
+   ],
+   "timestamp": "23:39:00",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "308",
+   "assembly": "S5M-308_Shift_Selector_Assembly.iam",
+   "pair": [
+    "Detent_Ball_4_1",
+    "Fork_Reverse"
+   ],
+   "timestamp": "23:39:00",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.1
+  },
+  {
+   "batch": "308",
+   "assembly": "S5M-308_Shift_Selector_Assembly.iam",
+   "pair": [
+    "Detent_Spring_4_1",
+    "Rail_Reverse"
+   ],
+   "timestamp": "23:39:00",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.1
+  },
+  {
+   "batch": "308",
+   "assembly": "S5M-308_Shift_Selector_Assembly.iam",
+   "pair": [
+    "Detent_Ball_4_1",
+    "Detent_Spring_4_1"
+   ],
+   "timestamp": "23:39:01",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "308",
+   "assembly": "S5M-308_Shift_Selector_Assembly.iam",
+   "pair": [
+    "Detent_Ball_4_2",
+    "Rail_Reverse"
+   ],
+   "timestamp": "23:39:01",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.1
+  },
+  {
+   "batch": "308",
+   "assembly": "S5M-308_Shift_Selector_Assembly.iam",
+   "pair": [
+    "Detent_Ball_4_2",
+    "Fork_1_2"
+   ],
+   "timestamp": "23:39:01",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.1
+  },
+  {
+   "batch": "308",
+   "assembly": "S5M-308_Shift_Selector_Assembly.iam",
+   "pair": [
+    "Detent_Ball_4_2",
+    "Fork_3_4"
+   ],
+   "timestamp": "23:39:01",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "308",
+   "assembly": "S5M-308_Shift_Selector_Assembly.iam",
+   "pair": [
+    "Detent_Ball_4_2",
+    "Fork_5"
+   ],
+   "timestamp": "23:39:01",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "308",
+   "assembly": "S5M-308_Shift_Selector_Assembly.iam",
+   "pair": [
+    "Detent_Ball_4_2",
+    "Fork_Reverse"
+   ],
+   "timestamp": "23:39:01",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "308",
+   "assembly": "S5M-308_Shift_Selector_Assembly.iam",
+   "pair": [
+    "Detent_Spring_4_2",
+    "Rail_Reverse"
+   ],
+   "timestamp": "23:39:01",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "308",
+   "assembly": "S5M-308_Shift_Selector_Assembly.iam",
+   "pair": [
+    "Detent_Ball_4_2",
+    "Detent_Spring_4_2"
+   ],
+   "timestamp": "23:39:01",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "308",
+   "assembly": "S5M-308_Shift_Selector_Assembly.iam",
+   "pair": [
+    "Interlock_Pin_1",
+    "Rail_1_2"
+   ],
+   "timestamp": "23:39:01",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "308",
+   "assembly": "S5M-308_Shift_Selector_Assembly.iam",
+   "pair": [
+    "Interlock_Pin_1",
+    "Rail_3_4"
+   ],
+   "timestamp": "23:39:01",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "308",
+   "assembly": "S5M-308_Shift_Selector_Assembly.iam",
+   "pair": [
+    "Interlock_Pin_1",
+    "Rail_5"
+   ],
+   "timestamp": "23:39:01",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "308",
+   "assembly": "S5M-308_Shift_Selector_Assembly.iam",
+   "pair": [
+    "Interlock_Pin_1",
+    "Rail_Reverse"
+   ],
+   "timestamp": "23:39:01",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "308",
+   "assembly": "S5M-308_Shift_Selector_Assembly.iam",
+   "pair": [
+    "Interlock_Pin_2",
+    "Rail_1_2"
+   ],
+   "timestamp": "23:39:01",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "308",
+   "assembly": "S5M-308_Shift_Selector_Assembly.iam",
+   "pair": [
+    "Interlock_Pin_2",
+    "Rail_3_4"
+   ],
+   "timestamp": "23:39:01",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "308",
+   "assembly": "S5M-308_Shift_Selector_Assembly.iam",
+   "pair": [
+    "Interlock_Pin_2",
+    "Rail_5"
+   ],
+   "timestamp": "23:39:01",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "308",
+   "assembly": "S5M-308_Shift_Selector_Assembly.iam",
+   "pair": [
+    "Interlock_Pin_2",
+    "Rail_Reverse"
+   ],
+   "timestamp": "23:39:01",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "308",
+   "assembly": "S5M-308_Shift_Selector_Assembly.iam",
+   "pair": [
+    "Interlock_Pin_3",
+    "Rail_1_2"
+   ],
+   "timestamp": "23:39:01",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "308",
+   "assembly": "S5M-308_Shift_Selector_Assembly.iam",
+   "pair": [
+    "Interlock_Pin_3",
+    "Rail_3_4"
+   ],
+   "timestamp": "23:39:02",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.1
+  },
+  {
+   "batch": "308",
+   "assembly": "S5M-308_Shift_Selector_Assembly.iam",
+   "pair": [
+    "Interlock_Pin_3",
+    "Rail_5"
+   ],
+   "timestamp": "23:39:02",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "308",
+   "assembly": "S5M-308_Shift_Selector_Assembly.iam",
+   "pair": [
+    "Interlock_Pin_3",
+    "Rail_Reverse"
+   ],
+   "timestamp": "23:39:02",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "308",
+   "assembly": "S5M-308_Shift_Selector_Assembly.iam",
+   "pair": [
+    "Selector_Finger",
+    "Rail_1_2"
+   ],
+   "timestamp": "23:39:02",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "308",
+   "assembly": "S5M-308_Shift_Selector_Assembly.iam",
+   "pair": [
+    "Selector_Finger",
+    "Rail_3_4"
+   ],
+   "timestamp": "23:39:02",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "308",
+   "assembly": "S5M-308_Shift_Selector_Assembly.iam",
+   "pair": [
+    "Selector_Finger",
+    "Rail_5"
+   ],
+   "timestamp": "23:39:02",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "308",
+   "assembly": "S5M-308_Shift_Selector_Assembly.iam",
+   "pair": [
+    "Selector_Finger",
+    "Rail_Reverse"
+   ],
+   "timestamp": "23:39:02",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "308",
+   "assembly": "S5M-308_Shift_Selector_Assembly.iam",
+   "pair": [
+    "Selector_Finger",
+    "Shift_Lever_Housing"
+   ],
+   "timestamp": "23:39:02",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "308",
+   "assembly": "S5M-308_Shift_Selector_Assembly.iam",
+   "pair": [
+    "Selector_Finger",
+    "Gate_Plate"
+   ],
+   "timestamp": "23:39:02",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "308",
+   "assembly": "S5M-308_Shift_Selector_Assembly.iam",
+   "pair": [
+    "Gate_Plate",
+    "Shift_Lever_Housing"
+   ],
+   "timestamp": "23:39:02",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "308",
+   "assembly": "S5M-308_Shift_Selector_Assembly.iam",
+   "pair": [
+    "Shift_Lever",
+    "Gate_Plate"
+   ],
+   "timestamp": "23:39:02",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "308",
+   "assembly": "S5M-308_Shift_Selector_Assembly.iam",
+   "pair": [
+    "Shift_Lever",
+    "Shift_Lever_Housing"
+   ],
+   "timestamp": "23:39:02",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "308",
+   "assembly": "S5M-308_Shift_Selector_Assembly.iam",
+   "pair": [
+    "Reverse_Lockout_Plunger",
+    "Gate_Plate"
+   ],
+   "timestamp": "23:39:02",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "308",
+   "assembly": "S5M-308_Shift_Selector_Assembly.iam",
+   "pair": [
+    "Fork_1_2",
+    "Fork_3_4"
+   ],
+   "timestamp": "23:39:02",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "308",
+   "assembly": "S5M-308_Shift_Selector_Assembly.iam",
+   "pair": [
+    "Fork_5",
+    "Fork_Reverse"
+   ],
+   "timestamp": "23:39:02",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Inspection_Cover",
+    "Upper_Cover"
+   ],
+   "timestamp": "23:39:08",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Shift_Lever_Housing",
+    "Upper_Cover"
+   ],
+   "timestamp": "23:39:08",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Gate_Plate",
+    "Shift_Lever_Housing"
+   ],
+   "timestamp": "23:39:08",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Gate_Plate",
+    "Upper_Cover"
+   ],
+   "timestamp": "23:39:08",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Inspection_Cover",
+    "Shift_Lever_Housing"
+   ],
+   "timestamp": "23:39:08",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Inspection_Cover",
+    "Rail_Plug_1"
+   ],
+   "timestamp": "23:39:08",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Flange_Bolt_01",
+    "Lower_Casing"
+   ],
+   "timestamp": "23:39:08",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Flange_Bolt_01",
+    "Upper_Cover"
+   ],
+   "timestamp": "23:39:08",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Flange_Bolt_01",
+    "Housing_Gasket"
+   ],
+   "timestamp": "23:39:08",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Flange_Washer_01",
+    "Upper_Cover"
+   ],
+   "timestamp": "23:39:08",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Flange_Bolt_02",
+    "Lower_Casing"
+   ],
+   "timestamp": "23:39:08",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Flange_Bolt_02",
+    "Upper_Cover"
+   ],
+   "timestamp": "23:39:08",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Flange_Bolt_02",
+    "Housing_Gasket"
+   ],
+   "timestamp": "23:39:08",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Flange_Washer_02",
+    "Upper_Cover"
+   ],
+   "timestamp": "23:39:08",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Flange_Bolt_03",
+    "Lower_Casing"
+   ],
+   "timestamp": "23:39:08",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.1
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Flange_Bolt_03",
+    "Upper_Cover"
+   ],
+   "timestamp": "23:39:08",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.1
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Flange_Bolt_03",
+    "Housing_Gasket"
+   ],
+   "timestamp": "23:39:08",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Flange_Washer_03",
+    "Upper_Cover"
+   ],
+   "timestamp": "23:39:08",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Flange_Bolt_04",
+    "Lower_Casing"
+   ],
+   "timestamp": "23:39:08",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.1
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Flange_Bolt_04",
+    "Upper_Cover"
+   ],
+   "timestamp": "23:39:08",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.1
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Flange_Bolt_04",
+    "Housing_Gasket"
+   ],
+   "timestamp": "23:39:08",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Flange_Washer_04",
+    "Upper_Cover"
+   ],
+   "timestamp": "23:39:09",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Flange_Bolt_05",
+    "Lower_Casing"
+   ],
+   "timestamp": "23:39:09",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.1
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Flange_Bolt_05",
+    "Upper_Cover"
+   ],
+   "timestamp": "23:39:09",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.1
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Flange_Bolt_05",
+    "Housing_Gasket"
+   ],
+   "timestamp": "23:39:09",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Flange_Washer_05",
+    "Upper_Cover"
+   ],
+   "timestamp": "23:39:09",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.1
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Flange_Bolt_06",
+    "Lower_Casing"
+   ],
+   "timestamp": "23:39:09",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Flange_Bolt_06",
+    "Upper_Cover"
+   ],
+   "timestamp": "23:39:09",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Flange_Bolt_06",
+    "Housing_Gasket"
+   ],
+   "timestamp": "23:39:09",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Flange_Washer_06",
+    "Upper_Cover"
+   ],
+   "timestamp": "23:39:09",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Flange_Bolt_07",
+    "Lower_Casing"
+   ],
+   "timestamp": "23:39:09",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Flange_Bolt_07",
+    "Upper_Cover"
+   ],
+   "timestamp": "23:39:09",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Flange_Bolt_07",
+    "Housing_Gasket"
+   ],
+   "timestamp": "23:39:09",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Flange_Washer_07",
+    "Upper_Cover"
+   ],
+   "timestamp": "23:39:09",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Flange_Bolt_08",
+    "Lower_Casing"
+   ],
+   "timestamp": "23:39:09",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Flange_Bolt_08",
+    "Upper_Cover"
+   ],
+   "timestamp": "23:39:09",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Flange_Bolt_08",
+    "Housing_Gasket"
+   ],
+   "timestamp": "23:39:09",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Flange_Washer_08",
+    "Upper_Cover"
+   ],
+   "timestamp": "23:39:09",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Flange_Bolt_09",
+    "Lower_Casing"
+   ],
+   "timestamp": "23:39:09",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.1
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Flange_Bolt_09",
+    "Upper_Cover"
+   ],
+   "timestamp": "23:39:09",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.1
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Flange_Bolt_09",
+    "Housing_Gasket"
+   ],
+   "timestamp": "23:39:10",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Flange_Washer_09",
+    "Upper_Cover"
+   ],
+   "timestamp": "23:39:10",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Flange_Bolt_10",
+    "Lower_Casing"
+   ],
+   "timestamp": "23:39:10",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Flange_Bolt_10",
+    "Upper_Cover"
+   ],
+   "timestamp": "23:39:10",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Flange_Bolt_10",
+    "Housing_Gasket"
+   ],
+   "timestamp": "23:39:10",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Flange_Washer_10",
+    "Upper_Cover"
+   ],
+   "timestamp": "23:39:10",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Flange_Bolt_11",
+    "Lower_Casing"
+   ],
+   "timestamp": "23:39:10",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Flange_Bolt_11",
+    "Upper_Cover"
+   ],
+   "timestamp": "23:39:10",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Flange_Bolt_11",
+    "Housing_Gasket"
+   ],
+   "timestamp": "23:39:10",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Flange_Washer_11",
+    "Upper_Cover"
+   ],
+   "timestamp": "23:39:10",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Flange_Bolt_12",
+    "Lower_Casing"
+   ],
+   "timestamp": "23:39:10",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Flange_Bolt_12",
+    "Upper_Cover"
+   ],
+   "timestamp": "23:39:10",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Flange_Bolt_12",
+    "Housing_Gasket"
+   ],
+   "timestamp": "23:39:10",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Flange_Washer_12",
+    "Upper_Cover"
+   ],
+   "timestamp": "23:39:10",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.1
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Flange_Bolt_13",
+    "Lower_Casing"
+   ],
+   "timestamp": "23:39:10",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.1
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Flange_Bolt_13",
+    "Upper_Cover"
+   ],
+   "timestamp": "23:39:10",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.1
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Flange_Bolt_13",
+    "Housing_Gasket"
+   ],
+   "timestamp": "23:39:10",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Flange_Washer_13",
+    "Upper_Cover"
+   ],
+   "timestamp": "23:39:10",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Flange_Bolt_14",
+    "Lower_Casing"
+   ],
+   "timestamp": "23:39:11",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.1
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Flange_Bolt_14",
+    "Upper_Cover"
+   ],
+   "timestamp": "23:39:11",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.1
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Flange_Bolt_14",
+    "Housing_Gasket"
+   ],
+   "timestamp": "23:39:11",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Flange_Washer_14",
+    "Upper_Cover"
+   ],
+   "timestamp": "23:39:11",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Flange_Bolt_15",
+    "Lower_Casing"
+   ],
+   "timestamp": "23:39:11",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Flange_Bolt_15",
+    "Upper_Cover"
+   ],
+   "timestamp": "23:39:11",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.1
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Flange_Bolt_15",
+    "Housing_Gasket"
+   ],
+   "timestamp": "23:39:11",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Flange_Washer_15",
+    "Upper_Cover"
+   ],
+   "timestamp": "23:39:11",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Flange_Bolt_16",
+    "Lower_Casing"
+   ],
+   "timestamp": "23:39:11",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.1
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Flange_Bolt_16",
+    "Upper_Cover"
+   ],
+   "timestamp": "23:39:11",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Flange_Bolt_16",
+    "Housing_Gasket"
+   ],
+   "timestamp": "23:39:11",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Flange_Washer_16",
+    "Upper_Cover"
+   ],
+   "timestamp": "23:39:11",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Flange_Bolt_17",
+    "Lower_Casing"
+   ],
+   "timestamp": "23:39:11",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.1
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Flange_Bolt_17",
+    "Upper_Cover"
+   ],
+   "timestamp": "23:39:11",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Flange_Bolt_17",
+    "Housing_Gasket"
+   ],
+   "timestamp": "23:39:11",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Flange_Washer_17",
+    "Upper_Cover"
+   ],
+   "timestamp": "23:39:11",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Flange_Bolt_18",
+    "Lower_Casing"
+   ],
+   "timestamp": "23:39:11",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.1
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Flange_Bolt_18",
+    "Upper_Cover"
+   ],
+   "timestamp": "23:39:12",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Flange_Bolt_18",
+    "Housing_Gasket"
+   ],
+   "timestamp": "23:39:12",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Flange_Washer_18",
+    "Upper_Cover"
+   ],
+   "timestamp": "23:39:12",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Flange_Bolt_19",
+    "Lower_Casing"
+   ],
+   "timestamp": "23:39:12",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Flange_Bolt_19",
+    "Upper_Cover"
+   ],
+   "timestamp": "23:39:12",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Flange_Bolt_19",
+    "Housing_Gasket"
+   ],
+   "timestamp": "23:39:12",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Flange_Washer_19",
+    "Upper_Cover"
+   ],
+   "timestamp": "23:39:12",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.1
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Flange_Bolt_20",
+    "Lower_Casing"
+   ],
+   "timestamp": "23:39:12",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.1
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Flange_Bolt_20",
+    "Upper_Cover"
+   ],
+   "timestamp": "23:39:12",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Flange_Bolt_20",
+    "Housing_Gasket"
+   ],
+   "timestamp": "23:39:12",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Flange_Washer_20",
+    "Upper_Cover"
+   ],
+   "timestamp": "23:39:12",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Flange_Bolt_21",
+    "Lower_Casing"
+   ],
+   "timestamp": "23:39:12",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Flange_Bolt_21",
+    "Upper_Cover"
+   ],
+   "timestamp": "23:39:12",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Flange_Bolt_21",
+    "Housing_Gasket"
+   ],
+   "timestamp": "23:39:12",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Flange_Washer_21",
+    "Upper_Cover"
+   ],
+   "timestamp": "23:39:12",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Flange_Bolt_22",
+    "Lower_Casing"
+   ],
+   "timestamp": "23:39:12",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.1
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Flange_Bolt_22",
+    "Upper_Cover"
+   ],
+   "timestamp": "23:39:12",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Flange_Bolt_22",
+    "Housing_Gasket"
+   ],
+   "timestamp": "23:39:12",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Flange_Washer_22",
+    "Upper_Cover"
+   ],
+   "timestamp": "23:39:12",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.1
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Flange_Bolt_23",
+    "Lower_Casing"
+   ],
+   "timestamp": "23:39:13",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.1
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Flange_Bolt_23",
+    "Upper_Cover"
+   ],
+   "timestamp": "23:39:13",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Flange_Bolt_23",
+    "Housing_Gasket"
+   ],
+   "timestamp": "23:39:13",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Flange_Washer_23",
+    "Upper_Cover"
+   ],
+   "timestamp": "23:39:13",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Flange_Bolt_24",
+    "Lower_Casing"
+   ],
+   "timestamp": "23:39:13",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Flange_Bolt_24",
+    "Upper_Cover"
+   ],
+   "timestamp": "23:39:13",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Flange_Bolt_24",
+    "Housing_Gasket"
+   ],
+   "timestamp": "23:39:13",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Flange_Washer_24",
+    "Upper_Cover"
+   ],
+   "timestamp": "23:39:13",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Flange_Bolt_01",
+    "Flange_Washer_01"
+   ],
+   "timestamp": "23:39:13",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Flange_Bolt_02",
+    "Flange_Washer_02"
+   ],
+   "timestamp": "23:39:13",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Flange_Bolt_12",
+    "Flange_Washer_12"
+   ],
+   "timestamp": "23:39:13",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Flange_Bolt_24",
+    "Flange_Washer_24"
+   ],
+   "timestamp": "23:39:13",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Front_Retainer_Bolt_1",
+    "Front_Bearing_Retainer"
+   ],
+   "timestamp": "23:39:13",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Front_Retainer_Bolt_1",
+    "Lower_Casing"
+   ],
+   "timestamp": "23:39:13",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Front_Retainer_Bolt_1",
+    "Upper_Cover"
+   ],
+   "timestamp": "23:39:13",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.1
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Rear_Cover_Bolt_1",
+    "Rear_Bearing_Cover"
+   ],
+   "timestamp": "23:39:13",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Rear_Cover_Bolt_1",
+    "Lower_Casing"
+   ],
+   "timestamp": "23:39:13",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Rear_Cover_Bolt_1",
+    "Upper_Cover"
+   ],
+   "timestamp": "23:39:13",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.1
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Inspection_Bolt_1",
+    "Inspection_Cover"
+   ],
+   "timestamp": "23:39:13",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.1
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Inspection_Bolt_1",
+    "Upper_Cover"
+   ],
+   "timestamp": "23:39:14",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Front_Retainer_Bolt_2",
+    "Front_Bearing_Retainer"
+   ],
+   "timestamp": "23:39:14",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Front_Retainer_Bolt_2",
+    "Lower_Casing"
+   ],
+   "timestamp": "23:39:14",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Front_Retainer_Bolt_2",
+    "Upper_Cover"
+   ],
+   "timestamp": "23:39:14",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Rear_Cover_Bolt_2",
+    "Rear_Bearing_Cover"
+   ],
+   "timestamp": "23:39:14",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Rear_Cover_Bolt_2",
+    "Lower_Casing"
+   ],
+   "timestamp": "23:39:14",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Rear_Cover_Bolt_2",
+    "Upper_Cover"
+   ],
+   "timestamp": "23:39:14",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Inspection_Bolt_2",
+    "Inspection_Cover"
+   ],
+   "timestamp": "23:39:14",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Inspection_Bolt_2",
+    "Upper_Cover"
+   ],
+   "timestamp": "23:39:14",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.1
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Front_Retainer_Bolt_3",
+    "Front_Bearing_Retainer"
+   ],
+   "timestamp": "23:39:14",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Front_Retainer_Bolt_3",
+    "Lower_Casing"
+   ],
+   "timestamp": "23:39:14",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Front_Retainer_Bolt_3",
+    "Upper_Cover"
+   ],
+   "timestamp": "23:39:14",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.1
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Rear_Cover_Bolt_3",
+    "Rear_Bearing_Cover"
+   ],
+   "timestamp": "23:39:14",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Rear_Cover_Bolt_3",
+    "Lower_Casing"
+   ],
+   "timestamp": "23:39:14",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Rear_Cover_Bolt_3",
+    "Upper_Cover"
+   ],
+   "timestamp": "23:39:14",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Inspection_Bolt_3",
+    "Inspection_Cover"
+   ],
+   "timestamp": "23:39:14",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Inspection_Bolt_3",
+    "Upper_Cover"
+   ],
+   "timestamp": "23:39:14",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Front_Retainer_Bolt_4",
+    "Front_Bearing_Retainer"
+   ],
+   "timestamp": "23:39:14",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Front_Retainer_Bolt_4",
+    "Lower_Casing"
+   ],
+   "timestamp": "23:39:14",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Front_Retainer_Bolt_4",
+    "Upper_Cover"
+   ],
+   "timestamp": "23:39:15",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Rear_Cover_Bolt_4",
+    "Rear_Bearing_Cover"
+   ],
+   "timestamp": "23:39:15",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Rear_Cover_Bolt_4",
+    "Lower_Casing"
+   ],
+   "timestamp": "23:39:15",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Rear_Cover_Bolt_4",
+    "Upper_Cover"
+   ],
+   "timestamp": "23:39:15",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Inspection_Bolt_4",
+    "Inspection_Cover"
+   ],
+   "timestamp": "23:39:15",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Inspection_Bolt_4",
+    "Upper_Cover"
+   ],
+   "timestamp": "23:39:15",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Front_Retainer_Bolt_5",
+    "Front_Bearing_Retainer"
+   ],
+   "timestamp": "23:39:15",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Front_Retainer_Bolt_5",
+    "Lower_Casing"
+   ],
+   "timestamp": "23:39:15",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.1
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Front_Retainer_Bolt_5",
+    "Upper_Cover"
+   ],
+   "timestamp": "23:39:15",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Rear_Cover_Bolt_5",
+    "Rear_Bearing_Cover"
+   ],
+   "timestamp": "23:39:15",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Rear_Cover_Bolt_5",
+    "Lower_Casing"
+   ],
+   "timestamp": "23:39:15",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Rear_Cover_Bolt_5",
+    "Upper_Cover"
+   ],
+   "timestamp": "23:39:15",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Inspection_Bolt_5",
+    "Inspection_Cover"
+   ],
+   "timestamp": "23:39:15",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Inspection_Bolt_5",
+    "Upper_Cover"
+   ],
+   "timestamp": "23:39:15",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Front_Retainer_Bolt_6",
+    "Front_Bearing_Retainer"
+   ],
+   "timestamp": "23:39:15",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Front_Retainer_Bolt_6",
+    "Lower_Casing"
+   ],
+   "timestamp": "23:39:15",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.1
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Front_Retainer_Bolt_6",
+    "Upper_Cover"
+   ],
+   "timestamp": "23:39:15",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Rear_Cover_Bolt_6",
+    "Rear_Bearing_Cover"
+   ],
+   "timestamp": "23:39:16",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Rear_Cover_Bolt_6",
+    "Lower_Casing"
+   ],
+   "timestamp": "23:39:16",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.1
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Rear_Cover_Bolt_6",
+    "Upper_Cover"
+   ],
+   "timestamp": "23:39:16",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Inspection_Bolt_6",
+    "Inspection_Cover"
+   ],
+   "timestamp": "23:39:16",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Inspection_Bolt_6",
+    "Upper_Cover"
+   ],
+   "timestamp": "23:39:16",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Lever_Housing_Bolt_1",
+    "Gate_Plate"
+   ],
+   "timestamp": "23:39:16",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Lever_Housing_Bolt_1",
+    "Shift_Lever_Housing"
+   ],
+   "timestamp": "23:39:16",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Lever_Housing_Bolt_1",
+    "Upper_Cover"
+   ],
+   "timestamp": "23:39:16",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Lever_Housing_Washer_1",
+    "Gate_Plate"
+   ],
+   "timestamp": "23:39:16",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Dowel_Pin_1",
+    "Lower_Casing"
+   ],
+   "timestamp": "23:39:16",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Dowel_Pin_1",
+    "Upper_Cover"
+   ],
+   "timestamp": "23:39:16",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Dowel_Pin_1",
+    "Housing_Gasket"
+   ],
+   "timestamp": "23:39:16",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Lever_Housing_Bolt_2",
+    "Gate_Plate"
+   ],
+   "timestamp": "23:39:16",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Lever_Housing_Bolt_2",
+    "Shift_Lever_Housing"
+   ],
+   "timestamp": "23:39:16",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Lever_Housing_Bolt_2",
+    "Upper_Cover"
+   ],
+   "timestamp": "23:39:16",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Lever_Housing_Washer_2",
+    "Gate_Plate"
+   ],
+   "timestamp": "23:39:16",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Dowel_Pin_2",
+    "Lower_Casing"
+   ],
+   "timestamp": "23:39:16",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Dowel_Pin_2",
+    "Upper_Cover"
+   ],
+   "timestamp": "23:39:16",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.1
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Dowel_Pin_2",
+    "Housing_Gasket"
+   ],
+   "timestamp": "23:39:17",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Lever_Housing_Bolt_3",
+    "Gate_Plate"
+   ],
+   "timestamp": "23:39:17",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Lever_Housing_Bolt_3",
+    "Shift_Lever_Housing"
+   ],
+   "timestamp": "23:39:17",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Lever_Housing_Bolt_3",
+    "Upper_Cover"
+   ],
+   "timestamp": "23:39:17",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Lever_Housing_Washer_3",
+    "Gate_Plate"
+   ],
+   "timestamp": "23:39:17",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Dowel_Pin_3",
+    "Lower_Casing"
+   ],
+   "timestamp": "23:39:17",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Dowel_Pin_3",
+    "Upper_Cover"
+   ],
+   "timestamp": "23:39:17",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Dowel_Pin_3",
+    "Housing_Gasket"
+   ],
+   "timestamp": "23:39:17",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Lever_Housing_Bolt_4",
+    "Gate_Plate"
+   ],
+   "timestamp": "23:39:17",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Lever_Housing_Bolt_4",
+    "Shift_Lever_Housing"
+   ],
+   "timestamp": "23:39:17",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Lever_Housing_Bolt_4",
+    "Upper_Cover"
+   ],
+   "timestamp": "23:39:17",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Lever_Housing_Washer_4",
+    "Gate_Plate"
+   ],
+   "timestamp": "23:39:17",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Dowel_Pin_4",
+    "Lower_Casing"
+   ],
+   "timestamp": "23:39:17",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Dowel_Pin_4",
+    "Upper_Cover"
+   ],
+   "timestamp": "23:39:17",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.1
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Dowel_Pin_4",
+    "Housing_Gasket"
+   ],
+   "timestamp": "23:39:17",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Plug_Drain",
+    "Lower_Casing"
+   ],
+   "timestamp": "23:39:17",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.1
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Plug_Level",
+    "Lower_Casing"
+   ],
+   "timestamp": "23:39:17",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.1
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Plug_Level",
+    "Rear_Bearing_Cover"
+   ],
+   "timestamp": "23:39:18",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Plug_Fill",
+    "Upper_Cover"
+   ],
+   "timestamp": "23:39:18",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Breather_M12",
+    "Upper_Cover"
+   ],
+   "timestamp": "23:39:18",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.1
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Rail_Plug_1",
+    "Upper_Cover"
+   ],
+   "timestamp": "23:39:18",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Rail_Plug_1",
+    "Lower_Casing"
+   ],
+   "timestamp": "23:39:18",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Rail_Plug_2",
+    "Lower_Casing"
+   ],
+   "timestamp": "23:39:18",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Rail_Plug_3",
+    "Lower_Casing"
+   ],
+   "timestamp": "23:39:18",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Rail_Plug_4",
+    "Lower_Casing"
+   ],
+   "timestamp": "23:39:18",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "batch": "310",
+   "assembly": "S5M-310_Housing_Assembly.iam",
+   "pair": [
+    "Lower_Casing",
+    "Rear_Bearing_Cover"
+   ],
+   "timestamp": "23:39:18",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.1
+  }
+ ]
+}

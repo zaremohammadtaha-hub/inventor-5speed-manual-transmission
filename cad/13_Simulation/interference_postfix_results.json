@@ -1,0 +1,1857 @@
+{
+ "meta": {
+  "note": "Post-fix Rev A.1 targeted interference verification",
+  "timestamp": "2026-12-23 18:38:34"
+ },
+ "tests": [
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "COUNTERSHAFT",
+    "LOWER_CASING"
+   ],
+   "timestamp": "18:38:38",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 2.0
+  },
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "COUNTERSHAFT",
+    "UPPER_COVER"
+   ],
+   "timestamp": "18:38:40",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 1.0
+  },
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "REV_IDLER",
+    "LOWER_CASING"
+   ],
+   "timestamp": "18:38:41",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.1
+  },
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "REV_IDLER",
+    "FORK_R"
+   ],
+   "timestamp": "18:38:41",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "FORK_1_2",
+    "SLEEVE_12"
+   ],
+   "timestamp": "18:38:41",
+   "status": "OK",
+   "raw_count": 1,
+   "volume_mm3": 0.18,
+   "items": [
+    {
+     "mm3": 0.18,
+     "occ1": "FORK_1_2",
+     "occ2": "SLEEVE_12"
+    }
+   ],
+   "verdict": "REVIEW_0.1_TO_1",
+   "elapsed_s": 0.1
+  },
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "FORK_3_4",
+    "SLEEVE_34"
+   ],
+   "timestamp": "18:38:42",
+   "status": "OK",
+   "raw_count": 1,
+   "volume_mm3": 0.18,
+   "items": [
+    {
+     "mm3": 0.18,
+     "occ1": "FORK_3_4",
+     "occ2": "SLEEVE_34"
+    }
+   ],
+   "verdict": "REVIEW_0.1_TO_1",
+   "elapsed_s": 0.1
+  },
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "FORK_5",
+    "SLEEVE_5"
+   ],
+   "timestamp": "18:38:42",
+   "status": "OK",
+   "raw_count": 1,
+   "volume_mm3": 0.18,
+   "items": [
+    {
+     "mm3": 0.18,
+     "occ1": "FORK_5",
+     "occ2": "SLEEVE_5"
+    }
+   ],
+   "verdict": "REVIEW_0.1_TO_1",
+   "elapsed_s": 0.2
+  },
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "FORK_R",
+    "REV_IDLER"
+   ],
+   "timestamp": "18:38:42",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "INPUT_SHAFT",
+    "LOWER_CASING"
+   ],
+   "timestamp": "18:38:42",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.3
+  },
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "INPUT_SHAFT",
+    "UPPER_COVER"
+   ],
+   "timestamp": "18:38:42",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.1
+  },
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "OUTPUT_SHAFT",
+    "REAR_COVER"
+   ],
+   "timestamp": "18:38:42",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.1
+  },
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "OUTPUT_SHAFT",
+    "LOWER_CASING"
+   ],
+   "timestamp": "18:38:42",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "OUTPUT_SHAFT",
+    "UPPER_COVER"
+   ],
+   "timestamp": "18:38:42",
+   "status": "OK",
+   "raw_count": 1,
+   "volume_mm3": 5086.2385,
+   "items": [
+    {
+     "mm3": 5086.2385,
+     "occ1": "OUTPUT_SHAFT",
+     "occ2": "UPPER_COVER"
+    }
+   ],
+   "verdict": "FAIL_INTERFERENCE",
+   "elapsed_s": 0.1
+  },
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "INPUT_SHAFT",
+    "FRONT_RETAINER"
+   ],
+   "timestamp": "18:38:42",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.1
+  },
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "FRONT_RETAINER",
+    "LOWER_CASING"
+   ],
+   "timestamp": "18:38:43",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "FRONT_RETAINER",
+    "UPPER_COVER"
+   ],
+   "timestamp": "18:38:43",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "GEAR_1",
+    "LOWER_CASING"
+   ],
+   "timestamp": "18:38:43",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.3
+  },
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "GEAR_1",
+    "UPPER_COVER"
+   ],
+   "timestamp": "18:38:43",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.3
+  },
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "REV_WASHER_F",
+    "REV_PIN"
+   ],
+   "timestamp": "18:38:43",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "REV_WASHER_R",
+    "REV_PIN"
+   ],
+   "timestamp": "18:38:43",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "REV_WASHER_F",
+    "REV_WASHER_R"
+   ],
+   "timestamp": "18:38:43",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "assembly": "State_1st.iam",
+   "pair": [
+    "GEAR_1",
+    "SLEEVE_12"
+   ],
+   "timestamp": "18:38:49",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.4
+  },
+  {
+   "assembly": "State_1st.iam",
+   "pair": [
+    "FORK_1_2",
+    "SLEEVE_12"
+   ],
+   "timestamp": "18:38:50",
+   "status": "OK",
+   "raw_count": 1,
+   "volume_mm3": 0.18,
+   "items": [
+    {
+     "mm3": 0.18,
+     "occ1": "FORK_1_2",
+     "occ2": "SLEEVE_12"
+    }
+   ],
+   "verdict": "REVIEW_0.1_TO_1",
+   "elapsed_s": 0.1
+  },
+  {
+   "assembly": "State_1st.iam",
+   "pair": [
+    "FORK_1_2",
+    "GEAR_1"
+   ],
+   "timestamp": "18:38:50",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.2
+  },
+  {
+   "assembly": "State_2nd.iam",
+   "pair": [
+    "GEAR_2",
+    "SLEEVE_12"
+   ],
+   "timestamp": "18:38:55",
+   "status": "OK",
+   "raw_count": 1,
+   "volume_mm3": 109.3304,
+   "items": [
+    {
+     "mm3": 109.3304,
+     "occ1": "SLEEVE_12",
+     "occ2": "GEAR_2"
+    }
+   ],
+   "verdict": "FAIL_INTERFERENCE",
+   "elapsed_s": 0.2
+  },
+  {
+   "assembly": "State_2nd.iam",
+   "pair": [
+    "FORK_1_2",
+    "SLEEVE_12"
+   ],
+   "timestamp": "18:38:55",
+   "status": "OK",
+   "raw_count": 1,
+   "volume_mm3": 0.18,
+   "items": [
+    {
+     "mm3": 0.18,
+     "occ1": "FORK_1_2",
+     "occ2": "SLEEVE_12"
+    }
+   ],
+   "verdict": "REVIEW_0.1_TO_1",
+   "elapsed_s": 0.2
+  },
+  {
+   "assembly": "State_3rd.iam",
+   "pair": [
+    "GEAR_3",
+    "SLEEVE_34"
+   ],
+   "timestamp": "18:39:01",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.2
+  },
+  {
+   "assembly": "State_3rd.iam",
+   "pair": [
+    "FORK_3_4",
+    "SLEEVE_34"
+   ],
+   "timestamp": "18:39:01",
+   "status": "OK",
+   "raw_count": 1,
+   "volume_mm3": 0.18,
+   "items": [
+    {
+     "mm3": 0.18,
+     "occ1": "FORK_3_4",
+     "occ2": "SLEEVE_34"
+    }
+   ],
+   "verdict": "REVIEW_0.1_TO_1",
+   "elapsed_s": 0.1
+  },
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "COUNTERSHAFT",
+    "LOWER_CASING"
+   ],
+   "timestamp": "18:42:26",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 1.9
+  },
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "COUNTERSHAFT",
+    "UPPER_COVER"
+   ],
+   "timestamp": "18:42:28",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.8
+  },
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "REV_IDLER",
+    "LOWER_CASING"
+   ],
+   "timestamp": "18:42:29",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.1
+  },
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "REV_IDLER",
+    "FORK_R"
+   ],
+   "timestamp": "18:42:29",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "FORK_1_2",
+    "SLEEVE_12"
+   ],
+   "timestamp": "18:42:29",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "FORK_3_4",
+    "SLEEVE_34"
+   ],
+   "timestamp": "18:42:29",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "FORK_5",
+    "SLEEVE_5"
+   ],
+   "timestamp": "18:42:29",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "FORK_R",
+    "REV_IDLER"
+   ],
+   "timestamp": "18:42:29",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "INPUT_SHAFT",
+    "LOWER_CASING"
+   ],
+   "timestamp": "18:42:29",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.2
+  },
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "INPUT_SHAFT",
+    "UPPER_COVER"
+   ],
+   "timestamp": "18:42:29",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.1
+  },
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "OUTPUT_SHAFT",
+    "REAR_COVER"
+   ],
+   "timestamp": "18:42:29",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "OUTPUT_SHAFT",
+    "LOWER_CASING"
+   ],
+   "timestamp": "18:42:29",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "OUTPUT_SHAFT",
+    "UPPER_COVER"
+   ],
+   "timestamp": "18:42:29",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "INPUT_SHAFT",
+    "FRONT_RETAINER"
+   ],
+   "timestamp": "18:42:29",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.1
+  },
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "FRONT_RETAINER",
+    "LOWER_CASING"
+   ],
+   "timestamp": "18:42:29",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "FRONT_RETAINER",
+    "UPPER_COVER"
+   ],
+   "timestamp": "18:42:29",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "GEAR_1",
+    "LOWER_CASING"
+   ],
+   "timestamp": "18:42:29",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.3
+  },
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "GEAR_1",
+    "UPPER_COVER"
+   ],
+   "timestamp": "18:42:30",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.3
+  },
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "REV_WASHER_F",
+    "REV_PIN"
+   ],
+   "timestamp": "18:42:30",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "REV_WASHER_R",
+    "REV_PIN"
+   ],
+   "timestamp": "18:42:30",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "REV_WASHER_F",
+    "REV_WASHER_R"
+   ],
+   "timestamp": "18:42:30",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "assembly": "State_1st.iam",
+   "pair": [
+    "GEAR_1",
+    "SLEEVE_12"
+   ],
+   "timestamp": "18:42:35",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.2
+  },
+  {
+   "assembly": "State_1st.iam",
+   "pair": [
+    "FORK_1_2",
+    "SLEEVE_12"
+   ],
+   "timestamp": "18:42:35",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "assembly": "State_1st.iam",
+   "pair": [
+    "FORK_1_2",
+    "GEAR_1"
+   ],
+   "timestamp": "18:42:35",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.2
+  },
+  {
+   "assembly": "State_2nd.iam",
+   "pair": [
+    "GEAR_2",
+    "SLEEVE_12"
+   ],
+   "timestamp": "18:42:40",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.2
+  },
+  {
+   "assembly": "State_2nd.iam",
+   "pair": [
+    "FORK_1_2",
+    "SLEEVE_12"
+   ],
+   "timestamp": "18:42:40",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "assembly": "State_3rd.iam",
+   "pair": [
+    "GEAR_3",
+    "SLEEVE_34"
+   ],
+   "timestamp": "18:42:44",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.2
+  },
+  {
+   "assembly": "State_3rd.iam",
+   "pair": [
+    "FORK_3_4",
+    "SLEEVE_34"
+   ],
+   "timestamp": "18:42:44",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "assembly": "State_4th.iam",
+   "pair": [
+    "FORK_3_4",
+    "SLEEVE_34"
+   ],
+   "timestamp": "18:43:11",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "assembly": "State_4th.iam",
+   "pair": [
+    "SLEEVE_34",
+    "INPUT_SHAFT"
+   ],
+   "timestamp": "18:43:11",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.2
+  },
+  {
+   "assembly": "State_5th.iam",
+   "pair": [
+    "GEAR_5",
+    "SLEEVE_5"
+   ],
+   "timestamp": "18:43:16",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.1
+  },
+  {
+   "assembly": "State_5th.iam",
+   "pair": [
+    "FORK_5",
+    "SLEEVE_5"
+   ],
+   "timestamp": "18:43:16",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "assembly": "State_Reverse.iam",
+   "pair": [
+    "REV_IDLER",
+    "FORK_R"
+   ],
+   "timestamp": "18:43:22",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.1
+  },
+  {
+   "assembly": "State_Reverse.iam",
+   "pair": [
+    "REV_IDLER",
+    "REV_WASHER_F"
+   ],
+   "timestamp": "18:43:22",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "assembly": "State_Reverse.iam",
+   "pair": [
+    "REV_IDLER",
+    "REV_WASHER_R"
+   ],
+   "timestamp": "18:43:22",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "assembly": "State_Reverse.iam",
+   "pair": [
+    "REV_IDLER",
+    "LOWER_CASING"
+   ],
+   "timestamp": "18:43:22",
+   "status": "OK",
+   "raw_count": 1,
+   "volume_mm3": 6740.2366,
+   "items": [
+    {
+     "mm3": 6740.2366,
+     "occ1": "LOWER_CASING",
+     "occ2": "REV_IDLER"
+    }
+   ],
+   "verdict": "FAIL_INTERFERENCE",
+   "elapsed_s": 0.1
+  },
+  {
+   "assembly": "State_Reverse.iam",
+   "pair": [
+    "REV_IDLER",
+    "UPPER_COVER"
+   ],
+   "timestamp": "18:43:22",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "assembly": "State_Reverse.iam",
+   "pair": [
+    "REV_IDLER",
+    "COUNTERSHAFT"
+   ],
+   "timestamp": "18:43:23",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 1.4
+  },
+  {
+   "assembly": "State_Reverse.iam",
+   "pair": [
+    "REV_IDLER",
+    "REV_OUT_GEAR"
+   ],
+   "timestamp": "18:43:24",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 2.0
+  },
+  {
+   "assembly": "State_Reverse.iam",
+   "pair": [
+    "FORK_R",
+    "REV_OUT_GEAR"
+   ],
+   "timestamp": "18:43:26",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.1
+  },
+  {
+   "assembly": "State_Reverse.iam",
+   "pair": [
+    "REV_IDLER",
+    "REV_PIN"
+   ],
+   "timestamp": "18:43:26",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "assembly": "State_Reverse.iam",
+   "pair": [
+    "FORK_R",
+    "LOWER_CASING"
+   ],
+   "timestamp": "18:43:26",
+   "status": "OK",
+   "raw_count": 1,
+   "volume_mm3": 1270.1053,
+   "items": [
+    {
+     "mm3": 1270.1053,
+     "occ1": "LOWER_CASING",
+     "occ2": "FORK_R"
+    }
+   ],
+   "verdict": "FAIL_INTERFERENCE",
+   "elapsed_s": 0.0
+  },
+  {
+   "assembly": "State_Reverse.iam",
+   "pair": [
+    "FORK_R",
+    "UPPER_COVER"
+   ],
+   "timestamp": "18:43:26",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "assembly": "State_Reverse.iam",
+   "pair": [
+    "COUNTERSHAFT",
+    "LOWER_CASING"
+   ],
+   "timestamp": "18:43:26",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.9
+  },
+  {
+   "assembly": "State_Reverse.iam",
+   "pair": [
+    "COUNTERSHAFT",
+    "UPPER_COVER"
+   ],
+   "timestamp": "18:43:27",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.8
+  },
+  {
+   "assembly": "State_Reverse.iam",
+   "pair": [
+    "REV_WASHER_F",
+    "LOWER_CASING"
+   ],
+   "timestamp": "18:43:28",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "assembly": "State_Reverse.iam",
+   "pair": [
+    "REV_WASHER_F",
+    "UPPER_COVER"
+   ],
+   "timestamp": "18:43:28",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "assembly": "State_Reverse.iam",
+   "pair": [
+    "INPUT_SHAFT",
+    "LOWER_CASING"
+   ],
+   "timestamp": "18:43:28",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.2
+  },
+  {
+   "assembly": "State_Reverse.iam",
+   "pair": [
+    "OUTPUT_SHAFT",
+    "LOWER_CASING"
+   ],
+   "timestamp": "18:43:28",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "REV_IDLER",
+    "UPPER_COVER"
+   ],
+   "round4": true,
+   "timestamp": "18:49:50",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.1
+  },
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "REV_IDLER",
+    "LOWER_CASING"
+   ],
+   "round4": true,
+   "timestamp": "18:49:50",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "FORK_R",
+    "LOWER_CASING"
+   ],
+   "round4": true,
+   "timestamp": "18:49:50",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "FORK_R",
+    "UPPER_COVER"
+   ],
+   "round4": true,
+   "timestamp": "18:49:50",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "REAR_COVER",
+    "UPPER_COVER"
+   ],
+   "round4": true,
+   "timestamp": "18:49:50",
+   "status": "OK",
+   "raw_count": 1,
+   "volume_mm3": 123.7208,
+   "items": [
+    {
+     "mm3": 123.7208,
+     "occ1": "UPPER_COVER",
+     "occ2": "REAR_COVER"
+    }
+   ],
+   "verdict": "FAIL_INTERFERENCE",
+   "elapsed_s": 0.0
+  },
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "REAR_COVER",
+    "LOWER_CASING"
+   ],
+   "round4": true,
+   "timestamp": "18:49:50",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "REV_IDLER",
+    "REAR_COVER"
+   ],
+   "round4": true,
+   "timestamp": "18:49:50",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "FORK_R",
+    "REAR_COVER"
+   ],
+   "round4": true,
+   "timestamp": "18:49:50",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "REV_IDLER",
+    "REV_PIN"
+   ],
+   "round4": true,
+   "timestamp": "18:49:50",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.1
+  },
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "REV_IDLER",
+    "FORK_R"
+   ],
+   "round4": true,
+   "timestamp": "18:49:51",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "REV_IDLER",
+    "REV_WASHER_F"
+   ],
+   "round4": true,
+   "timestamp": "18:49:51",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "REV_IDLER",
+    "REV_WASHER_R"
+   ],
+   "round4": true,
+   "timestamp": "18:49:51",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "FORK_R",
+    "REV_OUT_GEAR"
+   ],
+   "round4": true,
+   "timestamp": "18:49:51",
+   "status": "OK",
+   "raw_count": 1,
+   "volume_mm3": 477.8139,
+   "items": [
+    {
+     "mm3": 477.8139,
+     "occ1": "FORK_R",
+     "occ2": "REV_OUT_GEAR"
+    }
+   ],
+   "verdict": "FAIL_INTERFERENCE",
+   "elapsed_s": 0.3
+  },
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "REV_WASHER_F",
+    "REV_PIN"
+   ],
+   "round4": true,
+   "timestamp": "18:49:51",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "assembly": "State_Reverse.iam",
+   "pair": [
+    "REV_IDLER",
+    "LOWER_CASING"
+   ],
+   "round4": true,
+   "timestamp": "18:49:56",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.1
+  },
+  {
+   "assembly": "State_Reverse.iam",
+   "pair": [
+    "REV_IDLER",
+    "UPPER_COVER"
+   ],
+   "round4": true,
+   "timestamp": "18:49:56",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.1
+  },
+  {
+   "assembly": "State_Reverse.iam",
+   "pair": [
+    "FORK_R",
+    "LOWER_CASING"
+   ],
+   "round4": true,
+   "timestamp": "18:49:56",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "assembly": "State_Reverse.iam",
+   "pair": [
+    "FORK_R",
+    "UPPER_COVER"
+   ],
+   "round4": true,
+   "timestamp": "18:49:56",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "assembly": "State_Reverse.iam",
+   "pair": [
+    "REV_IDLER",
+    "FORK_R"
+   ],
+   "round4": true,
+   "timestamp": "18:49:56",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "assembly": "State_Reverse.iam",
+   "pair": [
+    "REV_IDLER",
+    "REV_WASHER_F"
+   ],
+   "round4": true,
+   "timestamp": "18:49:56",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "assembly": "State_Reverse.iam",
+   "pair": [
+    "REV_IDLER",
+    "REV_WASHER_R"
+   ],
+   "round4": true,
+   "timestamp": "18:49:56",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "assembly": "State_Reverse.iam",
+   "pair": [
+    "REV_IDLER",
+    "REV_OUT_GEAR"
+   ],
+   "round4": true,
+   "timestamp": "18:49:56",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.2
+  },
+  {
+   "assembly": "State_Reverse.iam",
+   "pair": [
+    "REV_IDLER",
+    "COUNTERSHAFT"
+   ],
+   "round4": true,
+   "timestamp": "18:49:56",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 1.5
+  },
+  {
+   "assembly": "State_Reverse.iam",
+   "pair": [
+    "FORK_R",
+    "REV_OUT_GEAR"
+   ],
+   "round4": true,
+   "timestamp": "18:49:58",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.1
+  },
+  {
+   "assembly": "State_Reverse.iam",
+   "pair": [
+    "FORK_R",
+    "REAR_COVER"
+   ],
+   "round4": true,
+   "timestamp": "18:49:58",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "assembly": "State_Reverse.iam",
+   "pair": [
+    "REV_IDLER",
+    "REV_PIN"
+   ],
+   "round4": true,
+   "timestamp": "18:49:58",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.1
+  },
+  {
+   "assembly": "State_Reverse.iam",
+   "pair": [
+    "REV_IDLER",
+    "REAR_COVER"
+   ],
+   "round4": true,
+   "timestamp": "18:49:58",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "assembly": "State_Reverse.iam",
+   "pair": [
+    "OUTPUT_SHAFT",
+    "REAR_COVER"
+   ],
+   "round4": true,
+   "timestamp": "18:49:58",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.1
+  },
+  {
+   "assembly": "State_Reverse.iam",
+   "pair": [
+    "OUTPUT_SHAFT",
+    "UPPER_COVER"
+   ],
+   "round4": true,
+   "timestamp": "18:49:58",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS",
+   "elapsed_s": 0.0
+  },
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "REAR_COVER",
+    "UPPER_COVER"
+   ],
+   "round5": true,
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "REAR_COVER",
+    "LOWER_CASING"
+   ],
+   "round5": true,
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "FORK_R",
+    "REV_OUT_GEAR"
+   ],
+   "round5": true,
+   "status": "OK",
+   "raw_count": 1,
+   "volume_mm3": 367.8864,
+   "verdict": "FAIL_INTERFERENCE"
+  },
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "FORK_R",
+    "REV_IDLER"
+   ],
+   "round5": true,
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "FORK_R",
+    "UPPER_COVER"
+   ],
+   "round5": true,
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "FORK_R",
+    "LOWER_CASING"
+   ],
+   "round5": true,
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_Reverse.iam",
+   "pair": [
+    "FORK_R",
+    "REV_OUT_GEAR"
+   ],
+   "round5": true,
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_Reverse.iam",
+   "pair": [
+    "FORK_R",
+    "REV_IDLER"
+   ],
+   "round5": true,
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_Reverse.iam",
+   "pair": [
+    "REAR_COVER",
+    "UPPER_COVER"
+   ],
+   "round5": true,
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_Reverse.iam",
+   "pair": [
+    "REAR_COVER",
+    "LOWER_CASING"
+   ],
+   "round5": true,
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "FORK_R",
+    "REV_OUT_GEAR"
+   ],
+   "round7": true,
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "FORK_R",
+    "REV_IDLER"
+   ],
+   "round7": true,
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "FORK_R",
+    "UPPER_COVER"
+   ],
+   "round7": true,
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "FORK_R",
+    "LOWER_CASING"
+   ],
+   "round7": true,
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "FORK_R",
+    "COUNTERSHAFT"
+   ],
+   "round7": true,
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "FORK_R",
+    "GEAR_5"
+   ],
+   "round7": true,
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_Reverse.iam",
+   "pair": [
+    "FORK_R",
+    "REV_OUT_GEAR"
+   ],
+   "round7": true,
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_Reverse.iam",
+   "pair": [
+    "FORK_R",
+    "REV_IDLER"
+   ],
+   "round7": true,
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_Reverse.iam",
+   "pair": [
+    "FORK_R",
+    "UPPER_COVER"
+   ],
+   "round7": true,
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_Reverse.iam",
+   "pair": [
+    "FORK_R",
+    "LOWER_CASING"
+   ],
+   "round7": true,
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_Reverse.iam",
+   "pair": [
+    "FORK_R",
+    "REAR_COVER"
+   ],
+   "round7": true,
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_Reverse.iam",
+   "pair": [
+    "FORK_R",
+    "RAIL_R"
+   ],
+   "round7": true,
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "verdict": "PASS"
+  }
+ ]
+}

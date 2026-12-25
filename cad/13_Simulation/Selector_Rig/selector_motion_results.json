@@ -1,0 +1,7166 @@
+{
+ "meta": {
+  "timestamp": "2026-12-23 23:32:13",
+  "rig": "<WORKSPACE>\\5Speed_Manual_Transmission\\13_Simulation\\Selector_Rig\\Selector_Rig.iam",
+  "pivot_mm": [
+   260.0,
+   0.0,
+   181.0
+  ],
+  "lower_arm_mm": 72.5,
+  "note": "Poses set by rigid-body kinematics about pivot; 3D interference via native AnalyzeInterference on the rig at each pose. Reverse rail R is driven through a reverse relay (not modelled); rig checks the relay input stroke only."
+ },
+ "poses": [
+  {
+   "pose": "N_Neutral",
+   "dx_mm": 0.0,
+   "tip_y_mm": 0.0,
+   "lane": null,
+   "rail_shifts_mm": {},
+   "lockout_retract_mm": 0.0,
+   "lever_u": [
+    -0.0,
+    -0.0,
+    1.0
+   ],
+   "finger_center_mm": [
+    260.0,
+    0.0,
+    108.5
+   ],
+   "gate_center_mm": [
+    260.0,
+    0.0
+   ],
+   "gate_margins_mm": {
+    "slot": "cross",
+    "x_min": 1.0,
+    "x_max": 1.0,
+    "y_lo": 55.0,
+    "y_hi": 55.0
+   },
+   "note": "neutral lever vertical in cross channel",
+   "tests": [
+    {
+     "pair": [
+      "SHIFT_LEVER",
+      "GATE_PLATE"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SHIFT_LEVER",
+      "LEVER_HOUSING"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SHIFT_LEVER",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SELECTOR_FINGER",
+      "LEVER_HOUSING"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SELECTOR_FINGER",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SELECTOR_FINGER",
+      "RAIL_1_2"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SELECTOR_FINGER",
+      "RAIL_3_4"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SELECTOR_FINGER",
+      "RAIL_5"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SELECTOR_FINGER",
+      "RAIL_R"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SELECTOR_FINGER",
+      "FORK_1_2"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SELECTOR_FINGER",
+      "FORK_3_4"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SELECTOR_FINGER",
+      "FORK_5"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SELECTOR_FINGER",
+      "FORK_R"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SHIFT_LEVER",
+      "SELECTOR_FINGER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "GATE_PLATE",
+      "LEVER_HOUSING"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "LEVER_HOUSING",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "LOCKOUT_PLUNGER",
+      "GATE_PLATE"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "LOCKOUT_PLUNGER",
+      "SHIFT_LEVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "RAIL_1_2",
+      "FORK_1_2"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "RAIL_3_4",
+      "FORK_3_4"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "RAIL_5",
+      "FORK_5"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "RAIL_R",
+      "FORK_R"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "RAIL_1_2",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "RAIL_3_4",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "RAIL_5",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "RAIL_R",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "FORK_1_2",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "FORK_3_4",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "FORK_5",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "FORK_R",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_1_1",
+      "RAIL_1_2"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_1_1",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_1_2",
+      "RAIL_1_2"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_1_2",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_1_1",
+      "DETENT_SPRING_1_1"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_1_2",
+      "DETENT_SPRING_1_2"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_1_1",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_1_1",
+      "RAIL_1_2"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_1_2",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_1_2",
+      "RAIL_1_2"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_2_1",
+      "RAIL_3_4"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_2_1",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_2_2",
+      "RAIL_3_4"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_2_2",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_2_1",
+      "DETENT_SPRING_2_1"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_2_2",
+      "DETENT_SPRING_2_2"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_2_1",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_2_1",
+      "RAIL_3_4"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_2_2",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_2_2",
+      "RAIL_3_4"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_3_1",
+      "RAIL_5"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_3_1",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_3_2",
+      "RAIL_5"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_3_2",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_3_1",
+      "DETENT_SPRING_3_1"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_3_2",
+      "DETENT_SPRING_3_2"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_3_1",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_3_1",
+      "RAIL_5"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_3_2",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_3_2",
+      "RAIL_5"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_4_1",
+      "RAIL_R"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_4_1",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_4_2",
+      "RAIL_R"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_4_2",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_4_1",
+      "DETENT_SPRING_4_1"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_4_2",
+      "DETENT_SPRING_4_2"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_4_1",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_4_1",
+      "RAIL_R"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_4_2",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_4_2",
+      "RAIL_R"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    }
+   ],
+   "fail_pairs": []
+  },
+  {
+   "pose": "SEL_1_2",
+   "dx_mm": 0.0,
+   "tip_y_mm": -45.0,
+   "lane": "1_2",
+   "rail_shifts_mm": {},
+   "lockout_retract_mm": 0.0,
+   "lever_u": [
+    -0.0,
+    0.62069,
+    0.78406
+   ],
+   "finger_center_mm": [
+    260.0,
+    -45.0,
+    124.156
+   ],
+   "gate_center_mm": [
+    260.0,
+    50.665
+   ],
+   "gate_margins_mm": {
+    "slot": "1_2",
+    "x_min": 11.5,
+    "x_max": 11.5,
+    "y_lo": 0.36,
+    "y_hi": 1.03
+   },
+   "note": "select 1/2 lane",
+   "tests": [
+    {
+     "pair": [
+      "SHIFT_LEVER",
+      "GATE_PLATE"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SHIFT_LEVER",
+      "LEVER_HOUSING"
+     ],
+     "volume_mm3": 0.0525,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SHIFT_LEVER",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SELECTOR_FINGER",
+      "LEVER_HOUSING"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SELECTOR_FINGER",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SELECTOR_FINGER",
+      "RAIL_1_2"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SELECTOR_FINGER",
+      "RAIL_3_4"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SELECTOR_FINGER",
+      "RAIL_5"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SELECTOR_FINGER",
+      "RAIL_R"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SELECTOR_FINGER",
+      "FORK_1_2"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SELECTOR_FINGER",
+      "FORK_3_4"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SELECTOR_FINGER",
+      "FORK_5"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SELECTOR_FINGER",
+      "FORK_R"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SHIFT_LEVER",
+      "SELECTOR_FINGER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "GATE_PLATE",
+      "LEVER_HOUSING"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "LEVER_HOUSING",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "LOCKOUT_PLUNGER",
+      "GATE_PLATE"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "LOCKOUT_PLUNGER",
+      "SHIFT_LEVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "RAIL_1_2",
+      "FORK_1_2"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "RAIL_3_4",
+      "FORK_3_4"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "RAIL_5",
+      "FORK_5"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "RAIL_R",
+      "FORK_R"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "RAIL_1_2",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "RAIL_3_4",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "RAIL_5",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "RAIL_R",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "FORK_1_2",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "FORK_3_4",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "FORK_5",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "FORK_R",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_1_1",
+      "RAIL_1_2"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_1_1",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_1_2",
+      "RAIL_1_2"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_1_2",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_1_1",
+      "DETENT_SPRING_1_1"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_1_2",
+      "DETENT_SPRING_1_2"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_1_1",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_1_1",
+      "RAIL_1_2"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_1_2",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_1_2",
+      "RAIL_1_2"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_2_1",
+      "RAIL_3_4"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_2_1",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_2_2",
+      "RAIL_3_4"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_2_2",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_2_1",
+      "DETENT_SPRING_2_1"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_2_2",
+      "DETENT_SPRING_2_2"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_2_1",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_2_1",
+      "RAIL_3_4"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_2_2",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_2_2",
+      "RAIL_3_4"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_3_1",
+      "RAIL_5"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_3_1",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_3_2",
+      "RAIL_5"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_3_2",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_3_1",
+      "DETENT_SPRING_3_1"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_3_2",
+      "DETENT_SPRING_3_2"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_3_1",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_3_1",
+      "RAIL_5"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_3_2",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_3_2",
+      "RAIL_5"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_4_1",
+      "RAIL_R"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_4_1",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_4_2",
+      "RAIL_R"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_4_2",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_4_1",
+      "DETENT_SPRING_4_1"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_4_2",
+      "DETENT_SPRING_4_2"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_4_1",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_4_1",
+      "RAIL_R"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_4_2",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_4_2",
+      "RAIL_R"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    }
+   ],
+   "fail_pairs": []
+  },
+  {
+   "pose": "SEL_3_4",
+   "dx_mm": 0.0,
+   "tip_y_mm": -15.0,
+   "lane": "3_4",
+   "rail_shifts_mm": {},
+   "lockout_retract_mm": 0.0,
+   "lever_u": [
+    -0.0,
+    0.2069,
+    0.97836
+   ],
+   "finger_center_mm": [
+    260.0,
+    -15.0,
+    110.069
+   ],
+   "gate_center_mm": [
+    260.0,
+    13.534
+   ],
+   "gate_margins_mm": {
+    "slot": "3_4",
+    "x_min": 9.5,
+    "x_max": 9.5,
+    "y_lo": 0.64,
+    "y_hi": 0.78
+   },
+   "note": "select 3/4 lane",
+   "tests": [
+    {
+     "pair": [
+      "SHIFT_LEVER",
+      "GATE_PLATE"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SHIFT_LEVER",
+      "LEVER_HOUSING"
+     ],
+     "volume_mm3": 0.0014,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SHIFT_LEVER",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SELECTOR_FINGER",
+      "LEVER_HOUSING"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SELECTOR_FINGER",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SELECTOR_FINGER",
+      "RAIL_1_2"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SELECTOR_FINGER",
+      "RAIL_3_4"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SELECTOR_FINGER",
+      "RAIL_5"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SELECTOR_FINGER",
+      "RAIL_R"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SELECTOR_FINGER",
+      "FORK_1_2"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SELECTOR_FINGER",
+      "FORK_3_4"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SELECTOR_FINGER",
+      "FORK_5"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SELECTOR_FINGER",
+      "FORK_R"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SHIFT_LEVER",
+      "SELECTOR_FINGER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "GATE_PLATE",
+      "LEVER_HOUSING"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "LEVER_HOUSING",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "LOCKOUT_PLUNGER",
+      "GATE_PLATE"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "LOCKOUT_PLUNGER",
+      "SHIFT_LEVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "RAIL_1_2",
+      "FORK_1_2"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "RAIL_3_4",
+      "FORK_3_4"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "RAIL_5",
+      "FORK_5"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "RAIL_R",
+      "FORK_R"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "RAIL_1_2",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "RAIL_3_4",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "RAIL_5",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "RAIL_R",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "FORK_1_2",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "FORK_3_4",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "FORK_5",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "FORK_R",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_1_1",
+      "RAIL_1_2"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_1_1",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_1_2",
+      "RAIL_1_2"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_1_2",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_1_1",
+      "DETENT_SPRING_1_1"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_1_2",
+      "DETENT_SPRING_1_2"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_1_1",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_1_1",
+      "RAIL_1_2"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_1_2",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_1_2",
+      "RAIL_1_2"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_2_1",
+      "RAIL_3_4"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_2_1",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_2_2",
+      "RAIL_3_4"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_2_2",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_2_1",
+      "DETENT_SPRING_2_1"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_2_2",
+      "DETENT_SPRING_2_2"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_2_1",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_2_1",
+      "RAIL_3_4"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_2_2",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_2_2",
+      "RAIL_3_4"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_3_1",
+      "RAIL_5"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_3_1",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_3_2",
+      "RAIL_5"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_3_2",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_3_1",
+      "DETENT_SPRING_3_1"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_3_2",
+      "DETENT_SPRING_3_2"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_3_1",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_3_1",
+      "RAIL_5"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_3_2",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_3_2",
+      "RAIL_5"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_4_1",
+      "RAIL_R"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_4_1",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_4_2",
+      "RAIL_R"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_4_2",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_4_1",
+      "DETENT_SPRING_4_1"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_4_2",
+      "DETENT_SPRING_4_2"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_4_1",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_4_1",
+      "RAIL_R"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_4_2",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_4_2",
+      "RAIL_R"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    }
+   ],
+   "fail_pairs": []
+  },
+  {
+   "pose": "SEL_5",
+   "dx_mm": 0.0,
+   "tip_y_mm": 15.0,
+   "lane": "5",
+   "rail_shifts_mm": {},
+   "lockout_retract_mm": 0.0,
+   "lever_u": [
+    -0.0,
+    -0.2069,
+    0.97836
+   ],
+   "finger_center_mm": [
+    260.0,
+    15.0,
+    110.069
+   ],
+   "gate_center_mm": [
+    260.0,
+    -13.534
+   ],
+   "gate_margins_mm": {
+    "slot": "5",
+    "x_min": 9.5,
+    "x_max": 9.5,
+    "y_lo": 0.78,
+    "y_hi": 0.64
+   },
+   "note": "select 5th lane",
+   "tests": [
+    {
+     "pair": [
+      "SHIFT_LEVER",
+      "GATE_PLATE"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SHIFT_LEVER",
+      "LEVER_HOUSING"
+     ],
+     "volume_mm3": 0.0014,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SHIFT_LEVER",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SELECTOR_FINGER",
+      "LEVER_HOUSING"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SELECTOR_FINGER",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SELECTOR_FINGER",
+      "RAIL_1_2"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SELECTOR_FINGER",
+      "RAIL_3_4"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SELECTOR_FINGER",
+      "RAIL_5"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SELECTOR_FINGER",
+      "RAIL_R"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SELECTOR_FINGER",
+      "FORK_1_2"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SELECTOR_FINGER",
+      "FORK_3_4"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SELECTOR_FINGER",
+      "FORK_5"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SELECTOR_FINGER",
+      "FORK_R"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SHIFT_LEVER",
+      "SELECTOR_FINGER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "GATE_PLATE",
+      "LEVER_HOUSING"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "LEVER_HOUSING",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "LOCKOUT_PLUNGER",
+      "GATE_PLATE"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "LOCKOUT_PLUNGER",
+      "SHIFT_LEVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "RAIL_1_2",
+      "FORK_1_2"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "RAIL_3_4",
+      "FORK_3_4"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "RAIL_5",
+      "FORK_5"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "RAIL_R",
+      "FORK_R"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "RAIL_1_2",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "RAIL_3_4",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "RAIL_5",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "RAIL_R",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "FORK_1_2",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "FORK_3_4",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "FORK_5",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "FORK_R",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_1_1",
+      "RAIL_1_2"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_1_1",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_1_2",
+      "RAIL_1_2"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_1_2",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_1_1",
+      "DETENT_SPRING_1_1"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_1_2",
+      "DETENT_SPRING_1_2"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_1_1",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_1_1",
+      "RAIL_1_2"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_1_2",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_1_2",
+      "RAIL_1_2"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_2_1",
+      "RAIL_3_4"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_2_1",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_2_2",
+      "RAIL_3_4"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_2_2",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_2_1",
+      "DETENT_SPRING_2_1"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_2_2",
+      "DETENT_SPRING_2_2"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_2_1",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_2_1",
+      "RAIL_3_4"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_2_2",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_2_2",
+      "RAIL_3_4"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_3_1",
+      "RAIL_5"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_3_1",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_3_2",
+      "RAIL_5"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_3_2",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_3_1",
+      "DETENT_SPRING_3_1"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_3_2",
+      "DETENT_SPRING_3_2"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_3_1",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_3_1",
+      "RAIL_5"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_3_2",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_3_2",
+      "RAIL_5"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_4_1",
+      "RAIL_R"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_4_1",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_4_2",
+      "RAIL_R"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_4_2",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_4_1",
+      "DETENT_SPRING_4_1"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_4_2",
+      "DETENT_SPRING_4_2"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_4_1",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_4_1",
+      "RAIL_R"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_4_2",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_4_2",
+      "RAIL_R"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    }
+   ],
+   "fail_pairs": []
+  },
+  {
+   "pose": "SEL_R_blocked",
+   "dx_mm": 0.0,
+   "tip_y_mm": 45.0,
+   "lane": "R",
+   "rail_shifts_mm": {},
+   "lockout_retract_mm": 0.0,
+   "lever_u": [
+    -0.0,
+    -0.62069,
+    0.78406
+   ],
+   "finger_center_mm": [
+    260.0,
+    45.0,
+    124.156
+   ],
+   "gate_center_mm": [
+    260.0,
+    -50.665
+   ],
+   "gate_margins_mm": {
+    "slot": "R",
+    "x_min": 1.5,
+    "x_max": 16.0,
+    "y_lo": 1.83,
+    "y_hi": 0.56
+   },
+   "note": "reverse gate selected with lockout plunger PROTRUDED -> collision expected",
+   "tests": [
+    {
+     "pair": [
+      "SHIFT_LEVER",
+      "GATE_PLATE"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SHIFT_LEVER",
+      "LEVER_HOUSING"
+     ],
+     "volume_mm3": 0.0525,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SHIFT_LEVER",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SELECTOR_FINGER",
+      "LEVER_HOUSING"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SELECTOR_FINGER",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SELECTOR_FINGER",
+      "RAIL_1_2"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SELECTOR_FINGER",
+      "RAIL_3_4"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SELECTOR_FINGER",
+      "RAIL_5"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SELECTOR_FINGER",
+      "RAIL_R"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SELECTOR_FINGER",
+      "FORK_1_2"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SELECTOR_FINGER",
+      "FORK_3_4"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SELECTOR_FINGER",
+      "FORK_5"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SELECTOR_FINGER",
+      "FORK_R"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SHIFT_LEVER",
+      "SELECTOR_FINGER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "GATE_PLATE",
+      "LEVER_HOUSING"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "LEVER_HOUSING",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "LOCKOUT_PLUNGER",
+      "GATE_PLATE"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "LOCKOUT_PLUNGER",
+      "SHIFT_LEVER"
+     ],
+     "volume_mm3": 508.1565,
+     "ok": true,
+     "expected_block": true,
+     "note": "expected lockout block: plunger PROTRUDED obstructs lever entry into reverse gate"
+    },
+    {
+     "pair": [
+      "RAIL_1_2",
+      "FORK_1_2"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "RAIL_3_4",
+      "FORK_3_4"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "RAIL_5",
+      "FORK_5"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "RAIL_R",
+      "FORK_R"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "RAIL_1_2",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "RAIL_3_4",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "RAIL_5",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "RAIL_R",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "FORK_1_2",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "FORK_3_4",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "FORK_5",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "FORK_R",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_1_1",
+      "RAIL_1_2"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_1_1",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_1_2",
+      "RAIL_1_2"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_1_2",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_1_1",
+      "DETENT_SPRING_1_1"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_1_2",
+      "DETENT_SPRING_1_2"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_1_1",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_1_1",
+      "RAIL_1_2"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_1_2",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_1_2",
+      "RAIL_1_2"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_2_1",
+      "RAIL_3_4"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_2_1",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_2_2",
+      "RAIL_3_4"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_2_2",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_2_1",
+      "DETENT_SPRING_2_1"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_2_2",
+      "DETENT_SPRING_2_2"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_2_1",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_2_1",
+      "RAIL_3_4"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_2_2",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_2_2",
+      "RAIL_3_4"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_3_1",
+      "RAIL_5"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_3_1",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_3_2",
+      "RAIL_5"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_3_2",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_3_1",
+      "DETENT_SPRING_3_1"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_3_2",
+      "DETENT_SPRING_3_2"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_3_1",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_3_1",
+      "RAIL_5"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_3_2",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_3_2",
+      "RAIL_5"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_4_1",
+      "RAIL_R"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_4_1",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_4_2",
+      "RAIL_R"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_4_2",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_4_1",
+      "DETENT_SPRING_4_1"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_4_2",
+      "DETENT_SPRING_4_2"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_4_1",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_4_1",
+      "RAIL_R"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_4_2",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_4_2",
+      "RAIL_R"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    }
+   ],
+   "fail_pairs": []
+  },
+  {
+   "pose": "SEL_R_released",
+   "dx_mm": 0.0,
+   "tip_y_mm": 45.0,
+   "lane": "R",
+   "rail_shifts_mm": {},
+   "lockout_retract_mm": 15.5,
+   "lever_u": [
+    -0.0,
+    -0.62069,
+    0.78406
+   ],
+   "finger_center_mm": [
+    260.0,
+    45.0,
+    124.156
+   ],
+   "gate_center_mm": [
+    260.0,
+    -50.665
+   ],
+   "gate_margins_mm": {
+    "slot": "R",
+    "x_min": 1.5,
+    "x_max": 16.0,
+    "y_lo": 1.83,
+    "y_hi": 0.56
+   },
+   "note": "reverse gate selected with lockout plunger RETRACTED",
+   "tests": [
+    {
+     "pair": [
+      "SHIFT_LEVER",
+      "GATE_PLATE"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SHIFT_LEVER",
+      "LEVER_HOUSING"
+     ],
+     "volume_mm3": 0.0525,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SHIFT_LEVER",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SELECTOR_FINGER",
+      "LEVER_HOUSING"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SELECTOR_FINGER",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SELECTOR_FINGER",
+      "RAIL_1_2"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SELECTOR_FINGER",
+      "RAIL_3_4"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SELECTOR_FINGER",
+      "RAIL_5"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SELECTOR_FINGER",
+      "RAIL_R"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SELECTOR_FINGER",
+      "FORK_1_2"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SELECTOR_FINGER",
+      "FORK_3_4"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SELECTOR_FINGER",
+      "FORK_5"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SELECTOR_FINGER",
+      "FORK_R"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SHIFT_LEVER",
+      "SELECTOR_FINGER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "GATE_PLATE",
+      "LEVER_HOUSING"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "LEVER_HOUSING",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "LOCKOUT_PLUNGER",
+      "GATE_PLATE"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "LOCKOUT_PLUNGER",
+      "SHIFT_LEVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "RAIL_1_2",
+      "FORK_1_2"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "RAIL_3_4",
+      "FORK_3_4"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "RAIL_5",
+      "FORK_5"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "RAIL_R",
+      "FORK_R"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "RAIL_1_2",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "RAIL_3_4",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "RAIL_5",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "RAIL_R",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "FORK_1_2",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "FORK_3_4",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "FORK_5",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "FORK_R",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_1_1",
+      "RAIL_1_2"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_1_1",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_1_2",
+      "RAIL_1_2"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_1_2",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_1_1",
+      "DETENT_SPRING_1_1"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_1_2",
+      "DETENT_SPRING_1_2"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_1_1",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_1_1",
+      "RAIL_1_2"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_1_2",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_1_2",
+      "RAIL_1_2"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_2_1",
+      "RAIL_3_4"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_2_1",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_2_2",
+      "RAIL_3_4"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_2_2",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_2_1",
+      "DETENT_SPRING_2_1"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_2_2",
+      "DETENT_SPRING_2_2"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_2_1",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_2_1",
+      "RAIL_3_4"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_2_2",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_2_2",
+      "RAIL_3_4"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_3_1",
+      "RAIL_5"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_3_1",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_3_2",
+      "RAIL_5"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_3_2",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_3_1",
+      "DETENT_SPRING_3_1"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_3_2",
+      "DETENT_SPRING_3_2"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_3_1",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_3_1",
+      "RAIL_5"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_3_2",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_3_2",
+      "RAIL_5"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_4_1",
+      "RAIL_R"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_4_1",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_4_2",
+      "RAIL_R"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_4_2",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_4_1",
+      "DETENT_SPRING_4_1"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_4_2",
+      "DETENT_SPRING_4_2"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_4_1",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_4_1",
+      "RAIL_R"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_4_2",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_4_2",
+      "RAIL_R"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    }
+   ],
+   "fail_pairs": []
+  },
+  {
+   "pose": "G1_1st",
+   "dx_mm": 8.552927719763522,
+   "tip_y_mm": -45.0,
+   "lane": "1_2",
+   "rail_shifts_mm": {
+    "RAIL_1_2": 8.8,
+    "FORK_1_2": 8.8
+   },
+   "lockout_retract_mm": 0.0,
+   "lever_u": [
+    -0.11797,
+    0.62069,
+    0.77513
+   ],
+   "finger_center_mm": [
+    268.553,
+    -45.0,
+    124.803
+   ],
+   "gate_center_mm": [
+    250.259,
+    51.248
+   ],
+   "gate_margins_mm": {
+    "slot": "1_2",
+    "x_min": 1.22,
+    "x_max": 20.7,
+    "y_lo": 0.88,
+    "y_hi": 0.38
+   },
+   "note": "1st: rail 1/2 +8.8",
+   "tests": [
+    {
+     "pair": [
+      "SHIFT_LEVER",
+      "GATE_PLATE"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SHIFT_LEVER",
+      "LEVER_HOUSING"
+     ],
+     "volume_mm3": 0.0488,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SHIFT_LEVER",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SELECTOR_FINGER",
+      "LEVER_HOUSING"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SELECTOR_FINGER",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SELECTOR_FINGER",
+      "RAIL_1_2"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SELECTOR_FINGER",
+      "RAIL_3_4"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SELECTOR_FINGER",
+      "RAIL_5"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SELECTOR_FINGER",
+      "RAIL_R"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SELECTOR_FINGER",
+      "FORK_1_2"
+     ],
+     "volume_mm3": 1.524,
+     "ok": true,
+     "contact_micro": true,
+     "note": "nominal contact face of tilted finger block (<=2 mm3 = <0.02 mm local penetration)"
+    },
+    {
+     "pair": [
+      "SELECTOR_FINGER",
+      "FORK_3_4"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SELECTOR_FINGER",
+      "FORK_5"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SELECTOR_FINGER",
+      "FORK_R"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SHIFT_LEVER",
+      "SELECTOR_FINGER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "GATE_PLATE",
+      "LEVER_HOUSING"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "LEVER_HOUSING",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "LOCKOUT_PLUNGER",
+      "GATE_PLATE"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "LOCKOUT_PLUNGER",
+      "SHIFT_LEVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "RAIL_1_2",
+      "FORK_1_2"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "RAIL_3_4",
+      "FORK_3_4"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "RAIL_5",
+      "FORK_5"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "RAIL_R",
+      "FORK_R"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "RAIL_1_2",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "RAIL_3_4",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "RAIL_5",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "RAIL_R",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "FORK_1_2",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "FORK_3_4",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "FORK_5",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "FORK_R",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_1_1",
+      "RAIL_1_2"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_1_1",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_1_2",
+      "RAIL_1_2"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_1_2",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_1_1",
+      "DETENT_SPRING_1_1"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_1_2",
+      "DETENT_SPRING_1_2"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_1_1",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_1_1",
+      "RAIL_1_2"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_1_2",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_1_2",
+      "RAIL_1_2"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_2_1",
+      "RAIL_3_4"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_2_1",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_2_2",
+      "RAIL_3_4"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_2_2",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_2_1",
+      "DETENT_SPRING_2_1"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_2_2",
+      "DETENT_SPRING_2_2"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_2_1",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_2_1",
+      "RAIL_3_4"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_2_2",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_2_2",
+      "RAIL_3_4"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_3_1",
+      "RAIL_5"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_3_1",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_3_2",
+      "RAIL_5"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_3_2",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_3_1",
+      "DETENT_SPRING_3_1"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_3_2",
+      "DETENT_SPRING_3_2"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_3_1",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_3_1",
+      "RAIL_5"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_3_2",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_3_2",
+      "RAIL_5"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_4_1",
+      "RAIL_R"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_4_1",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_4_2",
+      "RAIL_R"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_4_2",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_4_1",
+      "DETENT_SPRING_4_1"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_4_2",
+      "DETENT_SPRING_4_2"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_4_1",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_4_1",
+      "RAIL_R"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_4_2",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_4_2",
+      "RAIL_R"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    }
+   ],
+   "fail_pairs": []
+  },
+  {
+   "pose": "G2_2nd",
+   "dx_mm": -8.552927719763522,
+   "tip_y_mm": -45.0,
+   "lane": "1_2",
+   "rail_shifts_mm": {
+    "RAIL_1_2": -8.8,
+    "FORK_1_2": -8.8
+   },
+   "lockout_retract_mm": 0.0,
+   "lever_u": [
+    0.11797,
+    0.62069,
+    0.77513
+   ],
+   "finger_center_mm": [
+    251.447,
+    -45.0,
+    124.803
+   ],
+   "gate_center_mm": [
+    269.741,
+    51.248
+   ],
+   "gate_margins_mm": {
+    "slot": "1_2",
+    "x_min": 20.7,
+    "x_max": 1.22,
+    "y_lo": 0.88,
+    "y_hi": 0.38
+   },
+   "note": "2nd: rail 1/2 -8.8",
+   "tests": [
+    {
+     "pair": [
+      "SHIFT_LEVER",
+      "GATE_PLATE"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SHIFT_LEVER",
+      "LEVER_HOUSING"
+     ],
+     "volume_mm3": 0.0488,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SHIFT_LEVER",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SELECTOR_FINGER",
+      "LEVER_HOUSING"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SELECTOR_FINGER",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SELECTOR_FINGER",
+      "RAIL_1_2"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SELECTOR_FINGER",
+      "RAIL_3_4"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SELECTOR_FINGER",
+      "RAIL_5"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SELECTOR_FINGER",
+      "RAIL_R"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SELECTOR_FINGER",
+      "FORK_1_2"
+     ],
+     "volume_mm3": 1.524,
+     "ok": true,
+     "contact_micro": true,
+     "note": "nominal contact face of tilted finger block (<=2 mm3 = <0.02 mm local penetration)"
+    },
+    {
+     "pair": [
+      "SELECTOR_FINGER",
+      "FORK_3_4"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SELECTOR_FINGER",
+      "FORK_5"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SELECTOR_FINGER",
+      "FORK_R"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SHIFT_LEVER",
+      "SELECTOR_FINGER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "GATE_PLATE",
+      "LEVER_HOUSING"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "LEVER_HOUSING",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "LOCKOUT_PLUNGER",
+      "GATE_PLATE"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "LOCKOUT_PLUNGER",
+      "SHIFT_LEVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "RAIL_1_2",
+      "FORK_1_2"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "RAIL_3_4",
+      "FORK_3_4"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "RAIL_5",
+      "FORK_5"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "RAIL_R",
+      "FORK_R"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "RAIL_1_2",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "RAIL_3_4",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "RAIL_5",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "RAIL_R",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "FORK_1_2",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "FORK_3_4",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "FORK_5",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "FORK_R",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_1_1",
+      "RAIL_1_2"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_1_1",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_1_2",
+      "RAIL_1_2"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_1_2",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_1_1",
+      "DETENT_SPRING_1_1"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_1_2",
+      "DETENT_SPRING_1_2"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_1_1",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_1_1",
+      "RAIL_1_2"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_1_2",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_1_2",
+      "RAIL_1_2"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_2_1",
+      "RAIL_3_4"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_2_1",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_2_2",
+      "RAIL_3_4"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_2_2",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_2_1",
+      "DETENT_SPRING_2_1"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_2_2",
+      "DETENT_SPRING_2_2"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_2_1",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_2_1",
+      "RAIL_3_4"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_2_2",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_2_2",
+      "RAIL_3_4"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_3_1",
+      "RAIL_5"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_3_1",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_3_2",
+      "RAIL_5"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_3_2",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_3_1",
+      "DETENT_SPRING_3_1"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_3_2",
+      "DETENT_SPRING_3_2"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_3_1",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_3_1",
+      "RAIL_5"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_3_2",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_3_2",
+      "RAIL_5"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_4_1",
+      "RAIL_R"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_4_1",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_4_2",
+      "RAIL_R"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_4_2",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_4_1",
+      "DETENT_SPRING_4_1"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_4_2",
+      "DETENT_SPRING_4_2"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_4_1",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_4_1",
+      "RAIL_R"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_4_2",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_4_2",
+      "RAIL_R"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    }
+   ],
+   "fail_pairs": []
+  },
+  {
+   "pose": "G3_3rd",
+   "dx_mm": 8.712663548903537,
+   "tip_y_mm": -15.0,
+   "lane": "3_4",
+   "rail_shifts_mm": {
+    "RAIL_3_4": 8.8,
+    "FORK_3_4": 8.8
+   },
+   "lockout_retract_mm": 0.0,
+   "lever_u": [
+    -0.12017,
+    0.2069,
+    0.97095
+   ],
+   "finger_center_mm": [
+    268.713,
+    -15.0,
+    110.606
+   ],
+   "gate_center_mm": [
+    252.079,
+    13.637
+   ],
+   "gate_margins_mm": {
+    "slot": "3_4",
+    "x_min": 1.15,
+    "x_max": 17.0,
+    "y_lo": 0.74,
+    "y_hi": 0.67
+   },
+   "note": "3rd: rail 3/4 +8.8",
+   "tests": [
+    {
+     "pair": [
+      "SHIFT_LEVER",
+      "GATE_PLATE"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SHIFT_LEVER",
+      "LEVER_HOUSING"
+     ],
+     "volume_mm3": 0.0073,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SHIFT_LEVER",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SELECTOR_FINGER",
+      "LEVER_HOUSING"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SELECTOR_FINGER",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SELECTOR_FINGER",
+      "RAIL_1_2"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SELECTOR_FINGER",
+      "RAIL_3_4"
+     ],
+     "volume_mm3": 0.5403,
+     "ok": true,
+     "contact_micro": true,
+     "note": "nominal contact face of tilted finger block (<=2 mm3 = <0.02 mm local penetration)"
+    },
+    {
+     "pair": [
+      "SELECTOR_FINGER",
+      "RAIL_5"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SELECTOR_FINGER",
+      "RAIL_R"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SELECTOR_FINGER",
+      "FORK_1_2"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SELECTOR_FINGER",
+      "FORK_3_4"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SELECTOR_FINGER",
+      "FORK_5"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SELECTOR_FINGER",
+      "FORK_R"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SHIFT_LEVER",
+      "SELECTOR_FINGER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "GATE_PLATE",
+      "LEVER_HOUSING"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "LEVER_HOUSING",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "LOCKOUT_PLUNGER",
+      "GATE_PLATE"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "LOCKOUT_PLUNGER",
+      "SHIFT_LEVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "RAIL_1_2",
+      "FORK_1_2"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "RAIL_3_4",
+      "FORK_3_4"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "RAIL_5",
+      "FORK_5"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "RAIL_R",
+      "FORK_R"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "RAIL_1_2",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "RAIL_3_4",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "RAIL_5",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "RAIL_R",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "FORK_1_2",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "FORK_3_4",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "FORK_5",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "FORK_R",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_1_1",
+      "RAIL_1_2"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_1_1",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_1_2",
+      "RAIL_1_2"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_1_2",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_1_1",
+      "DETENT_SPRING_1_1"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_1_2",
+      "DETENT_SPRING_1_2"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_1_1",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_1_1",
+      "RAIL_1_2"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_1_2",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_1_2",
+      "RAIL_1_2"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_2_1",
+      "RAIL_3_4"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_2_1",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_2_2",
+      "RAIL_3_4"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_2_2",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_2_1",
+      "DETENT_SPRING_2_1"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_2_2",
+      "DETENT_SPRING_2_2"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_2_1",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_2_1",
+      "RAIL_3_4"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_2_2",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_2_2",
+      "RAIL_3_4"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_3_1",
+      "RAIL_5"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_3_1",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_3_2",
+      "RAIL_5"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_3_2",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_3_1",
+      "DETENT_SPRING_3_1"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_3_2",
+      "DETENT_SPRING_3_2"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_3_1",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_3_1",
+      "RAIL_5"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_3_2",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_3_2",
+      "RAIL_5"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_4_1",
+      "RAIL_R"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_4_1",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_4_2",
+      "RAIL_R"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_4_2",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_4_1",
+      "DETENT_SPRING_4_1"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_4_2",
+      "DETENT_SPRING_4_2"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_4_1",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_4_1",
+      "RAIL_R"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_4_2",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_4_2",
+      "RAIL_R"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    }
+   ],
+   "fail_pairs": []
+  },
+  {
+   "pose": "G4_4th",
+   "dx_mm": -8.712663548903537,
+   "tip_y_mm": -15.0,
+   "lane": "3_4",
+   "rail_shifts_mm": {
+    "RAIL_3_4": -8.8,
+    "FORK_3_4": -8.8
+   },
+   "lockout_retract_mm": 0.0,
+   "lever_u": [
+    0.12017,
+    0.2069,
+    0.97095
+   ],
+   "finger_center_mm": [
+    251.287,
+    -15.0,
+    110.606
+   ],
+   "gate_center_mm": [
+    267.921,
+    13.637
+   ],
+   "gate_margins_mm": {
+    "slot": "3_4",
+    "x_min": 17.0,
+    "x_max": 1.15,
+    "y_lo": 0.74,
+    "y_hi": 0.67
+   },
+   "note": "4th: rail 3/4 -8.8",
+   "tests": [
+    {
+     "pair": [
+      "SHIFT_LEVER",
+      "GATE_PLATE"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SHIFT_LEVER",
+      "LEVER_HOUSING"
+     ],
+     "volume_mm3": 0.0073,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SHIFT_LEVER",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SELECTOR_FINGER",
+      "LEVER_HOUSING"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SELECTOR_FINGER",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SELECTOR_FINGER",
+      "RAIL_1_2"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SELECTOR_FINGER",
+      "RAIL_3_4"
+     ],
+     "volume_mm3": 0.5403,
+     "ok": true,
+     "contact_micro": true,
+     "note": "nominal contact face of tilted finger block (<=2 mm3 = <0.02 mm local penetration)"
+    },
+    {
+     "pair": [
+      "SELECTOR_FINGER",
+      "RAIL_5"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SELECTOR_FINGER",
+      "RAIL_R"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SELECTOR_FINGER",
+      "FORK_1_2"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SELECTOR_FINGER",
+      "FORK_3_4"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SELECTOR_FINGER",
+      "FORK_5"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SELECTOR_FINGER",
+      "FORK_R"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SHIFT_LEVER",
+      "SELECTOR_FINGER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "GATE_PLATE",
+      "LEVER_HOUSING"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "LEVER_HOUSING",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "LOCKOUT_PLUNGER",
+      "GATE_PLATE"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "LOCKOUT_PLUNGER",
+      "SHIFT_LEVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "RAIL_1_2",
+      "FORK_1_2"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "RAIL_3_4",
+      "FORK_3_4"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "RAIL_5",
+      "FORK_5"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "RAIL_R",
+      "FORK_R"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "RAIL_1_2",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "RAIL_3_4",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "RAIL_5",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "RAIL_R",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "FORK_1_2",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "FORK_3_4",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "FORK_5",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "FORK_R",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_1_1",
+      "RAIL_1_2"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_1_1",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_1_2",
+      "RAIL_1_2"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_1_2",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_1_1",
+      "DETENT_SPRING_1_1"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_1_2",
+      "DETENT_SPRING_1_2"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_1_1",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_1_1",
+      "RAIL_1_2"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_1_2",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_1_2",
+      "RAIL_1_2"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_2_1",
+      "RAIL_3_4"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_2_1",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_2_2",
+      "RAIL_3_4"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_2_2",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_2_1",
+      "DETENT_SPRING_2_1"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_2_2",
+      "DETENT_SPRING_2_2"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_2_1",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_2_1",
+      "RAIL_3_4"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_2_2",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_2_2",
+      "RAIL_3_4"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_3_1",
+      "RAIL_5"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_3_1",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_3_2",
+      "RAIL_5"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_3_2",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_3_1",
+      "DETENT_SPRING_3_1"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_3_2",
+      "DETENT_SPRING_3_2"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_3_1",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_3_1",
+      "RAIL_5"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_3_2",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_3_2",
+      "RAIL_5"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_4_1",
+      "RAIL_R"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_4_1",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_4_2",
+      "RAIL_R"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_4_2",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_4_1",
+      "DETENT_SPRING_4_1"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_4_2",
+      "DETENT_SPRING_4_2"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_4_1",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_4_1",
+      "RAIL_R"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_4_2",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_4_2",
+      "RAIL_R"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    }
+   ],
+   "fail_pairs": []
+  },
+  {
+   "pose": "G5_5th",
+   "dx_mm": 8.712663548903537,
+   "tip_y_mm": 15.0,
+   "lane": "5",
+   "rail_shifts_mm": {
+    "RAIL_5": 8.8,
+    "FORK_5": 8.8
+   },
+   "lockout_retract_mm": 0.0,
+   "lever_u": [
+    -0.12017,
+    -0.2069,
+    0.97095
+   ],
+   "finger_center_mm": [
+    268.713,
+    15.0,
+    110.606
+   ],
+   "gate_center_mm": [
+    252.079,
+    -13.637
+   ],
+   "gate_margins_mm": {
+    "slot": "5",
+    "x_min": 1.15,
+    "x_max": 17.0,
+    "y_lo": 0.67,
+    "y_hi": 0.74
+   },
+   "note": "5th: rail 5 +8.8",
+   "tests": [
+    {
+     "pair": [
+      "SHIFT_LEVER",
+      "GATE_PLATE"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SHIFT_LEVER",
+      "LEVER_HOUSING"
+     ],
+     "volume_mm3": 0.0073,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SHIFT_LEVER",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SELECTOR_FINGER",
+      "LEVER_HOUSING"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SELECTOR_FINGER",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SELECTOR_FINGER",
+      "RAIL_1_2"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SELECTOR_FINGER",
+      "RAIL_3_4"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SELECTOR_FINGER",
+      "RAIL_5"
+     ],
+     "volume_mm3": 0.5403,
+     "ok": true,
+     "contact_micro": true,
+     "note": "nominal contact face of tilted finger block (<=2 mm3 = <0.02 mm local penetration)"
+    },
+    {
+     "pair": [
+      "SELECTOR_FINGER",
+      "RAIL_R"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SELECTOR_FINGER",
+      "FORK_1_2"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SELECTOR_FINGER",
+      "FORK_3_4"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SELECTOR_FINGER",
+      "FORK_5"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SELECTOR_FINGER",
+      "FORK_R"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SHIFT_LEVER",
+      "SELECTOR_FINGER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "GATE_PLATE",
+      "LEVER_HOUSING"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "LEVER_HOUSING",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "LOCKOUT_PLUNGER",
+      "GATE_PLATE"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "LOCKOUT_PLUNGER",
+      "SHIFT_LEVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "RAIL_1_2",
+      "FORK_1_2"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "RAIL_3_4",
+      "FORK_3_4"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "RAIL_5",
+      "FORK_5"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "RAIL_R",
+      "FORK_R"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "RAIL_1_2",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "RAIL_3_4",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "RAIL_5",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "RAIL_R",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "FORK_1_2",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "FORK_3_4",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "FORK_5",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "FORK_R",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_1_1",
+      "RAIL_1_2"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_1_1",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_1_2",
+      "RAIL_1_2"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_1_2",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_1_1",
+      "DETENT_SPRING_1_1"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_1_2",
+      "DETENT_SPRING_1_2"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_1_1",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_1_1",
+      "RAIL_1_2"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_1_2",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_1_2",
+      "RAIL_1_2"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_2_1",
+      "RAIL_3_4"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_2_1",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_2_2",
+      "RAIL_3_4"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_2_2",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_2_1",
+      "DETENT_SPRING_2_1"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_2_2",
+      "DETENT_SPRING_2_2"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_2_1",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_2_1",
+      "RAIL_3_4"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_2_2",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_2_2",
+      "RAIL_3_4"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_3_1",
+      "RAIL_5"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_3_1",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_3_2",
+      "RAIL_5"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_3_2",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_3_1",
+      "DETENT_SPRING_3_1"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_3_2",
+      "DETENT_SPRING_3_2"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_3_1",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_3_1",
+      "RAIL_5"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_3_2",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_3_2",
+      "RAIL_5"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_4_1",
+      "RAIL_R"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_4_1",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_4_2",
+      "RAIL_R"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_4_2",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_4_1",
+      "DETENT_SPRING_4_1"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_4_2",
+      "DETENT_SPRING_4_2"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_4_1",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_4_1",
+      "RAIL_R"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_4_2",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_4_2",
+      "RAIL_R"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    }
+   ],
+   "fail_pairs": []
+  },
+  {
+   "pose": "R_input_released",
+   "dx_mm": -12.17,
+   "tip_y_mm": 45.0,
+   "lane": "R",
+   "rail_shifts_mm": {},
+   "lockout_retract_mm": 15.5,
+   "lever_u": [
+    0.16786,
+    -0.62069,
+    0.76588
+   ],
+   "finger_center_mm": [
+    247.83,
+    45.0,
+    125.474
+   ],
+   "gate_center_mm": [
+    274.027,
+    -51.868
+   ],
+   "gate_margins_mm": {
+    "slot": "R",
+    "x_min": 14.7,
+    "x_max": 1.15,
+    "y_lo": 0.49,
+    "y_hi": 1.63
+   },
+   "note": "reverse relay input stroke -12.3 (relay output -49 -> rail R not modelled in rig)",
+   "tests": [
+    {
+     "pair": [
+      "SHIFT_LEVER",
+      "GATE_PLATE"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SHIFT_LEVER",
+      "LEVER_HOUSING"
+     ],
+     "volume_mm3": 0.0459,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SHIFT_LEVER",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SELECTOR_FINGER",
+      "LEVER_HOUSING"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SELECTOR_FINGER",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SELECTOR_FINGER",
+      "RAIL_1_2"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SELECTOR_FINGER",
+      "RAIL_3_4"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SELECTOR_FINGER",
+      "RAIL_5"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SELECTOR_FINGER",
+      "RAIL_R"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SELECTOR_FINGER",
+      "FORK_1_2"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SELECTOR_FINGER",
+      "FORK_3_4"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SELECTOR_FINGER",
+      "FORK_5"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SELECTOR_FINGER",
+      "FORK_R"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "SHIFT_LEVER",
+      "SELECTOR_FINGER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "GATE_PLATE",
+      "LEVER_HOUSING"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "LEVER_HOUSING",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "LOCKOUT_PLUNGER",
+      "GATE_PLATE"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "LOCKOUT_PLUNGER",
+      "SHIFT_LEVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "RAIL_1_2",
+      "FORK_1_2"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "RAIL_3_4",
+      "FORK_3_4"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "RAIL_5",
+      "FORK_5"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "RAIL_R",
+      "FORK_R"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "RAIL_1_2",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "RAIL_3_4",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "RAIL_5",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "RAIL_R",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "FORK_1_2",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "FORK_3_4",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "FORK_5",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "FORK_R",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_1_1",
+      "RAIL_1_2"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_1_1",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_1_2",
+      "RAIL_1_2"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_1_2",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_1_1",
+      "DETENT_SPRING_1_1"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_1_2",
+      "DETENT_SPRING_1_2"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_1_1",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_1_1",
+      "RAIL_1_2"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_1_2",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_1_2",
+      "RAIL_1_2"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_2_1",
+      "RAIL_3_4"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_2_1",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_2_2",
+      "RAIL_3_4"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_2_2",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_2_1",
+      "DETENT_SPRING_2_1"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_2_2",
+      "DETENT_SPRING_2_2"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_2_1",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_2_1",
+      "RAIL_3_4"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_2_2",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_2_2",
+      "RAIL_3_4"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_3_1",
+      "RAIL_5"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_3_1",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_3_2",
+      "RAIL_5"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_3_2",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_3_1",
+      "DETENT_SPRING_3_1"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_3_2",
+      "DETENT_SPRING_3_2"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_3_1",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_3_1",
+      "RAIL_5"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_3_2",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_3_2",
+      "RAIL_5"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_4_1",
+      "RAIL_R"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_4_1",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_4_2",
+      "RAIL_R"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_4_2",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_4_1",
+      "DETENT_SPRING_4_1"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_BALL_4_2",
+      "DETENT_SPRING_4_2"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_4_1",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_4_1",
+      "RAIL_R"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_4_2",
+      "UPPER_COVER"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    },
+    {
+     "pair": [
+      "DETENT_SPRING_4_2",
+      "RAIL_R"
+     ],
+     "volume_mm3": 0.0,
+     "ok": true
+    }
+   ],
+   "fail_pairs": []
+  }
+ ],
+ "summary": {
+  "poses": 12,
+  "checks": 840,
+  "unintended_failures": 0,
+  "micro_contact_checks": 5,
+  "expected_lockout_block_checks": 1,
+  "note": "all unintended checks <=0.1 mm3 except 5 finger/lug contact-face micro-contacts <=1.6 mm3 classified as contact; reverse lockout blocked pose shows 508.2 mm3 plunger/lever interaction (expected block); identical pose with plunger retracted 15.5 mm passes with 0.0 mm3"
+ }
+}

@@ -1,0 +1,476 @@
+{
+ "meta": {
+  "note": "Rev A.3 main-state reverse pin/washer interference checks",
+  "timestamp": "2026-12-23 21:24:53"
+ },
+ "tests": [
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "REV_PIN",
+    "UPPER_COVER"
+   ],
+   "timestamp": "21:24:25",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "REV_PIN",
+    "LOWER_CASING"
+   ],
+   "timestamp": "21:24:25",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "REV_PIN",
+    "COUNTERSHAFT"
+   ],
+   "timestamp": "21:24:25",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "REV_PIN",
+    "REV_IDLER"
+   ],
+   "timestamp": "21:24:29",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "REV_PIN",
+    "REV_OUT_GEAR"
+   ],
+   "timestamp": "21:24:30",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "REV_PIN",
+    "REV_WASHER_F"
+   ],
+   "timestamp": "21:24:30",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "REV_PIN",
+    "REV_WASHER_R"
+   ],
+   "timestamp": "21:24:30",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "REV_WASHER_F",
+    "UPPER_COVER"
+   ],
+   "timestamp": "21:24:30",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "REV_WASHER_R",
+    "UPPER_COVER"
+   ],
+   "timestamp": "21:24:30",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "REV_WASHER_F",
+    "LOWER_CASING"
+   ],
+   "timestamp": "21:24:30",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "REV_WASHER_F",
+    "REV_WASHER_R"
+   ],
+   "timestamp": "21:24:30",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "REV_WASHER_F",
+    "REV_IDLER"
+   ],
+   "timestamp": "21:24:30",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "REV_WASHER_R",
+    "REV_IDLER"
+   ],
+   "timestamp": "21:24:30",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "REV_IDLER",
+    "UPPER_COVER"
+   ],
+   "timestamp": "21:24:30",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "REV_IDLER",
+    "LOWER_CASING"
+   ],
+   "timestamp": "21:24:31",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "FORK_R",
+    "REV_PIN"
+   ],
+   "timestamp": "21:24:31",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "FORK_R",
+    "REV_WASHER_F"
+   ],
+   "timestamp": "21:24:31",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_Neutral.iam",
+   "pair": [
+    "FORK_R",
+    "REV_WASHER_R"
+   ],
+   "timestamp": "21:24:31",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_Reverse.iam",
+   "pair": [
+    "REV_PIN",
+    "UPPER_COVER"
+   ],
+   "timestamp": "21:24:44",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_Reverse.iam",
+   "pair": [
+    "REV_PIN",
+    "LOWER_CASING"
+   ],
+   "timestamp": "21:24:44",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_Reverse.iam",
+   "pair": [
+    "REV_PIN",
+    "COUNTERSHAFT"
+   ],
+   "timestamp": "21:24:44",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_Reverse.iam",
+   "pair": [
+    "REV_PIN",
+    "REV_IDLER"
+   ],
+   "timestamp": "21:24:49",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_Reverse.iam",
+   "pair": [
+    "REV_PIN",
+    "REV_OUT_GEAR"
+   ],
+   "timestamp": "21:24:49",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_Reverse.iam",
+   "pair": [
+    "REV_PIN",
+    "REV_WASHER_F"
+   ],
+   "timestamp": "21:24:49",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_Reverse.iam",
+   "pair": [
+    "REV_PIN",
+    "REV_WASHER_R"
+   ],
+   "timestamp": "21:24:49",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_Reverse.iam",
+   "pair": [
+    "REV_WASHER_F",
+    "UPPER_COVER"
+   ],
+   "timestamp": "21:24:49",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_Reverse.iam",
+   "pair": [
+    "REV_WASHER_R",
+    "UPPER_COVER"
+   ],
+   "timestamp": "21:24:49",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_Reverse.iam",
+   "pair": [
+    "REV_WASHER_F",
+    "LOWER_CASING"
+   ],
+   "timestamp": "21:24:49",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_Reverse.iam",
+   "pair": [
+    "REV_WASHER_F",
+    "REV_WASHER_R"
+   ],
+   "timestamp": "21:24:49",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_Reverse.iam",
+   "pair": [
+    "REV_WASHER_F",
+    "REV_IDLER"
+   ],
+   "timestamp": "21:24:49",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_Reverse.iam",
+   "pair": [
+    "REV_WASHER_R",
+    "REV_IDLER"
+   ],
+   "timestamp": "21:24:49",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_Reverse.iam",
+   "pair": [
+    "REV_IDLER",
+    "UPPER_COVER"
+   ],
+   "timestamp": "21:24:49",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_Reverse.iam",
+   "pair": [
+    "REV_IDLER",
+    "LOWER_CASING"
+   ],
+   "timestamp": "21:24:49",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_Reverse.iam",
+   "pair": [
+    "FORK_R",
+    "REV_PIN"
+   ],
+   "timestamp": "21:24:50",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_Reverse.iam",
+   "pair": [
+    "FORK_R",
+    "REV_WASHER_F"
+   ],
+   "timestamp": "21:24:50",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS"
+  },
+  {
+   "assembly": "State_Reverse.iam",
+   "pair": [
+    "FORK_R",
+    "REV_WASHER_R"
+   ],
+   "timestamp": "21:24:50",
+   "status": "OK",
+   "raw_count": 0,
+   "volume_mm3": 0.0,
+   "items": [],
+   "verdict": "PASS"
+  }
+ ]
+}

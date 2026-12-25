@@ -1,0 +1,159 @@
+{
+ "timestamp": "2026-12-23 21:53:55",
+ "method": "Python COM semantic replication of Select_Gear.iLogic (same constraint/parameter operations on the native master, read-only, not saved); native iLogic engine execution NOT performed",
+ "missing_params": [],
+ "states": [
+  {
+   "gear_state": 0,
+   "active_relations": [],
+   "expected_active": [],
+   "active_ok": true,
+   "param_values_mm": {
+    "S12_Travel": 0.0,
+    "S34_Travel": 0.0,
+    "S5_Travel": 0.0,
+    "X_Idler": 0.0,
+    "Rail_12_Pos": 0.0,
+    "Rail_34_Pos": 0.0,
+    "Rail_5_Pos": 0.0,
+    "Rail_R_Pos": 0.0
+   },
+   "unhealthy": [],
+   "verdict": "PASS"
+  },
+  {
+   "gear_state": 1,
+   "active_relations": [
+    "LOCK_1"
+   ],
+   "expected_active": [
+    "LOCK_1"
+   ],
+   "active_ok": true,
+   "param_values_mm": {
+    "S12_Travel": 8.8,
+    "S34_Travel": 0.0,
+    "S5_Travel": 0.0,
+    "X_Idler": 0.0,
+    "Rail_12_Pos": 8.8,
+    "Rail_34_Pos": 0.0,
+    "Rail_5_Pos": 0.0,
+    "Rail_R_Pos": 0.0
+   },
+   "unhealthy": [],
+   "verdict": "PASS"
+  },
+  {
+   "gear_state": 2,
+   "active_relations": [
+    "LOCK_2"
+   ],
+   "expected_active": [
+    "LOCK_2"
+   ],
+   "active_ok": true,
+   "param_values_mm": {
+    "S12_Travel": -8.8,
+    "S34_Travel": 0.0,
+    "S5_Travel": 0.0,
+    "X_Idler": 0.0,
+    "Rail_12_Pos": -8.8,
+    "Rail_34_Pos": 0.0,
+    "Rail_5_Pos": 0.0,
+    "Rail_R_Pos": 0.0
+   },
+   "unhealthy": [],
+   "verdict": "PASS"
+  },
+  {
+   "gear_state": 3,
+   "active_relations": [
+    "LOCK_3"
+   ],
+   "expected_active": [
+    "LOCK_3"
+   ],
+   "active_ok": true,
+   "param_values_mm": {
+    "S12_Travel": 0.0,
+    "S34_Travel": 8.8,
+    "S5_Travel": 0.0,
+    "X_Idler": 0.0,
+    "Rail_12_Pos": 0.0,
+    "Rail_34_Pos": 8.8,
+    "Rail_5_Pos": 0.0,
+    "Rail_R_Pos": 0.0
+   },
+   "unhealthy": [],
+   "verdict": "PASS"
+  },
+  {
+   "gear_state": 4,
+   "active_relations": [
+    "LOCK_4"
+   ],
+   "expected_active": [
+    "LOCK_4"
+   ],
+   "active_ok": true,
+   "param_values_mm": {
+    "S12_Travel": 0.0,
+    "S34_Travel": -8.8,
+    "S5_Travel": 0.0,
+    "X_Idler": 0.0,
+    "Rail_12_Pos": 0.0,
+    "Rail_34_Pos": -8.8,
+    "Rail_5_Pos": 0.0,
+    "Rail_R_Pos": 0.0
+   },
+   "unhealthy": [],
+   "verdict": "PASS"
+  },
+  {
+   "gear_state": 5,
+   "active_relations": [
+    "LOCK_5"
+   ],
+   "expected_active": [
+    "LOCK_5"
+   ],
+   "active_ok": true,
+   "param_values_mm": {
+    "S12_Travel": 0.0,
+    "S34_Travel": 0.0,
+    "S5_Travel": 8.8,
+    "X_Idler": 0.0,
+    "Rail_12_Pos": 0.0,
+    "Rail_34_Pos": 0.0,
+    "Rail_5_Pos": 8.8,
+    "Rail_R_Pos": 0.0
+   },
+   "unhealthy": [],
+   "verdict": "PASS"
+  },
+  {
+   "gear_state": 6,
+   "active_relations": [
+    "GEAR_REV_CS_IDLER",
+    "GEAR_REV_IDLER_OUT"
+   ],
+   "expected_active": [
+    "GEAR_REV_CS_IDLER",
+    "GEAR_REV_IDLER_OUT"
+   ],
+   "active_ok": true,
+   "param_values_mm": {
+    "S12_Travel": 0.0,
+    "S34_Travel": 0.0,
+    "S5_Travel": 0.0,
+    "X_Idler": -49.0,
+    "Rail_12_Pos": 0.0,
+    "Rail_34_Pos": 0.0,
+    "Rail_5_Pos": 0.0,
+    "Rail_R_Pos": -49.0
+   },
+   "unhealthy": [],
+   "verdict": "PASS"
+  }
+ ]
+}

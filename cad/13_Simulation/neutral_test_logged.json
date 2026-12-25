@@ -1,0 +1,54 @@
+{
+ "timestamp": "2026-12-23 23:55:13",
+ "input_delta_deg": 360.0,
+ "counter_delta_deg": -222.8571,
+ "expected_counter_delta_deg": -222.8571,
+ "output_delta_deg": 0.0,
+ "free_gears": {
+  "GEAR_1": 99.5745,
+  "GEAR_2": 175.9398,
+  "GEAR_3": 265.9908,
+  "GEAR_5": 436.0248
+ },
+ "expected_free_gears": {
+  "GEAR_1": 99.5745,
+  "GEAR_2": 175.9398,
+  "GEAR_3": 265.9908,
+  "GEAR_5": 436.0248
+ },
+ "hubs_sleeves_flange_delta_deg": {
+  "HUB_12": 0.0,
+  "HUB_34": 0.0,
+  "HUB_5": 0.0,
+  "SLEEVE_12": 0.0,
+  "SLEEVE_34": 0.0,
+  "SLEEVE_5": 0.0,
+  "OUTPUT_FLANGE": 0.0
+ },
+ "unhealthy": [],
+ "poses": [
+  {
+   "step": 1,
+   "constraint_deg": 150.0,
+   "INPUT": 120.0,
+   "CS": -74.286,
+   "OUT": 0.0
+  },
+  {
+   "step": 2,
+   "constraint_deg": 30.0,
+   "INPUT": 120.0,
+   "CS": -74.286,
+   "OUT": 0.0
+  },
+  {
+   "step": 3,
+   "constraint_deg": -90.0,
+   "INPUT": 120.0,
+   "CS": -74.286,
+   "OUT": 0.0
+  }
+ ],
+ "log_file": "<WORKSPACE>\\5Speed_Manual_Transmission\\work\\logs\\neutral_dedicated.log",
+ "verdict": "PASS"
+}
