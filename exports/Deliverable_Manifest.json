@@ -1,0 +1,193 @@
+{
+ "generated": "2026-12-24 01:11:16",
+ "project": "<WORKSPACE>\\5Speed_Manual_Transmission",
+ "revision": "CAD Rev A.4 (functional gear selector redesign)",
+ "counts": {
+  "ipt": 60,
+  "iam": 20,
+  "idw": 19,
+  "draw_pdf": 19,
+  "screenshots": 6,
+  "state_configs": 7,
+  "bom_rows": 71
+ },
+ "main_files": {
+  "11_Main_Assembly/5Speed_Manual_Transmission.iam": {
+   "size": 3934208,
+   "sha256_16": "336d02d112971279"
+  },
+  "16_Exports/5Speed_Manual_Transmission.step": {
+   "size": 52305473,
+   "sha256_16": "9de4c3df2ddd86c7"
+  },
+  "16_Exports/S5M_Drawing_Package.pdf": {
+   "size": 3264533,
+   "sha256_16": "08bb963c45a83706"
+  },
+  "00_Design_Basis/BOM.csv": {
+   "size": 20285,
+   "sha256_16": "293d167d6d695386"
+  },
+  "00_Design_Basis/BOM.md": {
+   "size": 27293,
+   "sha256_16": "b88f76a08e8741b4"
+  },
+  "13_Simulation/kinematic_test_results.json": {
+   "size": 20762,
+   "sha256_16": "2b05fd804cfee335"
+  },
+  "13_Simulation/state_config_verification.json": {
+   "size": 7074,
+   "sha256_16": "a470e2390edd5b9e"
+  },
+  "13_Simulation/interference_revA3_results.json": {
+   "size": 81991,
+   "sha256_16": "e3126cf6b0c24587"
+  },
+  "13_Simulation/interference_revA3_main_results.json": {
+   "size": 8669,
+   "sha256_16": "24678e660cf7c841"
+  },
+  "13_Simulation/interference_revA4_main_selector.json": {
+   "size": 2798,
+   "sha256_16": "639e6ea469a1e8b4"
+  },
+  "13_Simulation/Selector_Rig/Selector_Rig.iam": {
+   "size": 280576,
+   "sha256_16": "3e9081842f2d2324"
+  },
+  "13_Simulation/Selector_Rig/selector_motion_results.json": {
+   "size": 115427,
+   "sha256_16": "f9ab6de71da2ab26"
+  },
+  "13_Simulation/ilogic_semantic_test.json": {
+   "size": 3210,
+   "sha256_16": "37084dd1a2adc456"
+  },
+  "15_Validation_Reports/RevA4_Selector_Functional_Report.md": {
+   "size": 9586,
+   "sha256_16": "a069a4fd2c88a829"
+  },
+  "15_Validation_Reports/RevA3_CAD_Closure_Report.md": {
+   "size": 16639,
+   "sha256_16": "a8d0e4581459001e"
+  },
+  "15_Validation_Reports/RevA3_Analysis_Closure.md": {
+   "size": 39913,
+   "sha256_16": "583d244b9bf5b0e7"
+  },
+  "15_Validation_Reports/QA_RevA3_Report.md": {
+   "size": 34011,
+   "sha256_16": "46deb13fd32ac63d"
+  },
+  "15_Validation_Reports/Final_Engineering_Report.md": {
+   "size": 41199,
+   "sha256_16": "2884a95b4d4498d5"
+  },
+  "work/designer_update_state.json": {
+   "size": 9295,
+   "sha256_16": "2c80adf25ab6c7f0"
+  },
+  "5Speed_Manual_Transmission.ipj": {
+   "size": 10032,
+   "sha256_16": "7f3cf57aac4cea9d"
+  },
+  "16_Exports/Selector_Positions_RevA4.mp4": {
+   "size": 880737,
+   "sha256_16": "2956d95e91752f98"
+  },
+  "16_Exports/Selector_Positions_RevA4_poster.png": {
+   "size": 602287,
+   "sha256_16": "794da13d5e584bd0"
+  },
+  "16_Exports/Transmission_FarView_Gears_RevA4.mp4": {
+   "size": 8378254,
+   "sha256_16": "9c5d85e935002d42"
+  },
+  "16_Exports/Transmission_FarView_Gears_RevA4_poster.png": {
+   "size": 664961,
+   "sha256_16": "488f8439bdef4cd3"
+  },
+  "13_Simulation/Selector_Rig/Selector_Demo_Full.iam": {
+   "size": 3677696,
+   "sha256_16": "a774c9f457f1f87a"
+  }
+ },
+ "configs": [],
+ "drawings_summary": {
+  "manifests": 19,
+  "dims_total": 36,
+  "dims_ok": 36,
+  "sheets_with_auto_dims": 11,
+  "regenerated_revA3": [
+   "D01",
+   "D02",
+   "D03",
+   "D04",
+   "D17",
+   "D18",
+   "D19"
+  ],
+  "pending_revA4": [
+   "D04",
+   "D16",
+   "D17",
+   "D18",
+   "D01",
+   "D02"
+  ]
+ },
+ "validation_highlights": {
+  "kinematic_states_pass_revA4": 7,
+  "kinematic_ratios": {
+   "1st": 3.61538,
+   "2nd": 2.04615,
+   "3rd": 1.35343,
+   "4th": 1.0,
+   "5th": 0.82564,
+   "Reverse": -3.63462,
+   "Neutral_output_deg": 0.0,
+   "Neutral_CS_deg": -222.857
+  },
+  "state_configs_verified_pass": 7,
+  "dof_constraints_grouped": 167,
+  "selector_rig": {
+   "poses": 12,
+   "checks": 840,
+   "unintended_failures": 0,
+   "micro_contact_checks": 5,
+   "expected_lockout_block_checks": 1,
+   "lockout_block_mm3": 508.16,
+   "lockout_retract_mm": 15.5
+  },
+  "interference_revA3_S5M310_rerun_revA4": "193/193 PASS 0.0 mm3",
+  "interference_revA3_S5M308_rerun_revA4": "80/80 PASS 0.0 mm3",
+  "main_selector_neutral": "16/16 PASS 0.0 mm3",
+  "reverse_selector": "relay input 12.2 mm gate modelled; 4:1 relay lever NOT modelled; reverse rail parameter-driven -49",
+  "designer": "re-stamped 60 IPT + 19 IAM at 00:03-00:04; 19 IDW stamped 22:26; full readback not re-run after Rev A.4",
+  "FEA": "NOT RUN / BLOCKED",
+  "dynamic_simulation": "NOT RUN",
+  "design_release": "NO-GO (strength @525 N.m, shaft deflection, reverse pin cantilever FAIL; FEA not run)",
+  "selector_positions_video": {
+   "file": "16_Exports/Selector_Positions_RevA4.mp4",
+   "duration_s": 18.91,
+   "fps": 24,
+   "resolution": "1280x800",
+   "frames": 454,
+   "source": "13_Simulation/Selector_Rig/Selector_Rig.iam + selector_motion_results.json (Rev A.4, 12 poses / 840 checks)",
+   "note": "Demonstration video of the selector rig poses; blocked pose in the video is clipped at plunger contact (ytip +38 mm) for display; rig JSON tested full +45 blocked pose (508.16 mm3)"
+  },
+  "farview_gears_video": {
+   "file": "16_Exports/Transmission_FarView_Gears_RevA4.mp4",
+   "duration_s": 33.33,
+   "fps": 24,
+   "resolution": "1280x800",
+   "frames": 800,
+   "per_gear_hold_s": 3.25,
+   "input_rotation_per_hold_deg": 390,
+   "demo_assembly": "13_Simulation/Selector_Rig/Selector_Demo_Full.iam",
+   "note": "Pose-driven demo assembly: lower casing cutaway + gear train + selector parts; gear angles from kinematic ratios; reverse relay NOT modelled; demo assembly has no assembly constraints (frames set by script; not saved during render)"
+  }
+ },
+ "cleanup": "obsolete parts (work/obsolete), Rev A.4 main backup, work/bom_test, work/probe_draw, work/pdf_preview, all OldVersions and __pycache__ directories removed"
+}
