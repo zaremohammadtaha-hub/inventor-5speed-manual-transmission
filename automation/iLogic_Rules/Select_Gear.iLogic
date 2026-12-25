@@ -1,0 +1,65 @@
+' S5M 5-Speed Manual Transmission - operating state selection rule (iLogic template)
+' The kinematic master assembly also exposes these as native user parameters:
+'   S12_Travel, S34_Travel, S5_Travel (mm, -8.8..+8.8), X_Idler (mm, 0..-49),
+'   Rail_12_Pos, Rail_34_Pos, Rail_5_Pos, Rail_R_Pos (mm)
+'   Input_Drive_Angle (documentation parameter; the DRIVE_INPUT_ANGLE constraint angle is
+'   270 deg at the nominal mesh pose and decreases as the input shaft rotates forward).
+' Note: in the delivered master, sleeves/rails are actuated with these parameters and the
+' coupling relations are Rotate-Rotate constraints toggled by Suppressed.
+Sub Main()
+    Dim doc As AssemblyDocument = ThisDoc.Document
+    Dim cd As AssemblyComponentDefinition = doc.ComponentDefinition
+    Dim state As Integer = GearState   ' 0 = Neutral, 1..5 = forward gears, 6 = Reverse
+
+    ' 1) return to neutral: suppress all couplings, centre sleeves/rails, retract idler
+    Suppress(cd, "LOCK_1", True)
+    Suppress(cd, "LOCK_2", True)
+    Suppress(cd, "LOCK_3", True)
+    Suppress(cd, "LOCK_4", True)
+    Suppress(cd, "LOCK_5", True)
+    Suppress(cd, "GEAR_REV_CS_IDLER", True)
+    Suppress(cd, "GEAR_REV_IDLER_OUT", True)
+    Parameter("S12_Travel") = 0
+    Parameter("S34_Travel") = 0
+    Parameter("S5_Travel") = 0
+    Parameter("X_Idler") = 0
+    Parameter("Rail_12_Pos") = 0
+    Parameter("Rail_34_Pos") = 0
+    Parameter("Rail_5_Pos") = 0
+    Parameter("Rail_R_Pos") = 0
+
+    Select Case state
+        Case 1  ' 1st: 1/2 sleeve rearward (+X) into GEAR_1 dog ring
+            Parameter("S12_Travel") = 8.8
+            Parameter("Rail_12_Pos") = 8.8
+            Suppress(cd, "LOCK_1", False)
+        Case 2  ' 2nd: 1/2 sleeve forward (-X) into GEAR_2 dog ring
+            Parameter("S12_Travel") = -8.8
+            Parameter("Rail_12_Pos") = -8.8
+            Suppress(cd, "LOCK_2", False)
+        Case 3  ' 3rd: 3/4 sleeve rearward (+X) into GEAR_3 dog ring
+            Parameter("S34_Travel") = 8.8
+            Parameter("Rail_34_Pos") = 8.8
+            Suppress(cd, "LOCK_3", False)
+        Case 4  ' 4th direct: 3/4 sleeve forward (-X) into input-shaft dog ring
+            Parameter("S34_Travel") = -8.8
+            Parameter("Rail_34_Pos") = -8.8
+            Suppress(cd, "LOCK_4", False)
+        Case 5  ' 5th: 5th sleeve rearward (+X) into GEAR_5 dog ring
+            Parameter("S5_Travel") = 8.8
+            Parameter("Rail_5_Pos") = 8.8
+            Suppress(cd, "LOCK_5", False)
+        Case 6  ' Reverse: slide idler -49 mm into reverse plane, then enable reverse mesh relations
+            Parameter("X_Idler") = -49
+            Parameter("Rail_R_Pos") = -49
+            Suppress(cd, "GEAR_REV_CS_IDLER", False)
+            Suppress(cd, "GEAR_REV_IDLER_OUT", False)
+    End Select
+    RuleParametersOutput()
+    InventorVb.DocumentUpdate()
+End Sub
+
+Sub Suppress(cd As AssemblyComponentDefinition, nm As String, flag As Boolean)
+    On Error Resume Next
+    cd.Constraints.Item(nm).Suppressed = flag
+End Sub
